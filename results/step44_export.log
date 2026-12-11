@@ -1,0 +1,57 @@
+25000 {'document': 24997, 'zero': 3}
+50000 {'document': 49997, 'zero': 3}
+75000 {'document': 74997, 'zero': 3}
+100000 {'document': 99997, 'zero': 3}
+125000 {'document': 124995, 'zero': 5}
+150000 {'document': 149995, 'zero': 5}
+175000 {'document': 174995, 'zero': 5}
+200000 {'document': 199995, 'zero': 5}
+225000 {'document': 224995, 'zero': 5}
+250000 {'document': 249995, 'zero': 5}
+275000 {'document': 274995, 'zero': 5}
+300000 {'document': 299995, 'zero': 5}
+325000 {'document': 324995, 'zero': 5}
+350000 {'document': 349995, 'zero': 5}
+375000 {'document': 374995, 'zero': 5}
+400000 {'document': 399995, 'zero': 5}
+425000 {'document': 424995, 'zero': 5}
+450000 {'document': 449995, 'zero': 5}
+475000 {'document': 474995, 'zero': 5}
+500000 {'document': 499995, 'zero': 5}
+525000 {'document': 524995, 'zero': 5}
+550000 {'document': 549995, 'zero': 5}
+575000 {'document': 574995, 'zero': 5}
+600000 {'document': 599995, 'zero': 5}
+625000 {'document': 615391, 'zero': 4648, 'supplement': 4961}
+650000 {'document': 615391, 'zero': 16286, 'supplement': 18323}
+675000 {'document': 615391, 'zero': 27969, 'supplement': 31640}
+700000 {'document': 615391, 'zero': 39848, 'supplement': 44761}
+725000 {'document': 615391, 'zero': 51494, 'supplement': 58115}
+750000 {'document': 615391, 'zero': 63270, 'supplement': 71339}
+775000 {'document': 615391, 'zero': 74924, 'supplement': 84685}
+800000 {'document': 615391, 'zero': 86844, 'supplement': 97765}
+825000 {'document': 615391, 'zero': 98592, 'supplement': 111017}
+850000 {'document': 615391, 'zero': 110304, 'supplement': 124305}
+875000 {'document': 636059, 'zero': 112295, 'supplement': 126646}
+900000 {'document': 661059, 'zero': 112295, 'supplement': 126646}
+925000 {'document': 686059, 'zero': 112295, 'supplement': 126646}
+950000 {'document': 711059, 'zero': 112295, 'supplement': 126646}
+975000 {'document': 736059, 'zero': 112295, 'supplement': 126646}
+1000000 {'document': 761059, 'zero': 112295, 'supplement': 126646}
+1025000 {'document': 779725, 'zero': 115463, 'supplement': 129812}
+1050000 {'document': 779725, 'zero': 127963, 'supplement': 142312}
+1075000 {'document': 779725, 'zero': 140463, 'supplement': 154812}
+1100000 {'document': 779725, 'zero': 152963, 'supplement': 167312}
+1125000 {'document': 779725, 'zero': 165463, 'supplement': 179812}
+1150000 {'document': 779725, 'zero': 177963, 'supplement': 192312}
+1175000 {'document': 779725, 'zero': 190463, 'supplement': 204812}
+1200000 {'document': 779725, 'zero': 202963, 'supplement': 217312}
+1225000 {'document': 779725, 'zero': 215463, 'supplement': 229812}
+1250000 {'document': 779725, 'zero': 227963, 'supplement': 242312}
+1275000 {'document': 779725, 'zero': 240463, 'supplement': 254812}
+1300000 {'document': 781263, 'zero': 252195, 'supplement': 266542}
+1325000 {'document': 806263, 'zero': 252195, 'supplement': 266542}
+1350000 {'document': 831263, 'zero': 252195, 'supplement': 266542}
+1375000 {'document': 856263, 'zero': 252195, 'supplement': 266542}
+1400000 {'document': 881263, 'zero': 252195, 'supplement': 266542}
+1421240 {'document': 902501, 'zero': 252197, 'supplement': 266542}

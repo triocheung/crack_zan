@@ -1,0 +1,54 @@
+Descriptor counts: Counter({1: 32, 0: 19})
+Gap lengths and zero status: Counter({(10, True): 51})
+Interface bitmap numbers resolved as 1000 + slot: [1000, 1004, 1005, 1009, 1104, 1105, 1109, 1204, 1205, 1209, 1300, 1301, 1302, 1303, 1304, 1305, 1306, 1307]
+0:001 0x19565bb9..0x254065fa 199,887,425  31.95908% indexed content frames  
+0:002 0x148d2e4d..0x185f46c5  64,100,472  10.24873% dense and sparse lexical indexes  
+0:003 0x12254e6a..0x148d2e43  40,361,945   6.45329% lexical postings  
+0:004 0x0ee6c390..0x0ee6c54e         446   0.00007% field names and codes  
+0:005 0x0ee6b28a..0x0ee6c386       4,348   0.00070% padded length-prefixed fields, role unknown  {'records': 151, 'minimum_body': 4, 'maximum_body': 198, 'odd_length_pad_values': {0: 74}}
+0:006 0x19564a55..0x19565baf       4,442   0.00071% padded length-prefixed fields with trailing uint32, role unknown  {'records': 201, 'minimum_body': 6, 'maximum_body': 39, 'odd_length_pad_values': {0: 103}, 'trailer_min': 0, 'trailer_max': 16187090, 'trailer_in_content_ordinal_range': 22, 'trailer_first_values': [0, 65006, 132976, 199110, 263776, 329418, 398794, 468048, 535146, 600678, 665418, 735344], 'trailer_matches_dense_field_boundary': 201, 'matching_raw_keys': 9, 'matching_key_lengths': 201}
+0:007 0x185f46cf..0x19564a4b  16,188,284   2.58827% padded length-prefixed fields with trailing uint32, role unknown  {'records': 728892, 'minimum_body': 2, 'maximum_body': 61, 'odd_length_pad_values': {0: 370183}, 'trailer_min': 0, 'trailer_max': 1298819, 'trailer_in_content_ordinal_range': 728892, 'trailer_first_values': [58902, 844, 851, 850, 911, 2755, 3062, 4408, 6200, 8782, 448, 846], 'trailer_target_classes_if_ordinal': {'nonnegative marker': 606325, 'negative marker': 122567}, 'sample_target_frequency': {15690: 31, 15691: 3, 50662: 26, 50663: 3, 50664: 3, 90934: 8, 101992: 5}, 'slot_2_mask_matches_for_sample_spellings': 0}
+0:008 0x00004e2a..0x0ee6b280 249,979,990  39.96815% unknown  
+0:009 0x0ee6c558..0x11cdf47e  48,705,318   7.78727% unknown  
+0:010 0x11ce8f80..0x12254e60   5,684,960   0.90894% content boundary table  
+0:011 0x11ce1276..0x11ce8f76      32,000   0.00512% unknown  
+0:012 0x11cdf488..0x11cdf488           0   0.00000% empty descriptor  
+0:013 0x11cdf492..0x11ce126c       7,642   0.00122% unknown  
+0:081 0x25406604..0x2541180c      45,576   0.00729% TrueType SFNT  
+0:082 0x25411816..0x25416502      19,692   0.00315% TrueType SFNT  
+0:083 0x2541650c..0x2541b6ac      20,896   0.00334% TrueType SFNT  
+0:084 0x2541b6b6..0x25420816      20,832   0.00333% TrueType SFNT  
+0:085 0x25420820..0x254237e4      12,228   0.00196% TrueType SFNT  
+0:086 0x254237ee..0x2542fa56      49,768   0.00796% TrueType SFNT  
+1:000 0x25473f6e..0x25474054         230   0.00004% BMP  
+1:004 0x2547405e..0x254746a4       1,606   0.00026% BMP  
+1:005 0x254746ae..0x25474cf4       1,606   0.00026% BMP  
+1:009 0x25474cfe..0x25475218       1,306   0.00021% BMP  
+1:104 0x25475222..0x25475868       1,606   0.00026% BMP  
+1:105 0x25475872..0x25475eb8       1,606   0.00026% BMP  
+1:109 0x25475ec2..0x254763dc       1,306   0.00021% BMP  
+1:204 0x254763e6..0x25476a2c       1,606   0.00026% BMP  
+1:205 0x25476a36..0x2547707c       1,606   0.00026% BMP  
+1:209 0x25477086..0x25478b8c       6,918   0.00111% BMP  
+1:300 0x25478b96..0x25478c44         174   0.00003% BMP  
+1:301 0x25478c4e..0x25478cfc         174   0.00003% BMP  
+1:302 0x25478d06..0x25478e78         370   0.00006% BMP  
+1:303 0x25478e82..0x25478ff4         370   0.00006% BMP  
+1:304 0x25478ffe..0x254790ac         174   0.00003% BMP  
+1:305 0x254790b6..0x25479164         174   0.00003% BMP  
+1:306 0x2547916e..0x254792e0         370   0.00006% BMP  
+1:307 0x254792ea..0x2547945c         370   0.00006% BMP  
+1:401 0x25470e00..0x25473ab2      11,442   0.00183% RIFF/WAVE  
+1:402 0x25473abc..0x25473f64       1,192   0.00019% RIFF/WAVE  
+1:501 0x2542fa60..0x2543754e      31,470   0.00503% cdBook interface INF Ric.inf 
+1:502 0x25437558..0x25439413       7,867   0.00126% cdBook interface INF DocAccessorio.inf 
+1:503 0x2543941d..0x2543fd57      26,938   0.00431% cdBook interface INF RicSemplice.inf 
+1:504 0x2543fd61..0x254511c2      70,753   0.01131% cdBook interface INF RicAvanzata.inf 
+1:505 0x254511cc..0x25458192      28,614   0.00457% cdBook interface INF RicAnagrammi.inf 
+1:506 0x2545819c..0x2545cb62      18,886   0.00302% cdBook interface INF Trov.inf 
+1:507 0x2545cb6c..0x25460daf      16,963   0.00271% cdBook interface INF DocTrovato.inf 
+1:508 0x25460db9..0x25463273       9,402   0.00150% cdBook interface INF Nav.inf 
+1:509 0x2546327d..0x2546558b       8,974   0.00143% cdBook interface INF DocGiochi.inf 
+1:510 0x25465595..0x25466f05       6,512   0.00104% cdBook interface INF DocGuida.inf 
+1:511 0x25466f0f..0x2546aec7      16,312   0.00261% cdBook interface INF RicImmediata.inf 
+1:512 0x2546aed1..0x25470df6      24,357   0.00389% cdBook interface INF RicTommaseo.inf 

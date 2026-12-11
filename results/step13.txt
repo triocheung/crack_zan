@@ -1,0 +1,35 @@
+0 425089977 frame 973 marker 13 payload 967 entropy 7.773 ASCII 0.3723 zero bytes 3 most frequent [(47, 12), (46, 10), (135, 9), (145, 9), (176, 9)] prefix 6bc47558cf2ccd8c8a2fbde2663f3823
+1 425090950 frame 523 marker 13 payload 517 entropy 7.591 ASCII 0.3868 zero bytes 0 most frequent [(176, 6), (194, 6), (239, 6), (12, 5), (19, 5)] prefix d18156e1e24732f31d70ae2ec445067d
+9001 429035075 frame 650 marker 13 payload 644 entropy 7.698 ASCII 0.3975 zero bytes 5 most frequent [(56, 8), (13, 7), (63, 7), (171, 7), (1, 6)] prefix 5af9c26cfae44d5ba75f9105782b9ade
+15690 431893828 frame 3665 marker 25 payload 3659 entropy 7.9526 ASCII 0.3832 zero bytes 14 most frequent [(93, 27), (140, 24), (49, 23), (81, 23), (22, 22)] prefix df9f1e2dec3b34f62c98b9a58d9a5c86
+15691 431897493 frame 1990 marker 43 payload 1984 entropy 7.9148 ASCII 0.3755 zero bytes 7 most frequent [(215, 18), (132, 16), (227, 16), (251, 15), (45, 14)] prefix 1ace11d8f32a5ecab8948ee2a3272b46
+50662 447437121 frame 3239 marker 26 payload 3233 entropy 7.9412 ASCII 0.3637 zero bytes 15 most frequent [(18, 22), (155, 22), (170, 22), (53, 21), (94, 21)] prefix f9ccada33f35b270c341b35410d4a37a
+50663 447440360 frame 1546 marker 44 payload 1540 entropy 7.8668 ASCII 0.3649 zero bytes 4 most frequent [(42, 14), (64, 13), (227, 13), (43, 12), (187, 12)] prefix a4a167ec85c5c1ca00afe336dfe70cd6
+50664 447441906 frame 464 marker 18 payload 458 entropy 7.4845 ASCII 0.3559 zero bytes 1 most frequent [(4, 6), (12, 6), (191, 6), (231, 6), (11, 5)] prefix a4a167ec85c511cb166fbb40df648515
+90934 465184577 frame 1002 marker 18 payload 996 entropy 7.8156 ASCII 0.3524 zero bytes 6 most frequent [(72, 9), (106, 9), (38, 8), (55, 8), (70, 8)] prefix df9f1e2dec3b6cf62c84b8a38f9a5cad
+101992 470247094 frame 540 marker 18 payload 534 entropy 7.5759 ASCII 0.367 zero bytes 3 most frequent [(56, 7), (192, 7), (86, 6), (18, 5), (78, 5)] prefix d18156e1e24702f20db4be2ec04522f4
+827528 527098935 frame 42 marker -18 payload 32 entropy 5.0 ASCII 0.3125 zero bytes 0 most frequent [(21, 1), (26, 1), (30, 1), (39, 1), (45, 1)] prefix df9f1e2dec3bf2d96caaab552740f36a
+853055 527789547 frame 42 marker -18 payload 32 entropy 4.9375 ASCII 0.3125 zero bytes 0 most frequent [(82, 2), (4, 1), (22, 1), (27, 1), (39, 1)] prefix 3c485ad79efb52e4800438b6a7eab7c7
+Median sampled payload size: 805.5
+Exact-consumption transformed codec hits: []
+04f370df2620 frames 6648 relative XOR 000000000000000000000000000000000000000000000000 XOR/add fit 1.0
+1ace11d8f32a frames 6524 relative XOR 1e3d6107d50a8e11e9bb91c63a02c8e4833fa04455457481 XOR/add fit 1.0362
+3c485ad79efb frames 6620 relative XOR 38bb2a08b8db2c10110432120403fef82f3f7d68c306b5ae XOR/add fit 1.0462
+5944931390d3 frames 6772 relative XOR 5db7e3ccb6f337e7ce381aff3343641d0f79334b26887bb4 XOR/add fit 1.0359
+5af9c26cfae4 frames 6634 relative XOR 5e0ab2b3dcc49d80ea758957e14e27bae6a2bec7810e200d XOR/add fit 1.0423
+698e89dde3c5 frames 6714 relative XOR 6d7df902c5e568ce151feb9a2ca4ccc203b72902982425e6 XOR/add fit 1.0461
+6bc47558cf2c frames 6749 relative XOR 6f370587e90c1d575d01a5c8fb1a5387e1bc5af316410bcb XOR/add fit 1.0353
+7f89675daad9 frames 6705 relative XOR 7b7a17828cf9ab22b803cb636d96257d4c25603d87a4d8d4 XOR/add fit 1.0513
+81b2fea36806 frames 6640 relative XOR 85418e7c4e263448366df33a72fd850ebe5b7f1a4eaef226 XOR/add fit 1.0477
+8c1a20d72db2 frames 6637 relative XOR 88e950080b92f1aa151f787ca79da0f91c7341b89f506f26 XOR/add fit 1.0511
+a4a167ec85c5 frames 6681 relative XOR a0521733a3e51111c761fb1246c27c77c0d0173a5df9523b XOR/add fit 1.0467
+c6270a101911 frames 6590 relative XOR c2d47acf3f310d304de414ffcfe82d677520a1f9835ece5a XOR/add fit 1.0422
+d18156e1e247 frames 6593 relative XOR d572263ec467d2284cbfbe0c5d60d311c7aa9ba94c1841b1 XOR/add fit 1.0414
+df9f1e2dec3b frames 6571 relative XOR db6c6ef2ca1b8c2dfdaaa1f1163c25442aab53e0a137b62c XOR/add fit 1.0365
+f6792195de10 frames 6582 relative XOR f28a514af830ee4e897eb2b261fc0f9908c4815e8fac51df XOR/add fit 1.0332
+f9ccada33f35 frames 6641 relative XOR fd3fdd7c19150aab146f53818cf1da81ffbb4e46da51d1f4 XOR/add fit 1.0465
+Aligned prefix deltas found within lexical deltas: 0
+section 0x0ee6b28a bytes 4348 Adler-32 2cca034e pairwise key-window hits 0 literal zlib FDICT-derived mask hits 0
+section 0x19564a55 bytes 4442 Adler-32 88086434 pairwise key-window hits 0 literal zlib FDICT-derived mask hits 0
+section 0x11ce1276 bytes 32000 Adler-32 daceef4c pairwise key-window hits 0 literal zlib FDICT-derived mask hits 0
+section 0x11cdf492 bytes 7642 Adler-32 916ce250 pairwise key-window hits 0 literal zlib FDICT-derived mask hits 0

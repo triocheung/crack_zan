@@ -1,0 +1,36 @@
+{
+  "headword": "casa",
+  "displayed_spelling": "c\u00e0sa",
+  "kind": "separately bounded runtime fragments",
+  "encoding": "Windows-1252",
+  "fragments": [
+    {
+      "field": "definition",
+      "annotated": false,
+      "byte_length": 127,
+      "sha256": "94efa7fae0412aa748118ec8259880d70c8bdb02ebd9c50f4451abc03bc8a2fe",
+      "markup": "{lh|1|C_2353_A02010000}{cf|32512}{f|0|16}1{cf}{lh-} {f|5|13}Costruzione adibita ad abitazione per una o pi\u00f9 famiglie{fsnp|80}: "
+    },
+    {
+      "field": "etymology",
+      "annotated": false,
+      "byte_length": 198,
+      "sha256": "1598e32f49f8afad0979a4a9d9952f9d5f1f09510634516b4aa5ab783a8d5401",
+      "markup": "{pf|91|5|13}{fsnp|120}{f|1|11}{f|1|11}lat. {f|2|11}ca{pfo|67|100urx|-100ury|12}sa({fsnp|120}m{fsnp|120}) {f|1|11}\u2018capanna\u2019, di etim. incerta{fsnp|120}; {cf|8323199}1233{cf}{cf}{fsnp|120}{pf|93|5|13}"
+    },
+    {
+      "field": "etymology",
+      "annotated": true,
+      "byte_length": 211,
+      "sha256": "bf150d2d17339913d9975555279a13f3f8e42122a7f235854cbaaeec497a12a6",
+      "markup": "{pf|91|5|13}{fsnp|120}{f|1|11}{f|1|11}lat. {f|2|11}ca{pfo|67|100urx|-100ury|12}sa({fsnp|120}m{fsnp|120}) {f|1|11}\u2018capanna\u2019, di etim. incerta{fsnp|120}; {#z|15}{cf|8323199}1233{#z|4}{cf}{cf}{fsnp|120}{pf|93|5|13}"
+    },
+    {
+      "field": "grammar",
+      "annotated": false,
+      "byte_length": 17,
+      "sha256": "49c061a82f1f3c8a911f72330fa93e44e371159cc07729c2bbd458aab46cd829",
+      "markup": "{f|0|11}s. f.{ql}"
+    }
+  ]
+}

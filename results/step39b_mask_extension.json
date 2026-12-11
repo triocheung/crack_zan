@@ -1,0 +1,123 @@
+{
+  "status": "validated_masks_retained_unchanged",
+  "method": "Extension requires independently observed primary plaintext at verified raw payload positions, with separate training and held-out evidence.",
+  "reason": "ASCII projection drops markers, non-ASCII bytes and case. The supplemental spelling also uses the same Step 38 mask family. No position-verified independent plaintext beyond the masks was established.",
+  "priority_families": [
+    "abc0fa",
+    "b4d614"
+  ],
+  "families": {
+    "0fffe8": {
+      "retained_mask_hex": "b0b9b1c3eed97bc92b154201d1",
+      "retained_payload_positions": 13,
+      "lexically_matched_rows": 4583,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "16d8d7": {
+      "retained_mask_hex": "4ec5c7010589cbab4b1721",
+      "retained_payload_positions": 11,
+      "lexically_matched_rows": 2360,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "18411a": {
+      "retained_mask_hex": "302466eb7cee0f4befa0df",
+      "retained_payload_positions": 11,
+      "lexically_matched_rows": 2426,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "2315ad": {
+      "retained_mask_hex": "1cd5eb5860358357e13915df47",
+      "retained_payload_positions": 13,
+      "lexically_matched_rows": 4590,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "47ad81": {
+      "retained_mask_hex": "5ef74b2996cf3cccc4f9f3e131b9e4",
+      "retained_payload_positions": 15,
+      "lexically_matched_rows": 5889,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "5074e6": {
+      "retained_mask_hex": "8e7250792f22e235deadbaae8e8bb5be5d",
+      "retained_payload_positions": 17,
+      "lexically_matched_rows": 6621,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "57c451": {
+      "retained_mask_hex": "85860f01bd50711a594d53d6b3",
+      "retained_payload_positions": 13,
+      "lexically_matched_rows": 4713,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "6855b7": {
+      "retained_mask_hex": "b2c54381e32a0d90aa0610f1",
+      "retained_payload_positions": 12,
+      "lexically_matched_rows": 3493,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "7e3ebf": {
+      "retained_mask_hex": "51543c07e7f6f701f74561",
+      "retained_payload_positions": 11,
+      "lexically_matched_rows": 2533,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "8ae10a": {
+      "retained_mask_hex": "c8fbbf7647201b6489b5e5fd48",
+      "retained_payload_positions": 13,
+      "lexically_matched_rows": 4605,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "96ccd0": {
+      "retained_mask_hex": "d68fde6d73058e5aa39d6f2c805d",
+      "retained_payload_positions": 14,
+      "lexically_matched_rows": 5470,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "abc0fa": {
+      "retained_mask_hex": "bc691e91d70f0d87ac",
+      "retained_payload_positions": 9,
+      "lexically_matched_rows": 792,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "b4d614": {
+      "retained_mask_hex": "5f4cd1964ff44134ff",
+      "retained_payload_positions": 9,
+      "lexically_matched_rows": 822,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "c57fc9": {
+      "retained_mask_hex": "b7ee8e553ec88c792bdb1c",
+      "retained_payload_positions": 11,
+      "lexically_matched_rows": 2459,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "e1b405": {
+      "retained_mask_hex": "6d1141072e1d54f6a787e28ef7",
+      "retained_payload_positions": 13,
+      "lexically_matched_rows": 4568,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    },
+    "e85ba4": {
+      "retained_mask_hex": "4b6463b940b109b984e478f472554e",
+      "retained_payload_positions": 15,
+      "lexically_matched_rows": 6093,
+      "independent_position_verified_rows": 0,
+      "added_positions": []
+    }
+  }
+}

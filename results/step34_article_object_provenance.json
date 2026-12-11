@@ -1,0 +1,169 @@
+{
+  "decision": "C",
+  "outcome": "C",
+  "sha256": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "ghidra": "step34_ghidra.json",
+  "ghidra_log": "step34_ghidra.log",
+  "regression_log": "step34_regression.log",
+  "new_decompression_trials": 0,
+  "address_resolution": {
+    "image_base": "00400000",
+    "language": "x86:LE:32:default",
+    "records": [
+      {
+        "requested_address": "0041a15c",
+        "resolved_address": "0041a15c",
+        "mapped": true,
+        "memory_block": ".text"
+      },
+      {
+        "requested_address": "00422100",
+        "resolved_address": "00422100",
+        "mapped": true,
+        "memory_block": ".text"
+      },
+      {
+        "requested_address": "00470f5e",
+        "resolved_address": "00470f5e",
+        "mapped": true,
+        "memory_block": ".text",
+        "containing_function": "00470f5e",
+        "instruction_address": "00470f5e",
+        "instruction": "PUSH EBP",
+        "instruction_bytes": "55"
+      },
+      {
+        "requested_address": "0044d0e0",
+        "resolved_address": "0044d0e0",
+        "mapped": true,
+        "memory_block": ".text",
+        "containing_function": "0044d0e0",
+        "instruction_address": "0044d0e0",
+        "instruction": "PUSH EBX",
+        "instruction_bytes": "53"
+      },
+      {
+        "requested_address": "00457d40",
+        "resolved_address": "00457d40",
+        "mapped": true,
+        "memory_block": ".text",
+        "containing_function": "00457d40",
+        "instruction_address": "00457d40",
+        "instruction": "PUSH EBX",
+        "instruction_bytes": "53"
+      }
+    ],
+    "call_site": {
+      "address": "0041a162",
+      "instruction": "JMP 0x00421eb6",
+      "bytes": "e94f7d0000",
+      "owner": "0041a15c"
+    }
+  },
+  "00422100": {
+    "classification": "indirect thunk",
+    "confirmed": [
+      "mapped at 00422100 in the .text block",
+      "six-byte body is JMP [00D8BC84]",
+      "decompiled tail through 00421EB6 calls it",
+      "its return is passed to 00421EB0 by the fallback path"
+    ],
+    "not_confirmed": [
+      "allocation",
+      "source buffer producer",
+      "stored payload retrieval",
+      "article text construction",
+      "DAT offset use",
+      "transformation or decoding"
+    ],
+    "indirect_pointer": {
+      "address": "00d8bc84",
+      "bytes": "a0e2da00345e51007cf84c004cdf4a00",
+      "targets": [
+        {
+          "address": "00dae2a0",
+          "memory_block": ".securom"
+        },
+        {
+          "address": "00515e34",
+          "memory_block": "ars"
+        },
+        {
+          "address": "004cf87c",
+          "memory_block": ".data"
+        },
+        {
+          "address": "004adf4c",
+          "memory_block": ".data"
+        }
+      ]
+    }
+  },
+  "0041a15c": {
+    "classification": "object/text fallback lookup",
+    "confirmed": [
+      "allocates a 256-byte stack lookup buffer",
+      "looks up param_2 in param_1[0x38]",
+      "normalizes param_2 through 0041D7C0",
+      "copies normalized text via 0041D850",
+      "calls the 00422100/00421EB6 chain on fallback"
+    ],
+    "not_confirmed": [
+      "ownership of the returned content",
+      "generation of stored article bytes",
+      "markup processing",
+      "DAT transformation"
+    ],
+    "exact_instruction": {
+      "address": "0041a162",
+      "instruction": "JMP 0x00421eb6",
+      "bytes": "e94f7d0000",
+      "owner": "0041a15c"
+    }
+  },
+  "00470f5e": {
+    "classification": "generic ordinary file/text conversion",
+    "confirmed": [
+      "computes CRT-style text conversion state",
+      "mutates CR/LF and text-mode control bytes",
+      "uses 004DFDE0 handle state",
+      "returns produced character count"
+    ],
+    "article_relationship": "none verified"
+  },
+  "article_relationship": {
+    "zampillare_frame": "101992",
+    "zampillare_frame_offset": 470247094,
+    "stored_payload_bytes": 534,
+    "annotated_markup_bytes": 1540,
+    "rendered_markup_bytes": 1216,
+    "libro_first_frame_offset": 447437121,
+    "libro_rendered_bytes": 9818,
+    "verified_links": []
+  },
+  "compression_relationship": {
+    "0044d0e0_verified": true,
+    "00457d40_verified": true,
+    "00422100_to_inflate": "none verified",
+    "0041a15c_to_inflate": "none verified",
+    "00470f5e_to_article_payload": "none verified"
+  },
+  "stop_reason": [
+    "00422100 is only an indirect thunk.",
+    "Its pointer table includes addresses outside the ordinary .text block.",
+    "Following that table would require protected/inaccessible component analysis.",
+    "No writer, DAT offset, frame ordinal or cache-field source was established.",
+    "No generic conversion instruction was mistaken for article decoding."
+  ],
+  "highest_information_alternative": "Trace 00470F5E back to 0044D0E0 callback/refill ownership or trace the actual DAT cache read from the Procmon/ordinary file-reading side.",
+  "next_experiment": "Correlate a captured ReadFile/00470F5E buffer with exact zampillare frame bytes before tracing backward to the function that fills that buffer.",
+  "primary_pseudocode": {
+    "0041a15c": "\r\nundefined4 FUN_0041a15c(int param_1,undefined4 param_2)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  char *pcVar3;\r\n  undefined4 uStack_104;\r\n  undefined1 auStack_100 [256];\r\n  \r\n  iVar1 = func_0x0041ef80(*(undefined4 *)(param_1 + 0x38),param_2,2);\r\n  if (-1 < iVar1) {\r\n    uVar2 = func_0x0041ef60(*(undefined4 *)(param_1 + 0x38),iVar1);\r\n    return uVar2;\r\n  }\r\n  pcVar3 = (char *)func_0x0041d7c0(param_2,uRam004ded88,0x200);\r\n  if (*pcVar3 != '\\0') {\r\n    func_0x0041d850(auStack_100,param_2);\r\n    iVar1 = func_0x00422100(param_1,auStack_100,&uStack_104);\r\n    if (iVar1 != 0) {\r\n      uVar2 = func_0x00421eb0(iVar1,uStack_104);\r\n      return uVar2;\r\n    }\r\n  }\r\n  return 0;\r\n}\r\n\r\n",
+    "00422100": "\r\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\r\n\r\nvoid FUN_00422100(void)\r\n\r\n{\r\n                    /* WARNING: Could not recover jumptable at 0x00422100. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n  (*_DAT_00d8bc84)();\r\n  return;\r\n}\r\n\r\n",
+    "00421eb6": "\r\nundefined4 FUN_00421eb6(undefined1 param_1)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  char *pcVar3;\r\n  int iVar4;\r\n  undefined1 uStack00000000;\r\n  int in_stack_00000108;\r\n  undefined4 in_stack_0000010c;\r\n  \r\n  uVar2 = in_stack_0000010c;\r\n  iVar4 = in_stack_00000108;\r\n  iVar1 = func_0x0041ef80(*(undefined4 *)(in_stack_00000108 + 0x38),in_stack_0000010c,2);\r\n  if (-1 < iVar1) {\r\n    uVar2 = func_0x0041ef60(*(undefined4 *)(iVar4 + 0x38),iVar1);\r\n    return uVar2;\r\n  }\r\n  pcVar3 = (char *)func_0x0041d7c0(uVar2,uRam004ded88,0x200);\r\n  if (*pcVar3 != '\\0') {\r\n    func_0x0041d850(&param_1,uVar2);\r\n    iVar4 = FUN_00422100(iVar4,&param_1,&uStack00000000);\r\n    if (iVar4 != 0) {\r\n      uVar2 = FUN_00421eb0(iVar4,_uStack00000000);\r\n      return uVar2;\r\n    }\r\n  }\r\n  return 0;\r\n}\r\n\r\n"
+  }
+}

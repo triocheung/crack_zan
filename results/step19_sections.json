@@ -1,0 +1,899 @@
+{
+  "file_bytes": 625448038,
+  "header_bytes": 20010,
+  "header_hex": "000007d0000000006300",
+  "descriptors": [
+    {
+      "bank": 0,
+      "slot": 1,
+      "descriptor_offset": 20,
+      "start": 425089977,
+      "end": 624977402,
+      "bytes": 199887425,
+      "percent": 31.95907778992825,
+      "role": "indexed content frames"
+    },
+    {
+      "bank": 0,
+      "slot": 2,
+      "descriptor_offset": 30,
+      "start": 344796749,
+      "end": 408897221,
+      "bytes": 64100472,
+      "percent": 10.248728608210936,
+      "role": "dense and sparse lexical indexes"
+    },
+    {
+      "bank": 0,
+      "slot": 3,
+      "descriptor_offset": 40,
+      "start": 304434794,
+      "end": 344796739,
+      "bytes": 40361945,
+      "percent": 6.453285092885686,
+      "role": "lexical postings"
+    },
+    {
+      "bank": 0,
+      "slot": 4,
+      "descriptor_offset": 50,
+      "start": 250004368,
+      "end": 250004814,
+      "bytes": 446,
+      "percent": 7.130888145819078e-05,
+      "role": "field names and codes"
+    },
+    {
+      "bank": 0,
+      "slot": 5,
+      "descriptor_offset": 60,
+      "start": 250000010,
+      "end": 250004358,
+      "bytes": 4348,
+      "percent": 0.0006951816515251423,
+      "role": "padded length-prefixed fields, role unknown",
+      "envelope": {
+        "records": 151,
+        "minimum_body": 4,
+        "maximum_body": 198,
+        "odd_length_pad_values": {
+          "0": 74
+        }
+      }
+    },
+    {
+      "bank": 0,
+      "slot": 6,
+      "descriptor_offset": 70,
+      "start": 425085525,
+      "end": 425089967,
+      "bytes": 4442,
+      "percent": 0.0007102108776620705,
+      "role": "padded length-prefixed fields with trailing uint32, role unknown",
+      "envelope": {
+        "records": 201,
+        "minimum_body": 6,
+        "maximum_body": 39,
+        "odd_length_pad_values": {
+          "0": 103
+        },
+        "trailer_min": 0,
+        "trailer_max": 16187090,
+        "trailer_in_content_ordinal_range": 22,
+        "trailer_first_values": [
+          0,
+          65006,
+          132976,
+          199110,
+          263776,
+          329418,
+          398794,
+          468048,
+          535146,
+          600678,
+          665418,
+          735344
+        ],
+        "trailer_matches_dense_field_boundary": 201,
+        "matching_raw_keys": 9,
+        "matching_key_lengths": 201
+      }
+    },
+    {
+      "bank": 0,
+      "slot": 7,
+      "descriptor_offset": 80,
+      "start": 408897231,
+      "end": 425085515,
+      "bytes": 16188284,
+      "percent": 2.588270010689521,
+      "role": "padded length-prefixed fields with trailing uint32, role unknown",
+      "envelope": {
+        "records": 728892,
+        "minimum_body": 2,
+        "maximum_body": 61,
+        "odd_length_pad_values": {
+          "0": 370183
+        },
+        "trailer_min": 0,
+        "trailer_max": 1298819,
+        "trailer_in_content_ordinal_range": 728892,
+        "trailer_first_values": [
+          58902,
+          844,
+          851,
+          850,
+          911,
+          2755,
+          3062,
+          4408,
+          6200,
+          8782,
+          448,
+          846
+        ],
+        "trailer_target_classes_if_ordinal": {
+          "nonnegative marker": 606325,
+          "negative marker": 122567
+        },
+        "sample_target_frequency": {
+          "15690": 31,
+          "15691": 3,
+          "50662": 26,
+          "50663": 3,
+          "50664": 3,
+          "90934": 8,
+          "101992": 5
+        },
+        "slot_2_mask_matches_for_sample_spellings": 0
+      }
+    },
+    {
+      "bank": 0,
+      "slot": 8,
+      "descriptor_offset": 90,
+      "start": 20010,
+      "end": 250000000,
+      "bytes": 249979990,
+      "percent": 39.96814680230878,
+      "role": "unknown"
+    },
+    {
+      "bank": 0,
+      "slot": 9,
+      "descriptor_offset": 100,
+      "start": 250004824,
+      "end": 298710142,
+      "bytes": 48705318,
+      "percent": 7.787268492478667,
+      "role": "unknown"
+    },
+    {
+      "bank": 0,
+      "slot": 10,
+      "descriptor_offset": 110,
+      "start": 298749824,
+      "end": 304434784,
+      "bytes": 5684960,
+      "percent": 0.9089420150999019,
+      "role": "content boundary table"
+    },
+    {
+      "bank": 0,
+      "slot": 11,
+      "descriptor_offset": 120,
+      "start": 298717814,
+      "end": 298749814,
+      "bytes": 32000,
+      "percent": 0.00511633230193297,
+      "role": "unknown"
+    },
+    {
+      "bank": 0,
+      "slot": 12,
+      "descriptor_offset": 130,
+      "start": 298710152,
+      "end": 298710152,
+      "bytes": 0,
+      "percent": 0.0,
+      "role": "empty descriptor"
+    },
+    {
+      "bank": 0,
+      "slot": 13,
+      "descriptor_offset": 140,
+      "start": 298710162,
+      "end": 298717804,
+      "bytes": 7642,
+      "percent": 0.0012218441078553676,
+      "role": "unknown"
+    },
+    {
+      "bank": 0,
+      "slot": 81,
+      "descriptor_offset": 820,
+      "start": 624977412,
+      "end": 625022988,
+      "bytes": 45576,
+      "percent": 0.007286936281028033,
+      "role": "TrueType SFNT",
+      "tables": 17,
+      "table_extent": 45575,
+      "trailing_alignment_bytes": 1
+    },
+    {
+      "bank": 0,
+      "slot": 82,
+      "descriptor_offset": 830,
+      "start": 625022998,
+      "end": 625042690,
+      "bytes": 19692,
+      "percent": 0.0031484629903020017,
+      "role": "TrueType SFNT",
+      "tables": 17,
+      "table_extent": 19691,
+      "trailing_alignment_bytes": 1
+    },
+    {
+      "bank": 0,
+      "slot": 83,
+      "descriptor_offset": 840,
+      "start": 625042700,
+      "end": 625063596,
+      "bytes": 20896,
+      "percent": 0.0033409649931622296,
+      "role": "TrueType SFNT",
+      "tables": 17,
+      "table_extent": 20895,
+      "trailing_alignment_bytes": 1
+    },
+    {
+      "bank": 0,
+      "slot": 84,
+      "descriptor_offset": 850,
+      "start": 625063606,
+      "end": 625084438,
+      "bytes": 20832,
+      "percent": 0.003330732328558364,
+      "role": "TrueType SFNT",
+      "tables": 17,
+      "table_extent": 20830,
+      "trailing_alignment_bytes": 2
+    },
+    {
+      "bank": 0,
+      "slot": 85,
+      "descriptor_offset": 860,
+      "start": 625084448,
+      "end": 625096676,
+      "bytes": 12228,
+      "percent": 0.0019550784808761365,
+      "role": "TrueType SFNT",
+      "tables": 17,
+      "table_extent": 12225,
+      "trailing_alignment_bytes": 3
+    },
+    {
+      "bank": 0,
+      "slot": 86,
+      "descriptor_offset": 870,
+      "start": 625096686,
+      "end": 625146454,
+      "bytes": 49768,
+      "percent": 0.007957175812581253,
+      "role": "TrueType SFNT",
+      "tables": 15,
+      "table_extent": 49768,
+      "trailing_alignment_bytes": 0
+    },
+    {
+      "bank": 1,
+      "slot": 0,
+      "descriptor_offset": 10010,
+      "start": 625426286,
+      "end": 625426516,
+      "bytes": 230,
+      "percent": 3.677363842014322e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 4,
+      "descriptor_offset": 10050,
+      "start": 625426526,
+      "end": 625428132,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 5,
+      "descriptor_offset": 10060,
+      "start": 625428142,
+      "end": 625429748,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 9,
+      "descriptor_offset": 10100,
+      "start": 625429758,
+      "end": 625431064,
+      "bytes": 1306,
+      "percent": 0.00020881031207263935,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 104,
+      "descriptor_offset": 11050,
+      "start": 625431074,
+      "end": 625432680,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 105,
+      "descriptor_offset": 11060,
+      "start": 625432690,
+      "end": 625434296,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 109,
+      "descriptor_offset": 11100,
+      "start": 625434306,
+      "end": 625435612,
+      "bytes": 1306,
+      "percent": 0.00020881031207263935,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 204,
+      "descriptor_offset": 12050,
+      "start": 625435622,
+      "end": 625437228,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 205,
+      "descriptor_offset": 12060,
+      "start": 625437238,
+      "end": 625438844,
+      "bytes": 1606,
+      "percent": 0.00025677592740326095,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 209,
+      "descriptor_offset": 12100,
+      "start": 625438854,
+      "end": 625445772,
+      "bytes": 6918,
+      "percent": 0.0011060870895241342,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 300,
+      "descriptor_offset": 13010,
+      "start": 625445782,
+      "end": 625445956,
+      "bytes": 174,
+      "percent": 2.7820056891760527e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 301,
+      "descriptor_offset": 13020,
+      "start": 625445966,
+      "end": 625446140,
+      "bytes": 174,
+      "percent": 2.7820056891760527e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 302,
+      "descriptor_offset": 13030,
+      "start": 625446150,
+      "end": 625446520,
+      "bytes": 370,
+      "percent": 5.915759224109997e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 303,
+      "descriptor_offset": 13040,
+      "start": 625446530,
+      "end": 625446900,
+      "bytes": 370,
+      "percent": 5.915759224109997e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 304,
+      "descriptor_offset": 13050,
+      "start": 625446910,
+      "end": 625447084,
+      "bytes": 174,
+      "percent": 2.7820056891760527e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 305,
+      "descriptor_offset": 13060,
+      "start": 625447094,
+      "end": 625447268,
+      "bytes": 174,
+      "percent": 2.7820056891760527e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 306,
+      "descriptor_offset": 13070,
+      "start": 625447278,
+      "end": 625447648,
+      "bytes": 370,
+      "percent": 5.915759224109997e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 307,
+      "descriptor_offset": 13080,
+      "start": 625447658,
+      "end": 625448028,
+      "bytes": 370,
+      "percent": 5.915759224109997e-05,
+      "role": "BMP"
+    },
+    {
+      "bank": 1,
+      "slot": 401,
+      "descriptor_offset": 14020,
+      "start": 625413632,
+      "end": 625425074,
+      "bytes": 11442,
+      "percent": 0.0018294085687099078,
+      "role": "RIFF/WAVE"
+    },
+    {
+      "bank": 1,
+      "slot": 402,
+      "descriptor_offset": 14030,
+      "start": 625425084,
+      "end": 625426276,
+      "bytes": 1192,
+      "percent": 0.00019058337824700314,
+      "role": "RIFF/WAVE"
+    },
+    {
+      "bank": 1,
+      "slot": 501,
+      "descriptor_offset": 15020,
+      "start": 625146464,
+      "end": 625177934,
+      "bytes": 31470,
+      "percent": 0.005031593048182206,
+      "role": "cdBook interface INF",
+      "source_basename": "Ric.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 502,
+      "descriptor_offset": 15030,
+      "start": 625177944,
+      "end": 625185811,
+      "bytes": 7867,
+      "percent": 0.0012578183193533337,
+      "role": "cdBook interface INF",
+      "source_basename": "DocAccessorio.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 503,
+      "descriptor_offset": 15040,
+      "start": 625185821,
+      "end": 625212759,
+      "bytes": 26938,
+      "percent": 0.004306992485920948,
+      "role": "cdBook interface INF",
+      "source_basename": "RicSemplice.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 504,
+      "descriptor_offset": 15050,
+      "start": 625212769,
+      "end": 625283522,
+      "bytes": 70753,
+      "percent": 0.011312370604958233,
+      "role": "cdBook interface INF",
+      "source_basename": "RicAvanzata.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 505,
+      "descriptor_offset": 15060,
+      "start": 625283532,
+      "end": 625312146,
+      "bytes": 28614,
+      "percent": 0.004574960390234688,
+      "role": "cdBook interface INF",
+      "source_basename": "RicAnagrammi.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 506,
+      "descriptor_offset": 15070,
+      "start": 625312156,
+      "end": 625331042,
+      "bytes": 18886,
+      "percent": 0.003019595370447065,
+      "role": "cdBook interface INF",
+      "source_basename": "Trov.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 507,
+      "descriptor_offset": 15080,
+      "start": 625331052,
+      "end": 625348015,
+      "bytes": 16963,
+      "percent": 0.0027121357761777805,
+      "role": "cdBook interface INF",
+      "source_basename": "DocTrovato.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 508,
+      "descriptor_offset": 15090,
+      "start": 625348025,
+      "end": 625357427,
+      "bytes": 9402,
+      "percent": 0.001503242384461681,
+      "role": "cdBook interface INF",
+      "source_basename": "Nav.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 509,
+      "descriptor_offset": 15100,
+      "start": 625357437,
+      "end": 625366411,
+      "bytes": 8974,
+      "percent": 0.0014348114399233274,
+      "role": "cdBook interface INF",
+      "source_basename": "DocGiochi.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 510,
+      "descriptor_offset": 15110,
+      "start": 625366421,
+      "end": 625372933,
+      "bytes": 6512,
+      "percent": 0.0010411736234433595,
+      "role": "cdBook interface INF",
+      "source_basename": "DocGuida.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 511,
+      "descriptor_offset": 15120,
+      "start": 625372943,
+      "end": 625389255,
+      "bytes": 16312,
+      "percent": 0.0026080503909103317,
+      "role": "cdBook interface INF",
+      "source_basename": "RicImmediata.inf"
+    },
+    {
+      "bank": 1,
+      "slot": 512,
+      "descriptor_offset": 15130,
+      "start": 625389265,
+      "end": 625413622,
+      "bytes": 24357,
+      "percent": 0.0038943283086931677,
+      "role": "cdBook interface INF",
+      "source_basename": "RicTommaseo.inf"
+    }
+  ],
+  "gaps": [
+    {
+      "start": 250000000,
+      "end": 250000010,
+      "all_zero": true
+    },
+    {
+      "start": 250004358,
+      "end": 250004368,
+      "all_zero": true
+    },
+    {
+      "start": 250004814,
+      "end": 250004824,
+      "all_zero": true
+    },
+    {
+      "start": 298710142,
+      "end": 298710152,
+      "all_zero": true
+    },
+    {
+      "start": 298710152,
+      "end": 298710162,
+      "all_zero": true
+    },
+    {
+      "start": 298717804,
+      "end": 298717814,
+      "all_zero": true
+    },
+    {
+      "start": 298749814,
+      "end": 298749824,
+      "all_zero": true
+    },
+    {
+      "start": 304434784,
+      "end": 304434794,
+      "all_zero": true
+    },
+    {
+      "start": 344796739,
+      "end": 344796749,
+      "all_zero": true
+    },
+    {
+      "start": 408897221,
+      "end": 408897231,
+      "all_zero": true
+    },
+    {
+      "start": 425085515,
+      "end": 425085525,
+      "all_zero": true
+    },
+    {
+      "start": 425089967,
+      "end": 425089977,
+      "all_zero": true
+    },
+    {
+      "start": 624977402,
+      "end": 624977412,
+      "all_zero": true
+    },
+    {
+      "start": 625022988,
+      "end": 625022998,
+      "all_zero": true
+    },
+    {
+      "start": 625042690,
+      "end": 625042700,
+      "all_zero": true
+    },
+    {
+      "start": 625063596,
+      "end": 625063606,
+      "all_zero": true
+    },
+    {
+      "start": 625084438,
+      "end": 625084448,
+      "all_zero": true
+    },
+    {
+      "start": 625096676,
+      "end": 625096686,
+      "all_zero": true
+    },
+    {
+      "start": 625146454,
+      "end": 625146464,
+      "all_zero": true
+    },
+    {
+      "start": 625177934,
+      "end": 625177944,
+      "all_zero": true
+    },
+    {
+      "start": 625185811,
+      "end": 625185821,
+      "all_zero": true
+    },
+    {
+      "start": 625212759,
+      "end": 625212769,
+      "all_zero": true
+    },
+    {
+      "start": 625283522,
+      "end": 625283532,
+      "all_zero": true
+    },
+    {
+      "start": 625312146,
+      "end": 625312156,
+      "all_zero": true
+    },
+    {
+      "start": 625331042,
+      "end": 625331052,
+      "all_zero": true
+    },
+    {
+      "start": 625348015,
+      "end": 625348025,
+      "all_zero": true
+    },
+    {
+      "start": 625357427,
+      "end": 625357437,
+      "all_zero": true
+    },
+    {
+      "start": 625366411,
+      "end": 625366421,
+      "all_zero": true
+    },
+    {
+      "start": 625372933,
+      "end": 625372943,
+      "all_zero": true
+    },
+    {
+      "start": 625389255,
+      "end": 625389265,
+      "all_zero": true
+    },
+    {
+      "start": 625413622,
+      "end": 625413632,
+      "all_zero": true
+    },
+    {
+      "start": 625425074,
+      "end": 625425084,
+      "all_zero": true
+    },
+    {
+      "start": 625426276,
+      "end": 625426286,
+      "all_zero": true
+    },
+    {
+      "start": 625426516,
+      "end": 625426526,
+      "all_zero": true
+    },
+    {
+      "start": 625428132,
+      "end": 625428142,
+      "all_zero": true
+    },
+    {
+      "start": 625429748,
+      "end": 625429758,
+      "all_zero": true
+    },
+    {
+      "start": 625431064,
+      "end": 625431074,
+      "all_zero": true
+    },
+    {
+      "start": 625432680,
+      "end": 625432690,
+      "all_zero": true
+    },
+    {
+      "start": 625434296,
+      "end": 625434306,
+      "all_zero": true
+    },
+    {
+      "start": 625435612,
+      "end": 625435622,
+      "all_zero": true
+    },
+    {
+      "start": 625437228,
+      "end": 625437238,
+      "all_zero": true
+    },
+    {
+      "start": 625438844,
+      "end": 625438854,
+      "all_zero": true
+    },
+    {
+      "start": 625445772,
+      "end": 625445782,
+      "all_zero": true
+    },
+    {
+      "start": 625445956,
+      "end": 625445966,
+      "all_zero": true
+    },
+    {
+      "start": 625446140,
+      "end": 625446150,
+      "all_zero": true
+    },
+    {
+      "start": 625446520,
+      "end": 625446530,
+      "all_zero": true
+    },
+    {
+      "start": 625446900,
+      "end": 625446910,
+      "all_zero": true
+    },
+    {
+      "start": 625447084,
+      "end": 625447094,
+      "all_zero": true
+    },
+    {
+      "start": 625447268,
+      "end": 625447278,
+      "all_zero": true
+    },
+    {
+      "start": 625447648,
+      "end": 625447658,
+      "all_zero": true
+    },
+    {
+      "start": 625448028,
+      "end": 625448038,
+      "all_zero": true
+    }
+  ],
+  "bitmap_numbers_named_in_inf_and_mapped": [
+    1000,
+    1004,
+    1005,
+    1009,
+    1104,
+    1105,
+    1109,
+    1204,
+    1205,
+    1209,
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307
+  ]
+}

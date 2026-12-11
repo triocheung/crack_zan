@@ -1,0 +1,352 @@
+{
+  "functions": [
+    {
+      "entry": "0044d0e0",
+      "body": "[[0044d0e0, 0044d1b6]]",
+      "incoming": [
+        "0044da92 UNCONDITIONAL_CALL",
+        "0040d597 UNCONDITIONAL_JUMP",
+        "00449685 UNCONDITIONAL_JUMP",
+        "0047d39d UNCONDITIONAL_JUMP"
+      ],
+      "calls": [
+        "0044d122 CALL dword ptr [ESI + 0x20]",
+        "0044d149 CALL 0x00457d40",
+        "0044d166 CALL 0x00458170"
+      ],
+      "decompiler_message": "",
+      "inferred_signature": "int FUN_0044d0e0(int *param_1,undefined4 param_2,int param_3);",
+      "pseudocode": "\r\nint FUN_0044d0e0(int *param_1,undefined4 param_2,int param_3)\r\n\r\n{\r\n  int iVar1;\r\n  int iVar2;\r\n  undefined4 uVar3;\r\n  \r\n  if (*param_1 !\u003d 0) {\r\n    return 0;\r\n  }\r\n  *(undefined4 *)(param_1[7] + 0xc) \u003d param_2;\r\n  *(int *)(param_1[7] + 0x10) \u003d param_3;\r\n  iVar1 \u003d param_1[7];\r\n  iVar2 \u003d *(int *)(iVar1 + 0x10);\r\n  do {\r\n    if (iVar2 \u003d\u003d 0) {\r\nLAB_0044d185:\r\n      return param_3 - *(int *)(param_1[7] + 0x10);\r\n    }\r\n    uVar3 \u003d 0;\r\n    if (*(int *)(iVar1 + 4) \u003d\u003d 0) {\r\n      iVar1 \u003d (*(code *)param_1[8])(param_1,param_1[6],param_1[3]);\r\n      if (0 \u003c iVar1) {\r\n        *(int *)param_1[7] \u003d param_1[6];\r\n        *(int *)(param_1[7] + 4) \u003d iVar1;\r\n      }\r\n      if (iVar1 \u003c param_1[3]) {\r\n        uVar3 \u003d 4;\r\n      }\r\n    }\r\n    iVar2 \u003d FUN_00457d40(param_1[7],uVar3);\r\n    if (iVar2 \u003d\u003d 2) {\r\n      if (param_1[5] \u003d\u003d 0) {\r\n        return -1;\r\n      }\r\n      iVar1 \u003d FUN_00458170(param_1[7],param_1[5],param_1[2]);\r\n      iVar2 \u003d 0;\r\n      if (iVar1 !\u003d 0) {\r\n        return -1;\r\n      }\r\n    }\r\n    if (iVar2 \u003d\u003d 1) {\r\n      *param_1 \u003d -1;\r\n      return param_3 - *(int *)(param_1[7] + 0x10);\r\n    }\r\n    iVar1 \u003d param_1[7];\r\n    if (iVar2 !\u003d 0) {\r\n      if (param_3 \u003d\u003d *(int *)(iVar1 + 0x10)) {\r\n        return -1;\r\n      }\r\n      goto LAB_0044d185;\r\n    }\r\n    iVar2 \u003d *(int *)(iVar1 + 0x10);\r\n  } while( true );\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "00457d40",
+      "body": "[[00457d40, 00457d96] [00458110, 00458119]]",
+      "incoming": [
+        "0044d149 UNCONDITIONAL_CALL"
+      ],
+      "calls": [],
+      "decompiler_message": "",
+      "inferred_signature": "uint FUN_00457d40(int *param_1,int param_2);",
+      "pseudocode": "\r\nuint FUN_00457d40(int *param_1,int param_2)\r\n\r\n{\r\n  byte bVar1;\r\n  undefined4 *puVar2;\r\n  undefined4 uVar3;\r\n  uint uVar4;\r\n  uint uVar5;\r\n  \r\n  if (((param_1 \u003d\u003d (int *)0x0) || (param_1[7] \u003d\u003d 0)) || (*param_1 \u003d\u003d 0)) {\r\nLAB_00458110:\r\n    return 0xfffffffe;\r\n  }\r\n  uVar5 \u003d (param_2 !\u003d 4) - 1 \u0026 0xfffffffb;\r\n  uVar4 \u003d 0xfffffffb;\r\n  do {\r\n    puVar2 \u003d (undefined4 *)param_1[7];\r\n    switch(*puVar2) {\r\n    case 0:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      puVar2[1] \u003d (uint)*(byte *)*param_1;\r\n      puVar2 \u003d (undefined4 *)param_1[7];\r\n      uVar3 \u003d puVar2[1];\r\n      *param_1 \u003d *param_1 + 1;\r\n      if (((byte)uVar3 \u0026 0xf) !\u003d 8) {\r\n        *puVar2 \u003d 0xd;\r\n        param_1[6] \u003d 0x4c221c;\r\n        *(undefined4 *)(param_1[7] + 4) \u003d 5;\r\n        uVar4 \u003d uVar5;\r\n        break;\r\n      }\r\n      if ((uint)puVar2[4] \u003c ((uint)puVar2[1] \u003e\u003e 4) + 8) {\r\n        *puVar2 \u003d 0xd;\r\n        param_1[6] \u003d 0x4c2208;\r\n        *(undefined4 *)(param_1[7] + 4) \u003d 5;\r\n        uVar4 \u003d uVar5;\r\n        break;\r\n      }\r\n      *puVar2 \u003d 1;\r\n      uVar4 \u003d uVar5;\r\n    case 1:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      puVar2 \u003d (undefined4 *)param_1[7];\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      bVar1 \u003d *(byte *)*param_1;\r\n      *param_1 \u003d (int)((byte *)*param_1 + 1);\r\n      if ((puVar2[1] * 0x100 + (uint)bVar1) % 0x1f \u003d\u003d 0) {\r\n        if ((bVar1 \u0026 0x20) !\u003d 0) {\r\n          *(undefined4 *)param_1[7] \u003d 2;\r\n          uVar4 \u003d uVar5;\r\n          goto code_r0x00458000;\r\n        }\r\n        *puVar2 \u003d 7;\r\n        uVar4 \u003d uVar5;\r\n      }\r\n      else {\r\n        *puVar2 \u003d 0xd;\r\n        param_1[6] \u003d 0x4c21f0;\r\n        *(undefined4 *)(param_1[7] + 4) \u003d 5;\r\n        uVar4 \u003d uVar5;\r\n      }\r\n      break;\r\n    case 2:\r\ncode_r0x00458000:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) \u003d (uint)*(byte *)*param_1 \u003c\u003c 0x18;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 3;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x00458038:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x10000;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 4;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x00458075:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x100;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 5;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x004580ae:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1;\r\n      *param_1 \u003d *param_1 + 1;\r\n      param_1[0xc] \u003d ((undefined4 *)param_1[7])[2];\r\n      *(undefined4 *)param_1[7] \u003d 6;\r\n      return 2;\r\n    case 3:\r\n      goto code_r0x00458038;\r\n    case 4:\r\n      goto code_r0x00458075;\r\n    case 5:\r\n      goto code_r0x004580ae;\r\n    case 6:\r\n      *(undefined4 *)param_1[7] \u003d 0xd;\r\n      param_1[6] \u003d 0x4c21c8;\r\n      *(undefined4 *)(param_1[7] + 4) \u003d 0;\r\n      return 0xfffffffe;\r\n    case 7:\r\n      uVar4 \u003d func_0x0045a4b0(puVar2[5],param_1,uVar4);\r\n      if (uVar4 \u003d\u003d 0xfffffffd) {\r\n        *(undefined4 *)param_1[7] \u003d 0xd;\r\n        *(undefined4 *)(param_1[7] + 4) \u003d 0;\r\n        uVar4 \u003d 0xfffffffd;\r\n      }\r\n      else {\r\n        if (uVar4 \u003d\u003d 0) {\r\n          uVar4 \u003d uVar5;\r\n        }\r\n        if (uVar4 !\u003d 1) {\r\n          return uVar4;\r\n        }\r\n        func_0x0045a390(*(undefined4 *)(param_1[7] + 0x14),param_1,param_1[7] + 4);\r\n        puVar2 \u003d (undefined4 *)param_1[7];\r\n        if (puVar2[3] \u003d\u003d 0) {\r\n          *puVar2 \u003d 8;\r\n          uVar4 \u003d uVar5;\r\n          goto code_r0x00457ef2;\r\n        }\r\n        *puVar2 \u003d 0xc;\r\n        uVar4 \u003d uVar5;\r\n      }\r\n      break;\r\n    case 8:\r\ncode_r0x00457ef2:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) \u003d (uint)*(byte *)*param_1 \u003c\u003c 0x18;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 9;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x00457f27:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x10000;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 10;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x00457f61:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x100;\r\n      *param_1 \u003d *param_1 + 1;\r\n      *(undefined4 *)param_1[7] \u003d 0xb;\r\n      uVar4 \u003d uVar5;\r\ncode_r0x00457f9b:\r\n      if (param_1[1] \u003d\u003d 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] \u003d param_1[1] + -1;\r\n      param_1[2] \u003d param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) \u003d *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1;\r\n      *param_1 \u003d *param_1 + 1;\r\n      puVar2 \u003d (undefined4 *)param_1[7];\r\n      if (puVar2[1] \u003d\u003d puVar2[2]) {\r\n        *(undefined4 *)param_1[7] \u003d 0xc;\r\ncode_r0x00458123:\r\n        return 1;\r\n      }\r\n      *puVar2 \u003d 0xd;\r\n      param_1[6] \u003d 0x4c21d8;\r\n      *(undefined4 *)(param_1[7] + 4) \u003d 5;\r\n      uVar4 \u003d uVar5;\r\n      break;\r\n    case 9:\r\n      goto code_r0x00457f27;\r\n    case 10:\r\n      goto code_r0x00457f61;\r\n    case 0xb:\r\n      goto code_r0x00457f9b;\r\n    case 0xc:\r\n      goto code_r0x00458123;\r\n    case 0xd:\r\n      return 0xfffffffd;\r\n    default:\r\n      goto LAB_00458110;\r\n    }\r\n  } while( true );\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "00458170",
+      "body": "[[00458170, 004581f1]]",
+      "incoming": [
+        "0044d166 UNCONDITIONAL_CALL"
+      ],
+      "calls": [
+        "00458196 CALL 0x0045b230",
+        "004581d0 CALL 0x0045b1f0"
+      ],
+      "decompiler_message": "",
+      "inferred_signature": "undefined4 FUN_00458170(int param_1,int param_2,uint param_3);",
+      "pseudocode": "\r\nundefined4 FUN_00458170(int param_1,int param_2,uint param_3)\r\n\r\n{\r\n  int iVar1;\r\n  uint uVar2;\r\n  uint uVar3;\r\n  \r\n  if (((param_1 \u003d\u003d 0) || (*(int **)(param_1 + 0x1c) \u003d\u003d (int *)0x0)) ||\r\n     (**(int **)(param_1 + 0x1c) !\u003d 6)) {\r\n    return 0xfffffffe;\r\n  }\r\n  iVar1 \u003d FUN_0045b230(1,param_2,param_3);\r\n  if (iVar1 !\u003d *(int *)(param_1 + 0x30)) {\r\n    return 0xfffffffd;\r\n  }\r\n  *(undefined4 *)(param_1 + 0x30) \u003d 1;\r\n  uVar2 \u003d 1 \u003c\u003c ((byte)*(undefined4 *)(*(int *)(param_1 + 0x1c) + 0x10) \u0026 0x1f);\r\n  uVar3 \u003d param_3;\r\n  if (uVar2 \u003c\u003d param_3) {\r\n    uVar3 \u003d uVar2 - 1;\r\n    param_2 \u003d param_2 + (param_3 - uVar3);\r\n  }\r\n  func_0x0045b1f0(*(undefined4 *)(*(int *)(param_1 + 0x1c) + 0x14),param_2,uVar3);\r\n  **(undefined4 **)(param_1 + 0x1c) \u003d 7;\r\n  return 0;\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "00457c30",
+      "body": "[[00457c30, 00457d3d]]",
+      "incoming": [],
+      "calls": [
+        "00457c93 CALL dword ptr [ESI + 0x20]",
+        "00457cf1 CALL 0x0045a410",
+        "00457d08 CALL 0x00457be0",
+        "00457d18 CALL 0x00457b90",
+        "00457d26 CALL 0x00457be0"
+      ],
+      "decompiler_message": "",
+      "inferred_signature": "undefined4 FUN_00457c30(int param_1,int param_2,char *param_3,int param_4);",
+      "pseudocode": "\r\nundefined4 FUN_00457c30(int param_1,int param_2,char *param_3,int param_4)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  \r\n  if (((param_3 \u003d\u003d (char *)0x0) || (*param_3 !\u003d DAT_004c12e4)) || (param_4 !\u003d 0x38)) {\r\n    return 0xfffffffa;\r\n  }\r\n  if (param_1 \u003d\u003d 0) {\r\n    return 0xfffffffe;\r\n  }\r\n  *(undefined4 *)(param_1 + 0x18) \u003d 0;\r\n  if (*(int *)(param_1 + 0x20) \u003d\u003d 0) {\r\n    *(undefined **)(param_1 + 0x20) \u003d \u0026UNK_0045b360;\r\n    *(undefined4 *)(param_1 + 0x28) \u003d 0;\r\n  }\r\n  if (*(int *)(param_1 + 0x24) \u003d\u003d 0) {\r\n    *(undefined **)(param_1 + 0x24) \u003d \u0026UNK_0045b380;\r\n  }\r\n  iVar1 \u003d (**(code **)(param_1 + 0x20))(*(undefined4 *)(param_1 + 0x28),1,0x18);\r\n  *(int *)(param_1 + 0x1c) \u003d iVar1;\r\n  if (iVar1 \u003d\u003d 0) {\r\n    return 0xfffffffc;\r\n  }\r\n  *(undefined4 *)(iVar1 + 0x14) \u003d 0;\r\n  *(undefined4 *)(*(int *)(param_1 + 0x1c) + 0xc) \u003d 0;\r\n  if (param_2 \u003c 0) {\r\n    param_2 \u003d -param_2;\r\n    *(undefined4 *)(*(int *)(param_1 + 0x1c) + 0xc) \u003d 1;\r\n  }\r\n  if ((param_2 \u003c 8) || (0xf \u003c param_2)) {\r\n    func_0x00457be0(param_1);\r\n    return 0xfffffffe;\r\n  }\r\n  *(int *)(*(int *)(param_1 + 0x1c) + 0x10) \u003d param_2;\r\n  uVar2 \u003d func_0x0045a410(param_1,~-(uint)(*(int *)(*(int *)(param_1 + 0x1c) + 0xc) !\u003d 0) \u0026 0x45b230\r\n                          ,1 \u003c\u003c ((byte)param_2 \u0026 0x1f));\r\n  *(undefined4 *)(*(int *)(param_1 + 0x1c) + 0x14) \u003d uVar2;\r\n  if (*(int *)(*(int *)(param_1 + 0x1c) + 0x14) \u003d\u003d 0) {\r\n    func_0x00457be0();\r\n    return 0xfffffffc;\r\n  }\r\n  func_0x00457b90(param_1);\r\n  return 0;\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "0044da80",
+      "body": "[[0044da80, 0044da9a]]",
+      "incoming": [],
+      "calls": [
+        "0044da92 CALL 0x0044d0e0"
+      ],
+      "decompiler_message": "",
+      "inferred_signature": "void FUN_0044da80(int param_1,undefined4 param_2,undefined4 param_3);",
+      "pseudocode": "\r\nvoid FUN_0044da80(int param_1,undefined4 param_2,undefined4 param_3)\r\n\r\n{\r\n  FUN_0044d0e0(*(undefined4 *)(param_1 + 0x1c),param_2,param_3);\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "0041d920",
+      "body": "[[0041d920, 0041d94c]]",
+      "incoming": [
+        "0040e6f2 UNCONDITIONAL_CALL",
+        "0040e771 UNCONDITIONAL_CALL",
+        "0040e816 UNCONDITIONAL_CALL"
+      ],
+      "calls": [],
+      "decompiler_message": "",
+      "inferred_signature": "int FUN_0041d920(byte *param_1,byte *param_2);",
+      "pseudocode": "\r\nint FUN_0041d920(byte *param_1,byte *param_2)\r\n\r\n{\r\n  byte bVar1;\r\n  \r\n  bVar1 \u003d *param_2;\r\n  if (bVar1 !\u003d 0) {\r\n    do {\r\n      if (*param_1 !\u003d bVar1) {\r\n        return (-(uint)(*param_1 \u003c *param_2) \u0026 0xfffffffe) + 1;\r\n      }\r\n      bVar1 \u003d param_2[1];\r\n      param_2 \u003d param_2 + 1;\r\n      param_1 \u003d param_1 + 1;\r\n    } while (bVar1 !\u003d 0);\r\n  }\r\n  return 0;\r\n}\r\n\r\n"
+    },
+    {
+      "entry": "0045b230",
+      "body": "[[0045b230, 0045b35d]]",
+      "incoming": [
+        "00458196 UNCONDITIONAL_CALL"
+      ],
+      "calls": [],
+      "decompiler_message": "",
+      "inferred_signature": "uint FUN_0045b230(uint param_1,byte *param_2,uint param_3);",
+      "pseudocode": "\r\nuint FUN_0045b230(uint param_1,byte *param_2,uint param_3)\r\n\r\n{\r\n  uint uVar1;\r\n  uint uVar2;\r\n  int iVar3;\r\n  int iVar4;\r\n  int iVar5;\r\n  int iVar6;\r\n  int iVar7;\r\n  int iVar8;\r\n  int iVar9;\r\n  int iVar10;\r\n  int iVar11;\r\n  int iVar12;\r\n  int iVar13;\r\n  int iVar14;\r\n  int iVar15;\r\n  int iVar16;\r\n  int iVar17;\r\n  uint uVar18;\r\n  byte *pbVar19;\r\n  \r\n  uVar2 \u003d param_1 \u0026 0xffff;\r\n  param_1 \u003d param_1 \u003e\u003e 0x10;\r\n  if (param_2 \u003d\u003d (byte *)0x0) {\r\n    return 1;\r\n  }\r\n  while (param_3 !\u003d 0) {\r\n    uVar1 \u003d param_3;\r\n    if (0x15af \u003c param_3) {\r\n      uVar1 \u003d 0x15b0;\r\n    }\r\n    param_3 \u003d param_3 - uVar1;\r\n    if (0xf \u003c (int)uVar1) {\r\n      uVar18 \u003d uVar1 \u003e\u003e 4;\r\n      uVar1 \u003d uVar1 + uVar18 * -0x10;\r\n      pbVar19 \u003d param_2;\r\n      do {\r\n        param_2 \u003d pbVar19 + 0x10;\r\n        iVar3 \u003d uVar2 + *pbVar19;\r\n        iVar4 \u003d iVar3 + (uint)pbVar19[1];\r\n        iVar5 \u003d iVar4 + (uint)pbVar19[2];\r\n        iVar6 \u003d iVar5 + (uint)pbVar19[3];\r\n        iVar7 \u003d iVar6 + (uint)pbVar19[4];\r\n        iVar8 \u003d iVar7 + (uint)pbVar19[5];\r\n        iVar9 \u003d iVar8 + (uint)pbVar19[6];\r\n        iVar10 \u003d iVar9 + (uint)pbVar19[7];\r\n        iVar11 \u003d iVar10 + (uint)pbVar19[8];\r\n        iVar12 \u003d iVar11 + (uint)pbVar19[9];\r\n        iVar13 \u003d iVar12 + (uint)pbVar19[10];\r\n        iVar14 \u003d iVar13 + (uint)pbVar19[0xb];\r\n        iVar15 \u003d iVar14 + (uint)pbVar19[0xc];\r\n        iVar16 \u003d iVar15 + (uint)pbVar19[0xd];\r\n        iVar17 \u003d iVar16 + (uint)pbVar19[0xe];\r\n        uVar2 \u003d iVar17 + (uint)pbVar19[0xf];\r\n        param_1 \u003d param_1 + iVar3 + iVar4 + iVar5 + iVar6 + iVar7 + iVar8 + iVar9 + iVar10 + iVar11\r\n                  + iVar12 + iVar13 + iVar14 + iVar15 + iVar16 + iVar17 + uVar2;\r\n        uVar18 \u003d uVar18 - 1;\r\n        pbVar19 \u003d param_2;\r\n      } while (uVar18 !\u003d 0);\r\n    }\r\n    for (; uVar1 !\u003d 0; uVar1 \u003d uVar1 - 1) {\r\n      uVar2 \u003d uVar2 + *param_2;\r\n      param_2 \u003d param_2 + 1;\r\n      param_1 \u003d param_1 + uVar2;\r\n    }\r\n    uVar2 \u003d uVar2 % 0xfff1;\r\n    param_1 \u003d param_1 % 0xfff1;\r\n  }\r\n  return param_1 \u003c\u003c 0x10 | uVar2;\r\n}\r\n\r\n"
+    }
+  ],
+  "windows": [
+    {
+      "start": "0040d580",
+      "listing": [
+        "0040d580 PUSH ESI",
+        "0040d581 MOV ESI,dword ptr [ESP + 0x8]",
+        "0040d585 PUSH 0x2710",
+        "0040d58a MOV EAX,dword ptr [ESI + 0x20]",
+        "0040d58d MOV ECX,dword ptr [ESI + 0x14]",
+        "0040d590 PUSH EAX",
+        "0040d591 PUSH ECX",
+        "0040d592 PUSH 0x40d5a0",
+        "0040d597 JMP 0x0044d0e0"
+      ]
+    },
+    {
+      "start": "00449670",
+      "listing": [
+        "00449670 MOV EAX,dword ptr [ESP + 0x4]",
+        "00449674 MOV ECX,dword ptr [EAX + 0x4c]",
+        "00449677 MOV EDX,dword ptr [EAX + 0x58]",
+        "0044967a MOV EAX,dword ptr [EAX + 0x40]",
+        "0044967d PUSH ECX",
+        "0044967e PUSH EDX",
+        "0044967f PUSH EAX",
+        "00449680 PUSH 0x44969a",
+        "00449685 JMP 0x0044d0e0"
+      ]
+    },
+    {
+      "start": "0047d39d",
+      "listing": [
+        "0047d39d JMP 0x0044d0e0"
+      ]
+    },
+    {
+      "start": "0040e6ec",
+      "listing": [
+        "0040e6ec PUSH 0x4a3874",
+        "0040e6f1 PUSH EBX",
+        "0040e6f2 CALL 0x0041d920",
+        "0040e6f7 ADD ESP,0x8",
+        "0040e6fa TEST EAX,EAX",
+        "0040e6fc JNZ 0x0040e76b",
+        "0040e6fe MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e701 TEST EAX,EAX",
+        "0040e703 JZ 0x0040e810",
+        "0040e709 LEA EDX,[EBX + 0x6]",
+        "0040e70c PUSH EDX",
+        "0040e70d CALL 0x0041dc90",
+        "0040e712 PUSH EAX",
+        "0040e713 MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e716 PUSH EAX",
+        "0040e717 CALL 0x00446c60",
+        "0040e71c MOV ECX,dword ptr [ESI + 0x2c]",
+        "0040e71f PUSH ECX",
+        "0040e720 CALL 0x00447240",
+        "0040e725 CALL 0x004495b0",
+        "0040e72a MOV EDX,dword ptr [ESI + 0x2c]",
+        "0040e72d MOV EDI,EAX",
+        "0040e72f PUSH EDX",
+        "0040e730 CALL 0x00446d50",
+        "0040e735 PUSH EAX",
+        "0040e736 MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e739 PUSH EAX",
+        "0040e73a CALL 0x0040e4e0",
+        "0040e73f MOV ECX,dword ptr [ESI + 0x2c]",
+        "0040e742 PUSH 0x0",
+        "0040e744 PUSH ECX",
+        "0040e745 PUSH EDI",
+        "0040e746 CALL 0x00449940",
+        "0040e74b ADD ESP,0x28",
+        "0040e74e TEST EAX,EAX",
+        "0040e750 JNZ 0x0040e75d",
+        "0040e752 PUSH EDI",
+        "0040e753 CALL 0x00449640",
+        "0040e758 ADD ESP,0x4",
+        "0040e75b MOV EDI,EAX",
+        "0040e75d MOV EDX,dword ptr [ESI + 0x2c]",
+        "0040e760 PUSH EDX",
+        "0040e761 CALL 0x0040e540",
+        "0040e766 JMP 0x0040e80d"
+      ]
+    },
+    {
+      "start": "0040e76b",
+      "listing": [
+        "0040e76b PUSH 0x4a386c",
+        "0040e770 PUSH EBX",
+        "0040e771 CALL 0x0041d920",
+        "0040e776 ADD ESP,0x8",
+        "0040e779 TEST EAX,EAX",
+        "0040e77b JNZ 0x0040e7dc",
+        "0040e77d CALL 0x004495b0",
+        "0040e782 MOV EDI,EAX",
+        "0040e784 MOV EAX,dword ptr [ESI + 0x1c]",
+        "0040e787 PUSH 0x400",
+        "0040e78c PUSH EAX",
+        "0040e78d CALL 0x00446b90",
+        "0040e792 MOV EDX,dword ptr [ESI + 0x18]",
+        "0040e795 ADD ESP,0x8",
+        "0040e798 LEA ECX,[EBX + 0x6]",
+        "0040e79b MOV EBP,EAX",
+        "0040e79d PUSH ECX",
+        "0040e79e PUSH EDX",
+        "0040e79f CALL 0x0041df70",
+        "0040e7a4 ADD ESP,0x4",
+        "0040e7a7 PUSH EAX",
+        "0040e7a8 LEA EAX,[ESP + 0x18]",
+        "0040e7ac PUSH 0x4a3840",
+        "0040e7b1 PUSH EAX",
+        "0040e7b2 CALL 0x0041dc10",
+        "0040e7b7 LEA ECX,[ESP + 0x20]",
+        "0040e7bb PUSH 0x4a382c",
+        "0040e7c0 PUSH ECX",
+        "0040e7c1 PUSH EBP",
+        "0040e7c2 CALL 0x004469f0",
+        "0040e7c7 LEA EDX,[ESP + 0x2c]",
+        "0040e7cb PUSH EDX",
+        "0040e7cc PUSH EBP",
+        "0040e7cd PUSH EDI",
+        "0040e7ce CALL 0x00449940",
+        "0040e7d3 ADD ESP,0x28",
+        "0040e7d6 TEST EAX,EAX",
+        "0040e7d8 JNZ 0x0040e807",
+        "0040e7da JMP 0x0040e7fc"
+      ]
+    },
+    {
+      "start": "0040e810",
+      "listing": [
+        "0040e810 PUSH 0x4a3864",
+        "0040e815 PUSH EBX",
+        "0040e816 CALL 0x0041d920",
+        "0040e81b ADD ESP,0x8",
+        "0040e81e TEST EAX,EAX",
+        "0040e820 JNZ 0x0040e8a7",
+        "0040e826 MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e829 TEST EAX,EAX",
+        "0040e82b JZ 0x0040e8a7",
+        "0040e82d LEA ECX,[EBX + 0x7]",
+        "0040e830 PUSH ECX",
+        "0040e831 CALL 0x0041dc90",
+        "0040e836 MOV EDX,dword ptr [ESI + 0x2c]",
+        "0040e839 PUSH EAX",
+        "0040e83a PUSH EDX",
+        "0040e83b CALL 0x00446c60",
+        "0040e840 MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e843 PUSH EAX",
+        "0040e844 CALL 0x00447240",
+        "0040e849 CALL 0x004495b0",
+        "0040e84e MOV ECX,dword ptr [ESI + 0x2c]",
+        "0040e851 MOV EDI,EAX",
+        "0040e853 PUSH ECX",
+        "0040e854 CALL 0x00446d50",
+        "0040e859 MOV EDX,dword ptr [ESI + 0x2c]",
+        "0040e85c PUSH EAX",
+        "0040e85d PUSH EDX",
+        "0040e85e CALL 0x0040e4e0",
+        "0040e863 MOV EAX,dword ptr [ESI + 0x44]",
+        "0040e866 PUSH EAX",
+        "0040e867 CALL 0x0041df60",
+        "0040e86c MOV ECX,dword ptr [ESI + 0x44]",
+        "0040e86f ADD ESP,0x20",
+        "0040e872 PUSH EAX",
+        "0040e873 PUSH ECX",
+        "0040e874 CALL 0x0041df70",
+        "0040e879 MOV EDX,dword ptr [ESI + 0x2c]",
+        "0040e87c ADD ESP,0x4",
+        "0040e87f PUSH EAX",
+        "0040e880 PUSH 0x0",
+        "0040e882 PUSH EDX",
+        "0040e883 PUSH EDI",
+        "0040e884 CALL 0x00449b40",
+        "0040e889 ADD ESP,0x14",
+        "0040e88c TEST EAX,EAX",
+        "0040e88e JNZ 0x0040e89b",
+        "0040e890 PUSH EDI",
+        "0040e891 CALL 0x00449640",
+        "0040e896 ADD ESP,0x4",
+        "0040e899 MOV EDI,EAX",
+        "0040e89b MOV EAX,dword ptr [ESI + 0x2c]",
+        "0040e89e PUSH EAX",
+        "0040e89f CALL 0x0040e540",
+        "0040e8a4 ADD ESP,0x4"
+      ]
+    },
+    {
+      "start": "00449b40",
+      "listing": [
+        "00449b40 JMP dword ptr [0x00d8c19c]"
+      ]
+    },
+    {
+      "start": "00449940",
+      "listing": [
+        "00449940 JMP dword ptr [0x00d8ba3c]"
+      ]
+    },
+    {
+      "start": "0040d5a0",
+      "listing": [
+        "0040d5a0 ADD ESP,0xc",
+        "0040d5a3 TEST EAX,EAX",
+        "0040d5a5 JGE 0x0040d5a9",
+        "0040d5a7 XOR EAX,EAX",
+        "0040d5a9 MOV ECX,dword ptr [ESI + 0x20]",
+        "0040d5ac MOV dword ptr [ESI + 0x28],ECX",
+        "0040d5af LEA EDX,[EAX + ECX*0x1]",
+        "0040d5b2 INC ECX",
+        "0040d5b3 MOV dword ptr [ESI + 0x24],EDX",
+        "0040d5b6 MOVSX EAX,byte ptr [ECX + -0x1]",
+        "0040d5ba MOV dword ptr [ESI + 0x28],ECX",
+        "0040d5bd POP ESI",
+        "0040d5be RET"
+      ]
+    },
+    {
+      "start": "0044969a",
+      "listing": [
+        "0044969a ADD ESP,0xc",
+        "0044969d RET"
+      ]
+    },
+    {
+      "start": "00457e8b",
+      "listing": [
+        "00457e8b CALL 0x0045a4b0"
+      ]
+    },
+    {
+      "start": "00457ecf",
+      "listing": [
+        "00457ecf CALL 0x0045a390"
+      ]
+    },
+    {
+      "start": "00404634",
+      "listing": [
+        "00404634 PUSH 0x4a1a0c",
+        "00404639 JMP 0x0040464e"
+      ]
+    },
+    {
+      "start": "0040464e",
+      "listing": [
+        "0040464e PUSH 0x0",
+        "00404650 PUSH EBX",
+        "00404651 CALL 0x00419e50",
+        "00404656 ADD ESP,0x20",
+        "00404659 TEST EAX,EAX",
+        "0040465b PUSH 0x0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1136 @@
+{
+  "encoding": "Windows-1252",
+  "byte_length": 1216,
+  "sha256": "1fffd5a0d920f59ce5f400fabfdc265617268c26f051c16578db65255cd10595",
+  "markup": "{f|4|11}FLESSIONE{lh-}{ql}{le|6pt}{cf|8323072}{f|0|18}{inl|6}zampilla{pfo|82|0|-100ury|12}re {cf}{f|5|13}({fsnp|120}o {cf|8323072}{f|0|16}z{pfu|86|0|100ury|12}-{cf}{f|5|13}{fsnp|120}){ql}{f|0|18}{le|3pt}{il|18}{inl|6}{cf}{pf|91|5|13}{fsnp|120}{f|1|11}{f|1|11}vc. onomat.{fsnp|120}; {cf|8323199}av. 1400{cf}{cf}{fsnp|120}{pf|93|5|13}{ql}{le|6pt}{il|6}{inl|6}{lh|1|Z_72_C00000002}{cf|127}{f|3|16}A{cf|127}{lh-} {f|0|11}v. intr. {f|1|11}({fsnp|120}aus. {f|6|13}essere {f|1|11}o {f|6|13}avere{f|1|11}{fsnp|120}){ql}{le|3pt}{il|18}{inl|6}{cf}{cf|32512}{pf|183|8|13}{cf} {f|5|13}Sgorgare con impeto formando uno zampillo{fsnp|80}: {cf}{f|6|13}l'acqua da viva pomice zampilla {cf}{f|5|13}({fsnp|120}{f|5|12}POLIZIANO{f|5|13}{fsnp|120}){cf}{fsnp|120}; {f|6|13}un getto di sangue zampilla dalla ferita{f|5|13}. {cf|32512}{f|0|12}SIN.{cf} {f|5|13}Sprizzare.{ql}{le|6pt}{il|6}{inl|6}{lh|1|Z_72_V00000000}{cf|127}{f|3|16}B{cf|127}{lh-} {f|0|11}v. tr.{ql}{le|3pt}{il|18}{inl|6}{cf}{cf|32512}{pf|183|8|13}{cf} {f|5|13}{cf}({fsnp|120}{f|2|11}raro{cf}{f|5|13}, {cf}{f|2|11}lett.{f|5|13}{fsnp|120}){cf} Fare zampillare{fsnp|80}: {cf}{f|6|13}La ferita zampillava sangue {cf}{f|5|13}({fsnp|120}{f|5|12}NIEVO{f|5|13}{fsnp|120}){cf}.{ql}",
+  "command_counts": {
+    "f": 35,
+    "lh-": 3,
+    "ql": 7,
+    "le": 6,
+    "cf": 30,
+    "inl": 6,
+    "pfo": 1,
+    "fsnp": 16,
+    "pfu": 1,
+    "il": 5,
+    "pf": 4,
+    "lh": 2
+  },
+  "commands": [
+    {
+      "start": 0,
+      "end": 8,
+      "name": "f",
+      "arguments": [
+        "4",
+        "11"
+      ],
+      "raw": "{f|4|11}"
+    },
+    {
+      "start": 17,
+      "end": 22,
+      "name": "lh-",
+      "arguments": [],
+      "raw": "{lh-}"
+    },
+    {
+      "start": 22,
+      "end": 26,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 26,
+      "end": 34,
+      "name": "le",
+      "arguments": [
+        "6pt"
+      ],
+      "raw": "{le|6pt}"
+    },
+    {
+      "start": 34,
+      "end": 46,
+      "name": "cf",
+      "arguments": [
+        "8323072"
+      ],
+      "raw": "{cf|8323072}"
+    },
+    {
+      "start": 46,
+      "end": 54,
+      "name": "f",
+      "arguments": [
+        "0",
+        "18"
+      ],
+      "raw": "{f|0|18}"
+    },
+    {
+      "start": 54,
+      "end": 61,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 69,
+      "end": 90,
+      "name": "pfo",
+      "arguments": [
+        "82",
+        "0",
+        "-100ury",
+        "12"
+      ],
+      "raw": "{pfo|82|0|-100ury|12}"
+    },
+    {
+      "start": 93,
+      "end": 97,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 97,
+      "end": 105,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 106,
+      "end": 116,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 118,
+      "end": 130,
+      "name": "cf",
+      "arguments": [
+        "8323072"
+      ],
+      "raw": "{cf|8323072}"
+    },
+    {
+      "start": 130,
+      "end": 138,
+      "name": "f",
+      "arguments": [
+        "0",
+        "16"
+      ],
+      "raw": "{f|0|16}"
+    },
+    {
+      "start": 139,
+      "end": 159,
+      "name": "pfu",
+      "arguments": [
+        "86",
+        "0",
+        "100ury",
+        "12"
+      ],
+      "raw": "{pfu|86|0|100ury|12}"
+    },
+    {
+      "start": 160,
+      "end": 164,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 164,
+      "end": 172,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 172,
+      "end": 182,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 183,
+      "end": 187,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 187,
+      "end": 195,
+      "name": "f",
+      "arguments": [
+        "0",
+        "18"
+      ],
+      "raw": "{f|0|18}"
+    },
+    {
+      "start": 195,
+      "end": 203,
+      "name": "le",
+      "arguments": [
+        "3pt"
+      ],
+      "raw": "{le|3pt}"
+    },
+    {
+      "start": 203,
+      "end": 210,
+      "name": "il",
+      "arguments": [
+        "18"
+      ],
+      "raw": "{il|18}"
+    },
+    {
+      "start": 210,
+      "end": 217,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 217,
+      "end": 221,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 221,
+      "end": 233,
+      "name": "pf",
+      "arguments": [
+        "91",
+        "5",
+        "13"
+      ],
+      "raw": "{pf|91|5|13}"
+    },
+    {
+      "start": 233,
+      "end": 243,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 243,
+      "end": 251,
+      "name": "f",
+      "arguments": [
+        "1",
+        "11"
+      ],
+      "raw": "{f|1|11}"
+    },
+    {
+      "start": 251,
+      "end": 259,
+      "name": "f",
+      "arguments": [
+        "1",
+        "11"
+      ],
+      "raw": "{f|1|11}"
+    },
+    {
+      "start": 270,
+      "end": 280,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 282,
+      "end": 294,
+      "name": "cf",
+      "arguments": [
+        "8323199"
+      ],
+      "raw": "{cf|8323199}"
+    },
+    {
+      "start": 302,
+      "end": 306,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 306,
+      "end": 310,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 310,
+      "end": 320,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 320,
+      "end": 332,
+      "name": "pf",
+      "arguments": [
+        "93",
+        "5",
+        "13"
+      ],
+      "raw": "{pf|93|5|13}"
+    },
+    {
+      "start": 332,
+      "end": 336,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 336,
+      "end": 344,
+      "name": "le",
+      "arguments": [
+        "6pt"
+      ],
+      "raw": "{le|6pt}"
+    },
+    {
+      "start": 344,
+      "end": 350,
+      "name": "il",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{il|6}"
+    },
+    {
+      "start": 350,
+      "end": 357,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 357,
+      "end": 378,
+      "name": "lh",
+      "arguments": [
+        "1",
+        "Z_72_C00000002"
+      ],
+      "raw": "{lh|1|Z_72_C00000002}"
+    },
+    {
+      "start": 378,
+      "end": 386,
+      "name": "cf",
+      "arguments": [
+        "127"
+      ],
+      "raw": "{cf|127}"
+    },
+    {
+      "start": 386,
+      "end": 394,
+      "name": "f",
+      "arguments": [
+        "3",
+        "16"
+      ],
+      "raw": "{f|3|16}"
+    },
+    {
+      "start": 395,
+      "end": 403,
+      "name": "cf",
+      "arguments": [
+        "127"
+      ],
+      "raw": "{cf|127}"
+    },
+    {
+      "start": 403,
+      "end": 408,
+      "name": "lh-",
+      "arguments": [],
+      "raw": "{lh-}"
+    },
+    {
+      "start": 409,
+      "end": 417,
+      "name": "f",
+      "arguments": [
+        "0",
+        "11"
+      ],
+      "raw": "{f|0|11}"
+    },
+    {
+      "start": 426,
+      "end": 434,
+      "name": "f",
+      "arguments": [
+        "1",
+        "11"
+      ],
+      "raw": "{f|1|11}"
+    },
+    {
+      "start": 435,
+      "end": 445,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 450,
+      "end": 458,
+      "name": "f",
+      "arguments": [
+        "6",
+        "13"
+      ],
+      "raw": "{f|6|13}"
+    },
+    {
+      "start": 465,
+      "end": 473,
+      "name": "f",
+      "arguments": [
+        "1",
+        "11"
+      ],
+      "raw": "{f|1|11}"
+    },
+    {
+      "start": 475,
+      "end": 483,
+      "name": "f",
+      "arguments": [
+        "6",
+        "13"
+      ],
+      "raw": "{f|6|13}"
+    },
+    {
+      "start": 488,
+      "end": 496,
+      "name": "f",
+      "arguments": [
+        "1",
+        "11"
+      ],
+      "raw": "{f|1|11}"
+    },
+    {
+      "start": 496,
+      "end": 506,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 507,
+      "end": 511,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 511,
+      "end": 519,
+      "name": "le",
+      "arguments": [
+        "3pt"
+      ],
+      "raw": "{le|3pt}"
+    },
+    {
+      "start": 519,
+      "end": 526,
+      "name": "il",
+      "arguments": [
+        "18"
+      ],
+      "raw": "{il|18}"
+    },
+    {
+      "start": 526,
+      "end": 533,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 533,
+      "end": 537,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 537,
+      "end": 547,
+      "name": "cf",
+      "arguments": [
+        "32512"
+      ],
+      "raw": "{cf|32512}"
+    },
+    {
+      "start": 547,
+      "end": 560,
+      "name": "pf",
+      "arguments": [
+        "183",
+        "8",
+        "13"
+      ],
+      "raw": "{pf|183|8|13}"
+    },
+    {
+      "start": 560,
+      "end": 564,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 565,
+      "end": 573,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 614,
+      "end": 623,
+      "name": "fsnp",
+      "arguments": [
+        "80"
+      ],
+      "raw": "{fsnp|80}"
+    },
+    {
+      "start": 625,
+      "end": 629,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 629,
+      "end": 637,
+      "name": "f",
+      "arguments": [
+        "6",
+        "13"
+      ],
+      "raw": "{f|6|13}"
+    },
+    {
+      "start": 669,
+      "end": 673,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 673,
+      "end": 681,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 682,
+      "end": 692,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 692,
+      "end": 700,
+      "name": "f",
+      "arguments": [
+        "5",
+        "12"
+      ],
+      "raw": "{f|5|12}"
+    },
+    {
+      "start": 709,
+      "end": 717,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 717,
+      "end": 727,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 728,
+      "end": 732,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 732,
+      "end": 742,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 744,
+      "end": 752,
+      "name": "f",
+      "arguments": [
+        "6",
+        "13"
+      ],
+      "raw": "{f|6|13}"
+    },
+    {
+      "start": 792,
+      "end": 800,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 802,
+      "end": 812,
+      "name": "cf",
+      "arguments": [
+        "32512"
+      ],
+      "raw": "{cf|32512}"
+    },
+    {
+      "start": 812,
+      "end": 820,
+      "name": "f",
+      "arguments": [
+        "0",
+        "12"
+      ],
+      "raw": "{f|0|12}"
+    },
+    {
+      "start": 824,
+      "end": 828,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 829,
+      "end": 837,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 847,
+      "end": 851,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 851,
+      "end": 859,
+      "name": "le",
+      "arguments": [
+        "6pt"
+      ],
+      "raw": "{le|6pt}"
+    },
+    {
+      "start": 859,
+      "end": 865,
+      "name": "il",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{il|6}"
+    },
+    {
+      "start": 865,
+      "end": 872,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 872,
+      "end": 893,
+      "name": "lh",
+      "arguments": [
+        "1",
+        "Z_72_V00000000"
+      ],
+      "raw": "{lh|1|Z_72_V00000000}"
+    },
+    {
+      "start": 893,
+      "end": 901,
+      "name": "cf",
+      "arguments": [
+        "127"
+      ],
+      "raw": "{cf|127}"
+    },
+    {
+      "start": 901,
+      "end": 909,
+      "name": "f",
+      "arguments": [
+        "3",
+        "16"
+      ],
+      "raw": "{f|3|16}"
+    },
+    {
+      "start": 910,
+      "end": 918,
+      "name": "cf",
+      "arguments": [
+        "127"
+      ],
+      "raw": "{cf|127}"
+    },
+    {
+      "start": 918,
+      "end": 923,
+      "name": "lh-",
+      "arguments": [],
+      "raw": "{lh-}"
+    },
+    {
+      "start": 924,
+      "end": 932,
+      "name": "f",
+      "arguments": [
+        "0",
+        "11"
+      ],
+      "raw": "{f|0|11}"
+    },
+    {
+      "start": 938,
+      "end": 942,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    },
+    {
+      "start": 942,
+      "end": 950,
+      "name": "le",
+      "arguments": [
+        "3pt"
+      ],
+      "raw": "{le|3pt}"
+    },
+    {
+      "start": 950,
+      "end": 957,
+      "name": "il",
+      "arguments": [
+        "18"
+      ],
+      "raw": "{il|18}"
+    },
+    {
+      "start": 957,
+      "end": 964,
+      "name": "inl",
+      "arguments": [
+        "6"
+      ],
+      "raw": "{inl|6}"
+    },
+    {
+      "start": 964,
+      "end": 968,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 968,
+      "end": 978,
+      "name": "cf",
+      "arguments": [
+        "32512"
+      ],
+      "raw": "{cf|32512}"
+    },
+    {
+      "start": 978,
+      "end": 991,
+      "name": "pf",
+      "arguments": [
+        "183",
+        "8",
+        "13"
+      ],
+      "raw": "{pf|183|8|13}"
+    },
+    {
+      "start": 991,
+      "end": 995,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 996,
+      "end": 1004,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 1004,
+      "end": 1008,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1009,
+      "end": 1019,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 1019,
+      "end": 1027,
+      "name": "f",
+      "arguments": [
+        "2",
+        "11"
+      ],
+      "raw": "{f|2|11}"
+    },
+    {
+      "start": 1031,
+      "end": 1035,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1035,
+      "end": 1043,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 1045,
+      "end": 1049,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1049,
+      "end": 1057,
+      "name": "f",
+      "arguments": [
+        "2",
+        "11"
+      ],
+      "raw": "{f|2|11}"
+    },
+    {
+      "start": 1062,
+      "end": 1070,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 1070,
+      "end": 1080,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 1081,
+      "end": 1085,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1101,
+      "end": 1110,
+      "name": "fsnp",
+      "arguments": [
+        "80"
+      ],
+      "raw": "{fsnp|80}"
+    },
+    {
+      "start": 1112,
+      "end": 1116,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1116,
+      "end": 1124,
+      "name": "f",
+      "arguments": [
+        "6",
+        "13"
+      ],
+      "raw": "{f|6|13}"
+    },
+    {
+      "start": 1152,
+      "end": 1156,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1156,
+      "end": 1164,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 1165,
+      "end": 1175,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 1175,
+      "end": 1183,
+      "name": "f",
+      "arguments": [
+        "5",
+        "12"
+      ],
+      "raw": "{f|5|12}"
+    },
+    {
+      "start": 1188,
+      "end": 1196,
+      "name": "f",
+      "arguments": [
+        "5",
+        "13"
+      ],
+      "raw": "{f|5|13}"
+    },
+    {
+      "start": 1196,
+      "end": 1206,
+      "name": "fsnp",
+      "arguments": [
+        "120"
+      ],
+      "raw": "{fsnp|120}"
+    },
+    {
+      "start": 1207,
+      "end": 1211,
+      "name": "cf",
+      "arguments": [],
+      "raw": "{cf}"
+    },
+    {
+      "start": 1212,
+      "end": 1216,
+      "name": "ql",
+      "arguments": [],
+      "raw": "{ql}"
+    }
+  ],
+  "sample_layout_fields": {
+    "etymology": {
+      "start": 233,
+      "end": 320,
+      "literal_text": "vc. onomat.; av. 1400"
+    }
+  },
+  "numbered_senses": [],
+  "lettered_sections": [
+    {
+      "start": 511,
+      "end": 872,
+      "literal_text": "Sgorgare con impeto formando uno zampillo: l'acqua da viva pomice zampilla (POLIZIANO); un getto di sangue zampilla dalla ferita. SIN. Sprizzare.",
+      "label": "A",
+      "anchor": "Z_72_C00000002",
+      "grammar": {
+        "start": 408,
+        "end": 507,
+        "literal_text": "v. intr. (aus. essere o avere)"
+      },
+      "styled_runs": [
+        {
+          "start": 637,
+          "end": 673,
+          "literal_text": "l'acqua da viva pomice zampilla"
+        },
+        {
+          "start": 752,
+          "end": 792,
+          "literal_text": "un getto di sangue zampilla dalla ferita"
+        }
+      ]
+    },
+    {
+      "start": 942,
+      "end": 1216,
+      "literal_text": "(raro, lett.) Fare zampillare: La ferita zampillava sangue (NIEVO).",
+      "label": "B",
+      "anchor": "Z_72_V00000000",
+      "grammar": {
+        "start": 923,
+        "end": 938,
+        "literal_text": "v. tr."
+      },
+      "styled_runs": [
+        {
+          "start": 1124,
+          "end": 1156,
+          "literal_text": "La ferita zampillava sangue"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "start": 378,
+      "end": 403,
+      "literal_text": "A",
+      "target": [
+        "1",
+        "Z_72_C00000002"
+      ],
+      "command_start": 357,
+      "command_end": 408
+    },
+    {
+      "start": 893,
+      "end": 918,
+      "literal_text": "B",
+      "target": [
+        "1",
+        "Z_72_V00000000"
+      ],
+      "command_start": 872,
+      "command_end": 923
+    }
+  ],
+  "displayed_headword": "zampillare",
+  "displayed_spelling": "zampill\u00e0re"
+}

@@ -1,0 +1,917 @@
+{
+  "method": {
+    "supplemental_ascii_length": "At least four ASCII letters",
+    "casefold": "ASCII case fold",
+    "exclusions": "Training/validation example parents, lemma anchor targets, saved positive-query targets and spellings",
+    "primary_initial_markers": [
+      "FE",
+      "53 5F FE"
+    ],
+    "primary_field_terminators": [
+      "FE",
+      "F4"
+    ],
+    "ascii_filter": "ASCII letters only",
+    "shift_control": "Primary trailer ordinal versus supplemental parent ordinal"
+  },
+  "comparable_record_count": 71374,
+  "matched_record_count": 0,
+  "mismatched_record_count": 71374,
+  "distinct_primary_candidate_matches": 0,
+  "distinct_primary_parents_with_matches": 0,
+  "per_family": {
+    "0fffe8": {
+      "mismatch": 5178
+    },
+    "16d8d7": {
+      "mismatch": 2626
+    },
+    "18411a": {
+      "mismatch": 2690
+    },
+    "2315ad": {
+      "mismatch": 5227
+    },
+    "47ad81": {
+      "mismatch": 7011
+    },
+    "5074e6": {
+      "mismatch": 8202
+    },
+    "57c451": {
+      "mismatch": 5364
+    },
+    "6855b7": {
+      "mismatch": 3879
+    },
+    "7e3ebf": {
+      "mismatch": 2790
+    },
+    "8ae10a": {
+      "mismatch": 5222
+    },
+    "96ccd0": {
+      "mismatch": 6329
+    },
+    "abc0fa": {
+      "mismatch": 851
+    },
+    "b4d614": {
+      "mismatch": 905
+    },
+    "c57fc9": {
+      "mismatch": 2694
+    },
+    "e1b405": {
+      "mismatch": 5184
+    },
+    "e85ba4": {
+      "mismatch": 7222
+    }
+  },
+  "negative_controls": {
+    "1": {
+      "comparable_records": 0,
+      "matches": 0,
+      "mismatches": 0,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {}
+    },
+    "-1": {
+      "comparable_records": 0,
+      "matches": 0,
+      "mismatches": 0,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {}
+    },
+    "10": {
+      "comparable_records": 0,
+      "matches": 0,
+      "mismatches": 0,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {}
+    },
+    "-10": {
+      "comparable_records": 0,
+      "matches": 0,
+      "mismatches": 0,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {}
+    },
+    "1000": {
+      "comparable_records": 0,
+      "matches": 0,
+      "mismatches": 0,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {}
+    }
+  },
+  "mismatch_examples": [
+    {
+      "record_ordinal": 403481,
+      "primary_ordinal": 102602,
+      "family_prefix": "5074e6",
+      "candidate": "cmonital",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403483,
+      "primary_ordinal": 102605,
+      "family_prefix": "18411a",
+      "candidate": "cnur",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403485,
+      "primary_ordinal": 102606,
+      "family_prefix": "7e3ebf",
+      "candidate": "cpol",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403493,
+      "primary_ordinal": 102614,
+      "family_prefix": "c57fc9",
+      "candidate": "daci",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403497,
+      "primary_ordinal": 102617,
+      "family_prefix": "57c451",
+      "candidate": "desspi",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403500,
+      "primary_ordinal": 102621,
+      "family_prefix": "57c451",
+      "candidate": "dilt",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403501,
+      "primary_ordinal": 102623,
+      "family_prefix": "2315ad",
+      "candidate": "disco",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403512,
+      "primary_ordinal": 102635,
+      "family_prefix": "6855b7",
+      "candidate": "dusbef",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403517,
+      "primary_ordinal": 102642,
+      "family_prefix": "96ccd0",
+      "candidate": "eiou",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403520,
+      "primary_ordinal": 102645,
+      "family_prefix": "e85ba4",
+      "candidate": "eroflot",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403521,
+      "primary_ordinal": 102647,
+      "family_prefix": "5074e6",
+      "candidate": "fcent",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403524,
+      "primary_ordinal": 102651,
+      "family_prefix": "e85ba4",
+      "candidate": "flcio",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403526,
+      "primary_ordinal": 102654,
+      "family_prefix": "2315ad",
+      "candidate": "fnor",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403537,
+      "primary_ordinal": 102671,
+      "family_prefix": "2315ad",
+      "candidate": "gedo",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403538,
+      "primary_ordinal": 102672,
+      "family_prefix": "5074e6",
+      "candidate": "gerpres",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403539,
+      "primary_ordinal": 102673,
+      "family_prefix": "e1b405",
+      "candidate": "gesci",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403542,
+      "primary_ordinal": 102676,
+      "family_prefix": "16d8d7",
+      "candidate": "gint",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403561,
+      "primary_ordinal": 102697,
+      "family_prefix": "8ae10a",
+      "candidate": "icret",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403563,
+      "primary_ordinal": 102699,
+      "family_prefix": "c57fc9",
+      "candidate": "idda",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403565,
+      "primary_ordinal": 102701,
+      "family_prefix": "47ad81",
+      "candidate": "idro",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403584,
+      "primary_ordinal": 102720,
+      "family_prefix": "8ae10a",
+      "candidate": "iscat",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403594,
+      "primary_ordinal": 102733,
+      "family_prefix": "57c451",
+      "candidate": "lgol",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403597,
+      "primary_ordinal": 102738,
+      "family_prefix": "0fffe8",
+      "candidate": "lnico",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403614,
+      "primary_ordinal": 102765,
+      "family_prefix": "8ae10a",
+      "candidate": "moco",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403622,
+      "primary_ordinal": 102776,
+      "family_prefix": "c57fc9",
+      "candidate": "naai",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403623,
+      "primary_ordinal": 102777,
+      "family_prefix": "2315ad",
+      "candidate": "naao",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403641,
+      "primary_ordinal": 102793,
+      "family_prefix": "7e3ebf",
+      "candidate": "nfaa",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403642,
+      "primary_ordinal": 102794,
+      "family_prefix": "0fffe8",
+      "candidate": "nffas",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403643,
+      "primary_ordinal": 102796,
+      "family_prefix": "7e3ebf",
+      "candidate": "nfia",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403645,
+      "primary_ordinal": 102797,
+      "family_prefix": "2315ad",
+      "candidate": "ngap",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403646,
+      "primary_ordinal": 102798,
+      "family_prefix": "e85ba4",
+      "candidate": "ngeat",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403647,
+      "primary_ordinal": 102799,
+      "family_prefix": "e85ba4",
+      "candidate": "nget",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403648,
+      "primary_ordinal": 102801,
+      "family_prefix": "7e3ebf",
+      "candidate": "niai",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403650,
+      "primary_ordinal": 102803,
+      "family_prefix": "abc0fa",
+      "candidate": "nica",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403652,
+      "primary_ordinal": 102804,
+      "family_prefix": "c57fc9",
+      "candidate": "nida",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403653,
+      "primary_ordinal": 102805,
+      "family_prefix": "6855b7",
+      "candidate": "nidel",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403654,
+      "primary_ordinal": 102807,
+      "family_prefix": "5074e6",
+      "candidate": "niep",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403657,
+      "primary_ordinal": 102810,
+      "family_prefix": "b4d614",
+      "candidate": "nisn",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403658,
+      "primary_ordinal": 102811,
+      "family_prefix": "e1b405",
+      "candidate": "nita",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403659,
+      "primary_ordinal": 102813,
+      "family_prefix": "c57fc9",
+      "candidate": "nlaids",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403661,
+      "primary_ordinal": 102815,
+      "family_prefix": "c57fc9",
+      "candidate": "nmcd",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403662,
+      "primary_ordinal": 102817,
+      "family_prefix": "7e3ebf",
+      "candidate": "nmic",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403663,
+      "primary_ordinal": 102818,
+      "family_prefix": "e85ba4",
+      "candidate": "nmig",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403664,
+      "primary_ordinal": 102819,
+      "family_prefix": "8ae10a",
+      "candidate": "nmil",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403667,
+      "primary_ordinal": 102821,
+      "family_prefix": "18411a",
+      "candidate": "npac",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403668,
+      "primary_ordinal": 102822,
+      "family_prefix": "b4d614",
+      "candidate": "npas",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403669,
+      "primary_ordinal": 102823,
+      "family_prefix": "57c451",
+      "candidate": "npav",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403670,
+      "primary_ordinal": 102824,
+      "family_prefix": "0fffe8",
+      "candidate": "npdi",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403671,
+      "primary_ordinal": 102826,
+      "family_prefix": "2315ad",
+      "candidate": "npic",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403682,
+      "primary_ordinal": 102835,
+      "family_prefix": "7e3ebf",
+      "candidate": "nvcg",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403683,
+      "primary_ordinal": 102836,
+      "family_prefix": "e85ba4",
+      "candidate": "nvec",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403695,
+      "primary_ordinal": 102851,
+      "family_prefix": "2315ad",
+      "candidate": "pimo",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403709,
+      "primary_ordinal": 102875,
+      "family_prefix": "18411a",
+      "candidate": "riet",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403711,
+      "primary_ordinal": 102878,
+      "family_prefix": "0fffe8",
+      "candidate": "rmir",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403721,
+      "primary_ordinal": 102893,
+      "family_prefix": "47ad81",
+      "candidate": "schimici",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403722,
+      "primary_ordinal": 102895,
+      "family_prefix": "18411a",
+      "candidate": "scii",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403724,
+      "primary_ordinal": 102896,
+      "family_prefix": "6855b7",
+      "candidate": "scom",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403726,
+      "primary_ordinal": 102898,
+      "family_prefix": "18411a",
+      "candidate": "sdic",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403728,
+      "primary_ordinal": 102900,
+      "family_prefix": "5074e6",
+      "candidate": "sean",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403730,
+      "primary_ordinal": 102902,
+      "family_prefix": "e1b405",
+      "candidate": "sigc",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403731,
+      "primary_ordinal": 102903,
+      "family_prefix": "16d8d7",
+      "candidate": "sils",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403736,
+      "primary_ordinal": 102909,
+      "family_prefix": "e1b405",
+      "candidate": "spei",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403738,
+      "primary_ordinal": 102911,
+      "family_prefix": "5074e6",
+      "candidate": "sppi",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403741,
+      "primary_ordinal": 102915,
+      "family_prefix": "8ae10a",
+      "candidate": "ssap",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403743,
+      "primary_ordinal": 102917,
+      "family_prefix": "7e3ebf",
+      "candidate": "ssider",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403745,
+      "primary_ordinal": 102919,
+      "family_prefix": "5074e6",
+      "candidate": "ssirm",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403746,
+      "primary_ordinal": 102920,
+      "family_prefix": "96ccd0",
+      "candidate": "ssitalia",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403747,
+      "primary_ordinal": 102921,
+      "family_prefix": "8ae10a",
+      "candidate": "ssitol",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403775,
+      "primary_ordinal": 102953,
+      "family_prefix": "6855b7",
+      "candidate": "uditel",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403781,
+      "primary_ordinal": 102964,
+      "family_prefix": "2315ad",
+      "candidate": "vedisco",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403789,
+      "primary_ordinal": 102971,
+      "family_prefix": "16d8d7",
+      "candidate": "wacs",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403800,
+      "primary_ordinal": 102735,
+      "family_prefix": "e1b405",
+      "candidate": "lisarda",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403805,
+      "primary_ordinal": 102762,
+      "family_prefix": "5074e6",
+      "candidate": "mmne",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403806,
+      "primary_ordinal": 102763,
+      "family_prefix": "c57fc9",
+      "candidate": "mmre",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403808,
+      "primary_ordinal": 102808,
+      "family_prefix": "e85ba4",
+      "candidate": "nils",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403813,
+      "primary_ordinal": 102871,
+      "family_prefix": "0fffe8",
+      "candidate": "rcip",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403833,
+      "primary_ordinal": 102987,
+      "family_prefix": "47ad81",
+      "candidate": "aneur",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403836,
+      "primary_ordinal": 102993,
+      "family_prefix": "6855b7",
+      "candidate": "asic",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403855,
+      "primary_ordinal": 103015,
+      "family_prefix": "c57fc9",
+      "candidate": "enelux",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403878,
+      "primary_ordinal": 103048,
+      "family_prefix": "16d8d7",
+      "candidate": "mews",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403894,
+      "primary_ordinal": 103066,
+      "family_prefix": "5074e6",
+      "candidate": "olmare",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403912,
+      "primary_ordinal": 103089,
+      "family_prefix": "5074e6",
+      "candidate": "sgsp",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403928,
+      "primary_ordinal": 102986,
+      "family_prefix": "47ad81",
+      "candidate": "anana",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403941,
+      "primary_ordinal": 103081,
+      "family_prefix": "2315ad",
+      "candidate": "rebemi",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403979,
+      "primary_ordinal": 103129,
+      "family_prefix": "6855b7",
+      "candidate": "aipost",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403981,
+      "primary_ordinal": 103135,
+      "family_prefix": "96ccd0",
+      "candidate": "amst",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403985,
+      "primary_ordinal": 103142,
+      "family_prefix": "e1b405",
+      "candidate": "aptcha",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403987,
+      "primary_ordinal": 103145,
+      "family_prefix": "16d8d7",
+      "candidate": "aremar",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403988,
+      "primary_ordinal": 103146,
+      "family_prefix": "47ad81",
+      "candidate": "arige",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403990,
+      "primary_ordinal": 103148,
+      "family_prefix": "7e3ebf",
+      "candidate": "ariplo",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403991,
+      "primary_ordinal": 103149,
+      "family_prefix": "57c451",
+      "candidate": "arisbo",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403992,
+      "primary_ordinal": 103150,
+      "family_prefix": "8ae10a",
+      "candidate": "aritro",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403993,
+      "primary_ordinal": 103151,
+      "family_prefix": "e1b405",
+      "candidate": "arive",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403995,
+      "primary_ordinal": 103154,
+      "family_prefix": "8ae10a",
+      "candidate": "asagit",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404006,
+      "primary_ordinal": 103180,
+      "family_prefix": "e1b405",
+      "candidate": "ciaa",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404007,
+      "primary_ordinal": 103181,
+      "family_prefix": "57c451",
+      "candidate": "ciss",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404011,
+      "primary_ordinal": 103184,
+      "family_prefix": "6855b7",
+      "candidate": "coopp",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404028,
+      "primary_ordinal": 103220,
+      "family_prefix": "e1b405",
+      "candidate": "edam",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404029,
+      "primary_ordinal": 103222,
+      "family_prefix": "b4d614",
+      "candidate": "edex",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404037,
+      "primary_ordinal": 103228,
+      "family_prefix": "8ae10a",
+      "candidate": "elam",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    }
+  ],
+  "supplemental_mapping": {
+    "distinct_comparable_spellings": 0,
+    "distinct_primary_parents": 0,
+    "rows": [],
+    "rows_truncated": false
+  }
+}

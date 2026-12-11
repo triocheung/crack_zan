@@ -1,0 +1,57 @@
+{
+  "sha256": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d"
+  },
+  "capture_modules": {
+    "step27_casa.PML": {
+      "base": 4194304,
+      "size": 62414848,
+      "reads": 5
+    },
+    "step27_libro.PML": {
+      "base": 4194304,
+      "size": 62414848,
+      "reads": 5
+    },
+    "step27_zampillare.PML": {
+      "base": 4194304,
+      "size": 62414848,
+      "reads": 5
+    }
+  },
+  "preferred_base": 4194304,
+  "entry_rva": 62405984,
+  "frames": [
+    {
+      "label": "zan.exe + 0x70fef",
+      "va": 4657135,
+      "rva": 462831,
+      "section": "UPX0",
+      "section_start": 4096,
+      "section_end": 57090048,
+      "flags": "0xe0000080",
+      "section_raw_start": 1024,
+      "section_raw_size": 0,
+      "displacement": 458735,
+      "file_offset": null,
+      "preceding_hex": null,
+      "sample_hex": null
+    },
+    {
+      "label": "zan.exe + 0x3770074",
+      "va": 62324852,
+      "rva": 58130548,
+      "section": "UPX1",
+      "section_start": 57090048,
+      "section_end": 62406656,
+      "flags": "0xe0000040",
+      "section_raw_start": 1024,
+      "section_raw_size": 5316608,
+      "displacement": 1040500,
+      "file_offset": 1041524,
+      "preceding_hex": "0a e5 5d c0 02 c3 4c 10 5a 61 07 db be 45 2d",
+      "sample_hex": "85 2b 38 7e 2e 0a 5b e4 ca 40 21 60 a2 47 03 30"
+    }
+  ]
+}

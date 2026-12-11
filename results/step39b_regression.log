@@ -1,0 +1,108 @@
+Command: python -B -m unittest discover -s tests -v
+
+test_candidate_count_must_be_positive (test_step37_paired_reads.Step37AlignmentTests.test_candidate_count_must_be_positive) ... ok
+test_candidate_sectors_use_zero_based_four_byte_entries (test_step37_paired_reads.Step37AlignmentTests.test_candidate_sectors_use_zero_based_four_byte_entries) ... ok
+test_invalid_alignment_and_entry_boundaries_are_rejected (test_step37_paired_reads.Step37AlignmentTests.test_invalid_alignment_and_entry_boundaries_are_rejected) ... ok
+test_rounds_down_and_preserves_displacement (test_step37_paired_reads.Step37AlignmentTests.test_rounds_down_and_preserves_displacement) ... ok
+test_cli_annotates_and_reencodes_and_rejects_overwrite (test_step38_lexical_audit.LexicalAuditIntegration.test_cli_annotates_and_reencodes_and_rejects_overwrite) ... ok
+test_reproduce_reports_and_verify_mask_support (test_step38_lexical_audit.LexicalAuditIntegration.test_reproduce_reports_and_verify_mask_support) ... ok
+test_held_out_bytes_gate_mask_without_fitting_to_holdout (test_step38_lexical_audit.LexicalEvidence.test_held_out_bytes_gate_mask_without_fitting_to_holdout) ... ok
+test_unknown_bytes_and_half_open_reads (test_step38_lexical_audit.LexicalEvidence.test_unknown_bytes_and_half_open_reads) ... ok
+test_candidate_collection_deduplicates_and_keeps_holdout (test_step38_slot7_encoding.Slot7EncodingHelpers.test_candidate_collection_deduplicates_and_keeps_holdout) ... ok
+test_projected_pads_and_candidate_envelope (test_step38_slot7_encoding.Slot7EncodingHelpers.test_projected_pads_and_candidate_envelope) ... ok
+test_saved_candidate_set_and_negative_controls (test_step38_slot7_encoding.Slot7EncodingIntegration.test_saved_candidate_set_and_negative_controls) ... ok
+test_parent_anchor_match_and_marker_boundaries (test_step38_supplemental_records.SupplementalHelpers.test_parent_anchor_match_and_marker_boundaries) ... ok
+test_complete_export_and_parent_resolution (test_step38_supplemental_records.SupplementalIntegration.test_complete_export_and_parent_resolution) ... ok
+test_primary_prefix_toggle_map (test_step39_primary_lexical_format.PrimaryLexicalHelpers.test_primary_prefix_toggle_map) ... ok
+test_primary_round_trip_and_unknown_suffix (test_step39_primary_lexical_format.PrimaryLexicalHelpers.test_primary_round_trip_and_unknown_suffix) ... ok
+test_cli_primary_record_round_trip_and_exception (test_step39_primary_lexical_format.PrimaryLexicalIntegration.test_cli_primary_record_round_trip_and_exception) ... ok
+test_reproduce_primary_counts_and_representatives (test_step39_primary_lexical_format.PrimaryLexicalIntegration.test_reproduce_primary_counts_and_representatives) ... ok
+test_both_terminators_and_unterminated_field (test_step39_primary_lexical_format.Step39BCorrection.test_both_terminators_and_unterminated_field) ... ok
+test_matched_selection_requires_successful_eligible_comparison (test_step39_primary_lexical_format.Step39BCorrection.test_matched_selection_requires_successful_eligible_comparison) ... ok
+test_matched_spelling_cannot_extend_a_mask (test_step39_primary_lexical_format.Step39BCorrection.test_matched_spelling_cannot_extend_a_mask) ... ok
+test_missing_and_empty_targets_are_not_mismatches (test_step39_primary_lexical_format.Step39BCorrection.test_missing_and_empty_targets_are_not_mismatches) ... ok
+test_shifted_control_uses_identical_classification (test_step39_primary_lexical_format.Step39BCorrection.test_shifted_control_uses_identical_classification) ... FAIL
+test_single_byte_marker (test_step39_primary_lexical_format.Step39BCorrection.test_single_byte_marker) ... ok
+test_three_byte_marker_and_first_letter (test_step39_primary_lexical_format.Step39BCorrection.test_three_byte_marker_and_first_letter) ... ok
+test_unknown_bytes_survive_complete_envelope_reconstruction (test_step39_primary_lexical_format.Step39BCorrection.test_unknown_bytes_survive_complete_envelope_reconstruction) ... ok
+test_display_spelling_lemma_and_inflection_targets (test_zing_dat.StructuralCLI.test_display_spelling_lemma_and_inflection_targets) ... ok
+test_frames_resolve_and_reject_invalid_ordinals (test_zing_dat.StructuralCLI.test_frames_resolve_and_reject_invalid_ordinals) ... ok
+test_inspection_and_resource (test_zing_dat.StructuralCLI.test_inspection_and_resource) ... ok
+test_positive_postings_are_machine_readable (test_zing_dat.StructuralCLI.test_positive_postings_are_machine_readable) ... ok
+test_second_index_export (test_zing_dat.StructuralCLI.test_second_index_export) ... ok
+test_source_output_rejected (test_zing_dat.StructuralCLI.test_source_output_rejected) ... ok
+
+======================================================================
+FAIL: test_shifted_control_uses_identical_classification (test_step39_primary_lexical_format.Step39BCorrection.test_shifted_control_uses_identical_classification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\tests\test_step39_primary_lexical_format.py", line 71, in test_shifted_control_uses_identical_classification
+    self.assertEqual(direct["classifications"], {
+AssertionError: {'excluded_validation': 1, 'unsupported_ini[137 chars]': 1} != {'match': 1, 'mismatch': 1, 'missing_compar[137 chars]': 1}
+  {'excluded_validation': 1,
+   'incomplete_or_unterminated': 1,
+   'ineligible_primary_spelling': 1,
+   'match': 1,
+   'mismatch': 1,
+-  'missing_comparison_target': 0,
+?                               ^
+
++  'missing_comparison_target': 1,
+?                               ^
+
+   'unsupported_initial_marker': 1}
+
+----------------------------------------------------------------------
+Ran 31 tests in 52.818s
+
+FAILED (failures=1)
+
+The initial synthetic shift fixture omitted the missing-target row. The fixture was corrected and the full suite rerun.
+
+Command: python -B -m unittest discover -s tests -v
+
+test_candidate_count_must_be_positive (test_step37_paired_reads.Step37AlignmentTests.test_candidate_count_must_be_positive) ... ok
+test_candidate_sectors_use_zero_based_four_byte_entries (test_step37_paired_reads.Step37AlignmentTests.test_candidate_sectors_use_zero_based_four_byte_entries) ... ok
+test_invalid_alignment_and_entry_boundaries_are_rejected (test_step37_paired_reads.Step37AlignmentTests.test_invalid_alignment_and_entry_boundaries_are_rejected) ... ok
+test_rounds_down_and_preserves_displacement (test_step37_paired_reads.Step37AlignmentTests.test_rounds_down_and_preserves_displacement) ... ok
+test_cli_annotates_and_reencodes_and_rejects_overwrite (test_step38_lexical_audit.LexicalAuditIntegration.test_cli_annotates_and_reencodes_and_rejects_overwrite) ... ok
+test_reproduce_reports_and_verify_mask_support (test_step38_lexical_audit.LexicalAuditIntegration.test_reproduce_reports_and_verify_mask_support) ... ok
+test_held_out_bytes_gate_mask_without_fitting_to_holdout (test_step38_lexical_audit.LexicalEvidence.test_held_out_bytes_gate_mask_without_fitting_to_holdout) ... ok
+test_unknown_bytes_and_half_open_reads (test_step38_lexical_audit.LexicalEvidence.test_unknown_bytes_and_half_open_reads) ... ok
+test_candidate_collection_deduplicates_and_keeps_holdout (test_step38_slot7_encoding.Slot7EncodingHelpers.test_candidate_collection_deduplicates_and_keeps_holdout) ... ok
+test_projected_pads_and_candidate_envelope (test_step38_slot7_encoding.Slot7EncodingHelpers.test_projected_pads_and_candidate_envelope) ... ok
+test_saved_candidate_set_and_negative_controls (test_step38_slot7_encoding.Slot7EncodingIntegration.test_saved_candidate_set_and_negative_controls) ... ok
+test_parent_anchor_match_and_marker_boundaries (test_step38_supplemental_records.SupplementalHelpers.test_parent_anchor_match_and_marker_boundaries) ... ok
+test_complete_export_and_parent_resolution (test_step38_supplemental_records.SupplementalIntegration.test_complete_export_and_parent_resolution) ... ok
+test_primary_prefix_toggle_map (test_step39_primary_lexical_format.PrimaryLexicalHelpers.test_primary_prefix_toggle_map) ... ok
+test_primary_round_trip_and_unknown_suffix (test_step39_primary_lexical_format.PrimaryLexicalHelpers.test_primary_round_trip_and_unknown_suffix) ... ok
+test_cli_primary_record_round_trip_and_exception (test_step39_primary_lexical_format.PrimaryLexicalIntegration.test_cli_primary_record_round_trip_and_exception) ... ok
+test_reproduce_primary_counts_and_representatives (test_step39_primary_lexical_format.PrimaryLexicalIntegration.test_reproduce_primary_counts_and_representatives) ... ok
+test_both_terminators_and_unterminated_field (test_step39_primary_lexical_format.Step39BCorrection.test_both_terminators_and_unterminated_field) ... ok
+test_matched_selection_requires_successful_eligible_comparison (test_step39_primary_lexical_format.Step39BCorrection.test_matched_selection_requires_successful_eligible_comparison) ... ok
+test_matched_spelling_cannot_extend_a_mask (test_step39_primary_lexical_format.Step39BCorrection.test_matched_spelling_cannot_extend_a_mask) ... ok
+test_missing_and_empty_targets_are_not_mismatches (test_step39_primary_lexical_format.Step39BCorrection.test_missing_and_empty_targets_are_not_mismatches) ... ok
+test_shifted_control_uses_identical_classification (test_step39_primary_lexical_format.Step39BCorrection.test_shifted_control_uses_identical_classification) ... ok
+test_single_byte_marker (test_step39_primary_lexical_format.Step39BCorrection.test_single_byte_marker) ... ok
+test_three_byte_marker_and_first_letter (test_step39_primary_lexical_format.Step39BCorrection.test_three_byte_marker_and_first_letter) ... ok
+test_unknown_bytes_survive_complete_envelope_reconstruction (test_step39_primary_lexical_format.Step39BCorrection.test_unknown_bytes_survive_complete_envelope_reconstruction) ... ok
+test_display_spelling_lemma_and_inflection_targets (test_zing_dat.StructuralCLI.test_display_spelling_lemma_and_inflection_targets) ... ok
+test_frames_resolve_and_reject_invalid_ordinals (test_zing_dat.StructuralCLI.test_frames_resolve_and_reject_invalid_ordinals) ... ok
+test_inspection_and_resource (test_zing_dat.StructuralCLI.test_inspection_and_resource) ... ok
+test_positive_postings_are_machine_readable (test_zing_dat.StructuralCLI.test_positive_postings_are_machine_readable) ... ok
+test_second_index_export (test_zing_dat.StructuralCLI.test_second_index_export) ... ok
+test_source_output_rejected (test_zing_dat.StructuralCLI.test_source_output_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 50.986s
+
+OK
+
+Independent read-only DAT Slot 7 walk
+Original: 71374 field-screen passes, 615 validation exclusions among those passes, 6483 true missing targets, 64276 comparable, 60732 matches, 3544 mismatches, 46469 matching parents.
+Corrected direct: 72154 field-screen passes, 615 validation exclusions among those passes, 6499 true missing targets, 65040 comparable, 62019 matches, 3021 mismatches, 47751 matching parents.
+Corrected projected: 72154 field-screen passes, 617 validation exclusions among those passes, 6499 true missing targets, 65038 comparable, 62017 matches, 3021 mismatches, 47750 matching parents.
+SHA-256 ZING2008.DAT: d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962
+SHA-256 zan.exe: 2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d
+SHA-256 zan-analysis.exe: e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7
+Preserved Step 39 manifest and preliminary results verified. All four Step 39B JSON files parsed. Complete mismatch lists, classification totals and unchanged mask bytes verified.

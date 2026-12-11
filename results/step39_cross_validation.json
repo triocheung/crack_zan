@@ -1,0 +1,6420 @@
+{
+  "method": {
+    "supplemental_ascii_length": "At least four ASCII letters",
+    "casefold": "ASCII case fold",
+    "exclusions": "Training/validation example parents, lemma anchor targets, saved positive-query targets and spellings",
+    "primary_initial_markers": [
+      "FE",
+      "53 5F FE"
+    ],
+    "primary_field_terminators": [
+      "FE",
+      "F4"
+    ],
+    "ascii_filter": "ASCII letters only",
+    "shift_control": "Primary trailer ordinal versus supplemental parent ordinal"
+  },
+  "comparable_record_count": 71374,
+  "matched_record_count": 60732,
+  "mismatched_record_count": 10642,
+  "distinct_primary_candidate_matches": 46469,
+  "distinct_primary_parents_with_matches": 46469,
+  "per_family": {
+    "0fffe8": {
+      "mismatch": 691,
+      "match": 4487
+    },
+    "16d8d7": {
+      "mismatch": 338,
+      "match": 2288
+    },
+    "18411a": {
+      "mismatch": 335,
+      "match": 2355
+    },
+    "2315ad": {
+      "mismatch": 728,
+      "match": 4499
+    },
+    "47ad81": {
+      "mismatch": 1210,
+      "match": 5801
+    },
+    "5074e6": {
+      "mismatch": 1683,
+      "match": 6519
+    },
+    "57c451": {
+      "mismatch": 731,
+      "match": 4633
+    },
+    "6855b7": {
+      "mismatch": 451,
+      "match": 3428
+    },
+    "7e3ebf": {
+      "mismatch": 344,
+      "match": 2446
+    },
+    "8ae10a": {
+      "mismatch": 701,
+      "match": 4521
+    },
+    "96ccd0": {
+      "mismatch": 926,
+      "match": 5403
+    },
+    "abc0fa": {
+      "mismatch": 123,
+      "match": 728
+    },
+    "b4d614": {
+      "mismatch": 141,
+      "match": 764
+    },
+    "c57fc9": {
+      "mismatch": 327,
+      "match": 2367
+    },
+    "e1b405": {
+      "mismatch": 702,
+      "match": 4482
+    },
+    "e85ba4": {
+      "mismatch": 1211,
+      "match": 6011
+    }
+  },
+  "negative_controls": {
+    "1": {
+      "comparable_records": 59049,
+      "matches": 38,
+      "mismatches": 59011,
+      "distinct_primary_candidate_matches": 22,
+      "per_family": {
+        "0fffe8": {
+          "mismatch": 4230,
+          "match": 2
+        },
+        "16d8d7": {
+          "mismatch": 2256,
+          "match": 1
+        },
+        "18411a": {
+          "mismatch": 2336,
+          "match": 2
+        },
+        "2315ad": {
+          "mismatch": 4372,
+          "match": 2
+        },
+        "47ad81": {
+          "mismatch": 5649,
+          "match": 7
+        },
+        "5074e6": {
+          "mismatch": 6413,
+          "match": 6
+        },
+        "57c451": {
+          "mismatch": 4425,
+          "match": 3
+        },
+        "6855b7": {
+          "mismatch": 3258,
+          "match": 2
+        },
+        "7e3ebf": {
+          "mismatch": 2432
+        },
+        "8ae10a": {
+          "mismatch": 4346,
+          "match": 2
+        },
+        "96ccd0": {
+          "mismatch": 5123,
+          "match": 5
+        },
+        "abc0fa": {
+          "mismatch": 796
+        },
+        "b4d614": {
+          "mismatch": 851
+        },
+        "c57fc9": {
+          "mismatch": 2384
+        },
+        "e1b405": {
+          "mismatch": 4324,
+          "match": 2
+        },
+        "e85ba4": {
+          "mismatch": 5816,
+          "match": 4
+        }
+      }
+    },
+    "-1": {
+      "comparable_records": 59441,
+      "matches": 1415,
+      "mismatches": 58026,
+      "distinct_primary_candidate_matches": 1254,
+      "per_family": {
+        "0fffe8": {
+          "mismatch": 4249,
+          "match": 93
+        },
+        "16d8d7": {
+          "mismatch": 2237,
+          "match": 31
+        },
+        "18411a": {
+          "mismatch": 2275,
+          "match": 34
+        },
+        "2315ad": {
+          "mismatch": 4258,
+          "match": 93
+        },
+        "47ad81": {
+          "mismatch": 5557,
+          "match": 178
+        },
+        "5074e6": {
+          "mismatch": 6365,
+          "match": 221
+        },
+        "57c451": {
+          "mismatch": 4308,
+          "match": 111
+        },
+        "6855b7": {
+          "mismatch": 3212,
+          "match": 74
+        },
+        "7e3ebf": {
+          "mismatch": 2368,
+          "match": 26
+        },
+        "8ae10a": {
+          "mismatch": 4268,
+          "match": 97
+        },
+        "96ccd0": {
+          "mismatch": 5038,
+          "match": 142
+        },
+        "abc0fa": {
+          "mismatch": 802,
+          "match": 13
+        },
+        "b4d614": {
+          "mismatch": 864,
+          "match": 13
+        },
+        "c57fc9": {
+          "mismatch": 2289,
+          "match": 31
+        },
+        "e1b405": {
+          "mismatch": 4221,
+          "match": 89
+        },
+        "e85ba4": {
+          "mismatch": 5715,
+          "match": 169
+        }
+      }
+    },
+    "10": {
+      "comparable_records": 58419,
+      "matches": 0,
+      "mismatches": 58419,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {
+        "0fffe8": {
+          "mismatch": 4221
+        },
+        "16d8d7": {
+          "mismatch": 2227
+        },
+        "18411a": {
+          "mismatch": 2272
+        },
+        "2315ad": {
+          "mismatch": 4246
+        },
+        "47ad81": {
+          "mismatch": 5659
+        },
+        "5074e6": {
+          "mismatch": 6501
+        },
+        "57c451": {
+          "mismatch": 4293
+        },
+        "6855b7": {
+          "mismatch": 3236
+        },
+        "7e3ebf": {
+          "mismatch": 2369
+        },
+        "8ae10a": {
+          "mismatch": 4187
+        },
+        "96ccd0": {
+          "mismatch": 5162
+        },
+        "abc0fa": {
+          "mismatch": 829
+        },
+        "b4d614": {
+          "mismatch": 848
+        },
+        "c57fc9": {
+          "mismatch": 2350
+        },
+        "e1b405": {
+          "mismatch": 4233
+        },
+        "e85ba4": {
+          "mismatch": 5786
+        }
+      }
+    },
+    "-10": {
+      "comparable_records": 58628,
+      "matches": 60,
+      "mismatches": 58568,
+      "distinct_primary_candidate_matches": 49,
+      "per_family": {
+        "0fffe8": {
+          "mismatch": 4261,
+          "match": 9
+        },
+        "16d8d7": {
+          "mismatch": 2221,
+          "match": 2
+        },
+        "18411a": {
+          "mismatch": 2273,
+          "match": 2
+        },
+        "2315ad": {
+          "mismatch": 4300,
+          "match": 3
+        },
+        "47ad81": {
+          "mismatch": 5648,
+          "match": 5
+        },
+        "5074e6": {
+          "mismatch": 6534,
+          "match": 6
+        },
+        "57c451": {
+          "mismatch": 4325,
+          "match": 4
+        },
+        "6855b7": {
+          "mismatch": 3220,
+          "match": 4
+        },
+        "7e3ebf": {
+          "mismatch": 2354,
+          "match": 7
+        },
+        "8ae10a": {
+          "mismatch": 4204,
+          "match": 3
+        },
+        "96ccd0": {
+          "mismatch": 5147,
+          "match": 4
+        },
+        "abc0fa": {
+          "mismatch": 833
+        },
+        "b4d614": {
+          "mismatch": 850,
+          "match": 1
+        },
+        "c57fc9": {
+          "mismatch": 2321,
+          "match": 3
+        },
+        "e1b405": {
+          "mismatch": 4264,
+          "match": 2
+        },
+        "e85ba4": {
+          "mismatch": 5813,
+          "match": 5
+        }
+      }
+    },
+    "1000": {
+      "comparable_records": 56588,
+      "matches": 0,
+      "mismatches": 56588,
+      "distinct_primary_candidate_matches": 0,
+      "per_family": {
+        "0fffe8": {
+          "mismatch": 4104
+        },
+        "16d8d7": {
+          "mismatch": 2108
+        },
+        "18411a": {
+          "mismatch": 2156
+        },
+        "2315ad": {
+          "mismatch": 4133
+        },
+        "47ad81": {
+          "mismatch": 5504
+        },
+        "5074e6": {
+          "mismatch": 6381
+        },
+        "57c451": {
+          "mismatch": 4198
+        },
+        "6855b7": {
+          "mismatch": 3094
+        },
+        "7e3ebf": {
+          "mismatch": 2235
+        },
+        "8ae10a": {
+          "mismatch": 4115
+        },
+        "96ccd0": {
+          "mismatch": 5035
+        },
+        "abc0fa": {
+          "mismatch": 759
+        },
+        "b4d614": {
+          "mismatch": 779
+        },
+        "c57fc9": {
+          "mismatch": 2191
+        },
+        "e1b405": {
+          "mismatch": 4109
+        },
+        "e85ba4": {
+          "mismatch": 5687
+        }
+      }
+    }
+  },
+  "mismatch_examples": [
+    {
+      "record_ordinal": 403481,
+      "primary_ordinal": 102602,
+      "family_prefix": "5074e6",
+      "candidate": "cmonital",
+      "possible_supplemental_spellings": [
+        "acmonital"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403483,
+      "primary_ordinal": 102605,
+      "family_prefix": "18411a",
+      "candidate": "cnur",
+      "possible_supplemental_spellings": [
+        "acnur"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403485,
+      "primary_ordinal": 102606,
+      "family_prefix": "7e3ebf",
+      "candidate": "cpol",
+      "possible_supplemental_spellings": [
+        "acpol"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403493,
+      "primary_ordinal": 102614,
+      "family_prefix": "c57fc9",
+      "candidate": "daci",
+      "possible_supplemental_spellings": [
+        "adaci"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403497,
+      "primary_ordinal": 102617,
+      "family_prefix": "57c451",
+      "candidate": "desspi",
+      "possible_supplemental_spellings": [
+        "adesspi"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403500,
+      "primary_ordinal": 102621,
+      "family_prefix": "57c451",
+      "candidate": "dilt",
+      "possible_supplemental_spellings": [
+        "adilt"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403501,
+      "primary_ordinal": 102623,
+      "family_prefix": "2315ad",
+      "candidate": "disco",
+      "possible_supplemental_spellings": [
+        "adisco"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403512,
+      "primary_ordinal": 102635,
+      "family_prefix": "6855b7",
+      "candidate": "dusbef",
+      "possible_supplemental_spellings": [
+        "adusbef"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403517,
+      "primary_ordinal": 102642,
+      "family_prefix": "96ccd0",
+      "candidate": "eiou",
+      "possible_supplemental_spellings": [
+        "aeiou"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403520,
+      "primary_ordinal": 102645,
+      "family_prefix": "e85ba4",
+      "candidate": "eroflot",
+      "possible_supplemental_spellings": [
+        "aeroflot"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403521,
+      "primary_ordinal": 102647,
+      "family_prefix": "5074e6",
+      "candidate": "fcent",
+      "possible_supplemental_spellings": [
+        "afcent"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403524,
+      "primary_ordinal": 102651,
+      "family_prefix": "e85ba4",
+      "candidate": "flcio",
+      "possible_supplemental_spellings": [
+        "aflcio"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403526,
+      "primary_ordinal": 102654,
+      "family_prefix": "2315ad",
+      "candidate": "fnor",
+      "possible_supplemental_spellings": [
+        "afnor"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403537,
+      "primary_ordinal": 102671,
+      "family_prefix": "2315ad",
+      "candidate": "gedo",
+      "possible_supplemental_spellings": [
+        "agedo"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403538,
+      "primary_ordinal": 102672,
+      "family_prefix": "5074e6",
+      "candidate": "gerpres",
+      "possible_supplemental_spellings": [
+        "agerpres"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403539,
+      "primary_ordinal": 102673,
+      "family_prefix": "e1b405",
+      "candidate": "gesci",
+      "possible_supplemental_spellings": [
+        "agesci"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403542,
+      "primary_ordinal": 102676,
+      "family_prefix": "16d8d7",
+      "candidate": "gint",
+      "possible_supplemental_spellings": [
+        "agint"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403561,
+      "primary_ordinal": 102697,
+      "family_prefix": "8ae10a",
+      "candidate": "icret",
+      "possible_supplemental_spellings": [
+        "aicret"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403563,
+      "primary_ordinal": 102699,
+      "family_prefix": "c57fc9",
+      "candidate": "idda",
+      "possible_supplemental_spellings": [
+        "aidda"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403565,
+      "primary_ordinal": 102701,
+      "family_prefix": "47ad81",
+      "candidate": "idro",
+      "possible_supplemental_spellings": [
+        "aidro"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403584,
+      "primary_ordinal": 102720,
+      "family_prefix": "8ae10a",
+      "candidate": "iscat",
+      "possible_supplemental_spellings": [
+        "aiscat"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403594,
+      "primary_ordinal": 102733,
+      "family_prefix": "57c451",
+      "candidate": "lgol",
+      "possible_supplemental_spellings": [
+        "algol"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403597,
+      "primary_ordinal": 102738,
+      "family_prefix": "0fffe8",
+      "candidate": "lnico",
+      "possible_supplemental_spellings": [
+        "alnico"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403614,
+      "primary_ordinal": 102765,
+      "family_prefix": "8ae10a",
+      "candidate": "moco",
+      "possible_supplemental_spellings": [
+        "amoco"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403622,
+      "primary_ordinal": 102776,
+      "family_prefix": "c57fc9",
+      "candidate": "naai",
+      "possible_supplemental_spellings": [
+        "anaai"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403623,
+      "primary_ordinal": 102777,
+      "family_prefix": "2315ad",
+      "candidate": "naao",
+      "possible_supplemental_spellings": [
+        "anaao"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403641,
+      "primary_ordinal": 102793,
+      "family_prefix": "7e3ebf",
+      "candidate": "nfaa",
+      "possible_supplemental_spellings": [
+        "anfaa"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403642,
+      "primary_ordinal": 102794,
+      "family_prefix": "0fffe8",
+      "candidate": "nffas",
+      "possible_supplemental_spellings": [
+        "anffas"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403643,
+      "primary_ordinal": 102796,
+      "family_prefix": "7e3ebf",
+      "candidate": "nfia",
+      "possible_supplemental_spellings": [
+        "anfia"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403645,
+      "primary_ordinal": 102797,
+      "family_prefix": "2315ad",
+      "candidate": "ngap",
+      "possible_supplemental_spellings": [
+        "angap"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403646,
+      "primary_ordinal": 102798,
+      "family_prefix": "e85ba4",
+      "candidate": "ngeat",
+      "possible_supplemental_spellings": [
+        "angeat"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403647,
+      "primary_ordinal": 102799,
+      "family_prefix": "e85ba4",
+      "candidate": "nget",
+      "possible_supplemental_spellings": [
+        "anget"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403648,
+      "primary_ordinal": 102801,
+      "family_prefix": "7e3ebf",
+      "candidate": "niai",
+      "possible_supplemental_spellings": [
+        "aniai"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403650,
+      "primary_ordinal": 102803,
+      "family_prefix": "abc0fa",
+      "candidate": "nica",
+      "possible_supplemental_spellings": [
+        "anica"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403652,
+      "primary_ordinal": 102804,
+      "family_prefix": "c57fc9",
+      "candidate": "nida",
+      "possible_supplemental_spellings": [
+        "anida"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403653,
+      "primary_ordinal": 102805,
+      "family_prefix": "6855b7",
+      "candidate": "nidel",
+      "possible_supplemental_spellings": [
+        "anidel"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403654,
+      "primary_ordinal": 102807,
+      "family_prefix": "5074e6",
+      "candidate": "niep",
+      "possible_supplemental_spellings": [
+        "aniep"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403657,
+      "primary_ordinal": 102810,
+      "family_prefix": "b4d614",
+      "candidate": "nisn",
+      "possible_supplemental_spellings": [
+        "anisn"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403658,
+      "primary_ordinal": 102811,
+      "family_prefix": "e1b405",
+      "candidate": "nita",
+      "possible_supplemental_spellings": [
+        "anita"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403659,
+      "primary_ordinal": 102813,
+      "family_prefix": "c57fc9",
+      "candidate": "nlaids",
+      "possible_supplemental_spellings": [
+        "anlaids"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403661,
+      "primary_ordinal": 102815,
+      "family_prefix": "c57fc9",
+      "candidate": "nmcd",
+      "possible_supplemental_spellings": [
+        "anmcd"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403662,
+      "primary_ordinal": 102817,
+      "family_prefix": "7e3ebf",
+      "candidate": "nmic",
+      "possible_supplemental_spellings": [
+        "anmic"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403663,
+      "primary_ordinal": 102818,
+      "family_prefix": "e85ba4",
+      "candidate": "nmig",
+      "possible_supplemental_spellings": [
+        "anmig"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403664,
+      "primary_ordinal": 102819,
+      "family_prefix": "8ae10a",
+      "candidate": "nmil",
+      "possible_supplemental_spellings": [
+        "anmil"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403667,
+      "primary_ordinal": 102821,
+      "family_prefix": "18411a",
+      "candidate": "npac",
+      "possible_supplemental_spellings": [
+        "anpac"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403668,
+      "primary_ordinal": 102822,
+      "family_prefix": "b4d614",
+      "candidate": "npas",
+      "possible_supplemental_spellings": [
+        "anpas"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403669,
+      "primary_ordinal": 102823,
+      "family_prefix": "57c451",
+      "candidate": "npav",
+      "possible_supplemental_spellings": [
+        "anpav"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403670,
+      "primary_ordinal": 102824,
+      "family_prefix": "0fffe8",
+      "candidate": "npdi",
+      "possible_supplemental_spellings": [
+        "anpdi"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403671,
+      "primary_ordinal": 102826,
+      "family_prefix": "2315ad",
+      "candidate": "npic",
+      "possible_supplemental_spellings": [
+        "anpic"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403682,
+      "primary_ordinal": 102835,
+      "family_prefix": "7e3ebf",
+      "candidate": "nvcg",
+      "possible_supplemental_spellings": [
+        "anvcg"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403683,
+      "primary_ordinal": 102836,
+      "family_prefix": "e85ba4",
+      "candidate": "nvec",
+      "possible_supplemental_spellings": [
+        "anvec"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403695,
+      "primary_ordinal": 102851,
+      "family_prefix": "2315ad",
+      "candidate": "pimo",
+      "possible_supplemental_spellings": [
+        "apimo"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403709,
+      "primary_ordinal": 102875,
+      "family_prefix": "18411a",
+      "candidate": "riet",
+      "possible_supplemental_spellings": [
+        "ariet"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403711,
+      "primary_ordinal": 102878,
+      "family_prefix": "0fffe8",
+      "candidate": "rmir",
+      "possible_supplemental_spellings": [
+        "armir"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403721,
+      "primary_ordinal": 102893,
+      "family_prefix": "47ad81",
+      "candidate": "schimici",
+      "possible_supplemental_spellings": [
+        "aschimici"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403722,
+      "primary_ordinal": 102895,
+      "family_prefix": "18411a",
+      "candidate": "scii",
+      "possible_supplemental_spellings": [
+        "ascii"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403724,
+      "primary_ordinal": 102896,
+      "family_prefix": "6855b7",
+      "candidate": "scom",
+      "possible_supplemental_spellings": [
+        "ascom"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403726,
+      "primary_ordinal": 102898,
+      "family_prefix": "18411a",
+      "candidate": "sdic",
+      "possible_supplemental_spellings": [
+        "asdic"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403728,
+      "primary_ordinal": 102900,
+      "family_prefix": "5074e6",
+      "candidate": "sean",
+      "possible_supplemental_spellings": [
+        "asean"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403730,
+      "primary_ordinal": 102902,
+      "family_prefix": "e1b405",
+      "candidate": "sigc",
+      "possible_supplemental_spellings": [],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403731,
+      "primary_ordinal": 102903,
+      "family_prefix": "16d8d7",
+      "candidate": "sils",
+      "possible_supplemental_spellings": [
+        "asils"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403736,
+      "primary_ordinal": 102909,
+      "family_prefix": "e1b405",
+      "candidate": "spei",
+      "possible_supplemental_spellings": [
+        "aspei"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403738,
+      "primary_ordinal": 102911,
+      "family_prefix": "5074e6",
+      "candidate": "sppi",
+      "possible_supplemental_spellings": [
+        "asppi"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403741,
+      "primary_ordinal": 102915,
+      "family_prefix": "8ae10a",
+      "candidate": "ssap",
+      "possible_supplemental_spellings": [
+        "assap"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403743,
+      "primary_ordinal": 102917,
+      "family_prefix": "7e3ebf",
+      "candidate": "ssider",
+      "possible_supplemental_spellings": [
+        "assider"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403745,
+      "primary_ordinal": 102919,
+      "family_prefix": "5074e6",
+      "candidate": "ssirm",
+      "possible_supplemental_spellings": [
+        "assirm"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403746,
+      "primary_ordinal": 102920,
+      "family_prefix": "96ccd0",
+      "candidate": "ssitalia",
+      "possible_supplemental_spellings": [
+        "assitalia"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403747,
+      "primary_ordinal": 102921,
+      "family_prefix": "8ae10a",
+      "candidate": "ssitol",
+      "possible_supplemental_spellings": [
+        "assitol"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403775,
+      "primary_ordinal": 102953,
+      "family_prefix": "6855b7",
+      "candidate": "uditel",
+      "possible_supplemental_spellings": [
+        "auditel"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403781,
+      "primary_ordinal": 102964,
+      "family_prefix": "2315ad",
+      "candidate": "vedisco",
+      "possible_supplemental_spellings": [
+        "avedisco"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403789,
+      "primary_ordinal": 102971,
+      "family_prefix": "16d8d7",
+      "candidate": "wacs",
+      "possible_supplemental_spellings": [
+        "awacs"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403800,
+      "primary_ordinal": 102735,
+      "family_prefix": "e1b405",
+      "candidate": "lisarda",
+      "possible_supplemental_spellings": [
+        "alisarda"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403805,
+      "primary_ordinal": 102762,
+      "family_prefix": "5074e6",
+      "candidate": "mmne",
+      "possible_supplemental_spellings": [
+        "ammne"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403806,
+      "primary_ordinal": 102763,
+      "family_prefix": "c57fc9",
+      "candidate": "mmre",
+      "possible_supplemental_spellings": [
+        "ammre"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403808,
+      "primary_ordinal": 102808,
+      "family_prefix": "e85ba4",
+      "candidate": "nils",
+      "possible_supplemental_spellings": [
+        "anils"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403813,
+      "primary_ordinal": 102871,
+      "family_prefix": "0fffe8",
+      "candidate": "rcip",
+      "possible_supplemental_spellings": [
+        "arcip"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403833,
+      "primary_ordinal": 102987,
+      "family_prefix": "47ad81",
+      "candidate": "aneur",
+      "possible_supplemental_spellings": [
+        "baneur"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403836,
+      "primary_ordinal": 102993,
+      "family_prefix": "6855b7",
+      "candidate": "asic",
+      "possible_supplemental_spellings": [
+        "basic"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403855,
+      "primary_ordinal": 103015,
+      "family_prefix": "c57fc9",
+      "candidate": "enelux",
+      "possible_supplemental_spellings": [
+        "benelux"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403878,
+      "primary_ordinal": 103048,
+      "family_prefix": "16d8d7",
+      "candidate": "mews",
+      "possible_supplemental_spellings": [
+        "bmews"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403894,
+      "primary_ordinal": 103066,
+      "family_prefix": "5074e6",
+      "candidate": "olmare",
+      "possible_supplemental_spellings": [
+        "bolmare"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403912,
+      "primary_ordinal": 103089,
+      "family_prefix": "5074e6",
+      "candidate": "sgsp",
+      "possible_supplemental_spellings": [
+        "bsgsp"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403928,
+      "primary_ordinal": 102986,
+      "family_prefix": "47ad81",
+      "candidate": "anana",
+      "possible_supplemental_spellings": [
+        "banana"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403941,
+      "primary_ordinal": 103081,
+      "family_prefix": "2315ad",
+      "candidate": "rebemi",
+      "possible_supplemental_spellings": [
+        "brebemi"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403979,
+      "primary_ordinal": 103129,
+      "family_prefix": "6855b7",
+      "candidate": "aipost",
+      "possible_supplemental_spellings": [
+        "caipost"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403981,
+      "primary_ordinal": 103135,
+      "family_prefix": "96ccd0",
+      "candidate": "amst",
+      "possible_supplemental_spellings": [
+        "camst"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403985,
+      "primary_ordinal": 103142,
+      "family_prefix": "e1b405",
+      "candidate": "aptcha",
+      "possible_supplemental_spellings": [
+        "captcha"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403987,
+      "primary_ordinal": 103145,
+      "family_prefix": "16d8d7",
+      "candidate": "aremar",
+      "possible_supplemental_spellings": [
+        "caremar"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403988,
+      "primary_ordinal": 103146,
+      "family_prefix": "47ad81",
+      "candidate": "arige",
+      "possible_supplemental_spellings": [
+        "carige"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403990,
+      "primary_ordinal": 103148,
+      "family_prefix": "7e3ebf",
+      "candidate": "ariplo",
+      "possible_supplemental_spellings": [
+        "cariplo"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403991,
+      "primary_ordinal": 103149,
+      "family_prefix": "57c451",
+      "candidate": "arisbo",
+      "possible_supplemental_spellings": [
+        "carisbo"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403992,
+      "primary_ordinal": 103150,
+      "family_prefix": "8ae10a",
+      "candidate": "aritro",
+      "possible_supplemental_spellings": [
+        "caritro"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403993,
+      "primary_ordinal": 103151,
+      "family_prefix": "e1b405",
+      "candidate": "arive",
+      "possible_supplemental_spellings": [
+        "carive"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 403995,
+      "primary_ordinal": 103154,
+      "family_prefix": "8ae10a",
+      "candidate": "asagit",
+      "possible_supplemental_spellings": [
+        "casagit"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404006,
+      "primary_ordinal": 103180,
+      "family_prefix": "e1b405",
+      "candidate": "ciaa",
+      "possible_supplemental_spellings": [
+        "cciaa"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404007,
+      "primary_ordinal": 103181,
+      "family_prefix": "57c451",
+      "candidate": "ciss",
+      "possible_supplemental_spellings": [
+        "cciss"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404011,
+      "primary_ordinal": 103184,
+      "family_prefix": "6855b7",
+      "candidate": "coopp",
+      "possible_supplemental_spellings": [
+        "ccoopp"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404028,
+      "primary_ordinal": 103220,
+      "family_prefix": "e1b405",
+      "candidate": "edam",
+      "possible_supplemental_spellings": [
+        "cedam"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404029,
+      "primary_ordinal": 103222,
+      "family_prefix": "b4d614",
+      "candidate": "edex",
+      "possible_supplemental_spellings": [
+        "cedex"
+      ],
+      "status": "mismatch"
+    },
+    {
+      "record_ordinal": 404037,
+      "primary_ordinal": 103228,
+      "family_prefix": "8ae10a",
+      "candidate": "elam",
+      "possible_supplemental_spellings": [
+        "celam"
+      ],
+      "status": "mismatch"
+    }
+  ],
+  "supplemental_mapping": {
+    "distinct_comparable_spellings": 98606,
+    "distinct_primary_parents": 80809,
+    "rows": [
+      {
+        "supplemental_ordinal": 1018668,
+        "parent_ordinal": 152,
+        "supplemental_spelling": "fronte"
+      },
+      {
+        "supplemental_ordinal": 1018784,
+        "parent_ordinal": 102573,
+        "supplemental_spelling": "aams"
+      },
+      {
+        "supplemental_ordinal": 1018786,
+        "parent_ordinal": 102574,
+        "supplemental_spelling": "aapi"
+      },
+      {
+        "supplemental_ordinal": 1018790,
+        "parent_ordinal": 102576,
+        "supplemental_spelling": "aast"
+      },
+      {
+        "supplemental_ordinal": 1018792,
+        "parent_ordinal": 102577,
+        "supplemental_spelling": "aavv"
+      },
+      {
+        "supplemental_ordinal": 1018800,
+        "parent_ordinal": 160,
+        "supplemental_spelling": "abaca"
+      },
+      {
+        "supplemental_ordinal": 1018802,
+        "parent_ordinal": 161,
+        "supplemental_spelling": "abachista"
+      },
+      {
+        "supplemental_ordinal": 1018806,
+        "parent_ordinal": 162,
+        "supplemental_spelling": "abaco"
+      },
+      {
+        "supplemental_ordinal": 1018808,
+        "parent_ordinal": 163,
+        "supplemental_spelling": "abadessa"
+      },
+      {
+        "supplemental_ordinal": 1018812,
+        "parent_ordinal": 164,
+        "supplemental_spelling": "abadia"
+      },
+      {
+        "supplemental_ordinal": 1018816,
+        "parent_ordinal": 165,
+        "supplemental_spelling": "abaeterno"
+      },
+      {
+        "supplemental_ordinal": 1018818,
+        "parent_ordinal": 166,
+        "supplemental_spelling": "abalieta"
+      },
+      {
+        "supplemental_ordinal": 1018820,
+        "parent_ordinal": 167,
+        "supplemental_spelling": "abantico"
+      },
+      {
+        "supplemental_ordinal": 1018822,
+        "parent_ordinal": 167,
+        "supplemental_spelling": "abantiquo"
+      },
+      {
+        "supplemental_ordinal": 1018824,
+        "parent_ordinal": 168,
+        "supplemental_spelling": "abarico"
+      },
+      {
+        "supplemental_ordinal": 1018826,
+        "parent_ordinal": 169,
+        "supplemental_spelling": "abasia"
+      },
+      {
+        "supplemental_ordinal": 1018828,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abate"
+      },
+      {
+        "supplemental_ordinal": 1018830,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abatino"
+      },
+      {
+        "supplemental_ordinal": 1018834,
+        "parent_ordinal": 172,
+        "supplemental_spelling": "abatjour"
+      },
+      {
+        "supplemental_ordinal": 1018836,
+        "parent_ordinal": 173,
+        "supplemental_spelling": "abato"
+      },
+      {
+        "supplemental_ordinal": 1018838,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abatone"
+      },
+      {
+        "supplemental_ordinal": 1018840,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abatonzolo"
+      },
+      {
+        "supplemental_ordinal": 1018842,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abatucolo"
+      },
+      {
+        "supplemental_ordinal": 1018844,
+        "parent_ordinal": 174,
+        "supplemental_spelling": "abavo"
+      },
+      {
+        "supplemental_ordinal": 1018846,
+        "parent_ordinal": 175,
+        "supplemental_spelling": "abazia"
+      },
+      {
+        "supplemental_ordinal": 1018850,
+        "parent_ordinal": 176,
+        "supplemental_spelling": "abaziale"
+      },
+      {
+        "supplemental_ordinal": 1018856,
+        "parent_ordinal": 177,
+        "supplemental_spelling": "abbacare"
+      },
+      {
+        "supplemental_ordinal": 1018860,
+        "parent_ordinal": 179,
+        "supplemental_spelling": "abbacchiare"
+      },
+      {
+        "supplemental_ordinal": 1018864,
+        "parent_ordinal": 179,
+        "supplemental_spelling": "abbacchiarsi"
+      },
+      {
+        "supplemental_ordinal": 1018866,
+        "parent_ordinal": 181,
+        "supplemental_spelling": "abbacchiato"
+      },
+      {
+        "supplemental_ordinal": 1018870,
+        "parent_ordinal": 183,
+        "supplemental_spelling": "abbacchio"
+      },
+      {
+        "supplemental_ordinal": 1018872,
+        "parent_ordinal": 184,
+        "supplemental_spelling": "abbachista"
+      },
+      {
+        "supplemental_ordinal": 1018876,
+        "parent_ordinal": 186,
+        "supplemental_spelling": "abbacinare"
+      },
+      {
+        "supplemental_ordinal": 1018878,
+        "parent_ordinal": 162,
+        "supplemental_spelling": "abbaco"
+      },
+      {
+        "supplemental_ordinal": 1018882,
+        "parent_ordinal": 188,
+        "supplemental_spelling": "abbadare"
+      },
+      {
+        "supplemental_ordinal": 1018884,
+        "parent_ordinal": 189,
+        "supplemental_spelling": "abbadessa"
+      },
+      {
+        "supplemental_ordinal": 1018888,
+        "parent_ordinal": 190,
+        "supplemental_spelling": "abbadia"
+      },
+      {
+        "supplemental_ordinal": 1018894,
+        "parent_ordinal": 192,
+        "supplemental_spelling": "abbagliante"
+      },
+      {
+        "supplemental_ordinal": 1018896,
+        "parent_ordinal": 193,
+        "supplemental_spelling": "abbagliare"
+      },
+      {
+        "supplemental_ordinal": 1018898,
+        "parent_ordinal": 193,
+        "supplemental_spelling": "abbagliarsi"
+      },
+      {
+        "supplemental_ordinal": 1018900,
+        "parent_ordinal": 194,
+        "supplemental_spelling": "abbaglio"
+      },
+      {
+        "supplemental_ordinal": 1018904,
+        "parent_ordinal": 194,
+        "supplemental_spelling": "abbagliuzzo"
+      },
+      {
+        "supplemental_ordinal": 1018906,
+        "parent_ordinal": 196,
+        "supplemental_spelling": "abbaiamento"
+      },
+      {
+        "supplemental_ordinal": 1018908,
+        "parent_ordinal": 197,
+        "supplemental_spelling": "abbaiare"
+      },
+      {
+        "supplemental_ordinal": 1018910,
+        "parent_ordinal": 198,
+        "supplemental_spelling": "abbaiata"
+      },
+      {
+        "supplemental_ordinal": 1018912,
+        "parent_ordinal": 199,
+        "supplemental_spelling": "abbaiatore"
+      },
+      {
+        "supplemental_ordinal": 1018916,
+        "parent_ordinal": 200,
+        "supplemental_spelling": "abbaino"
+      },
+      {
+        "supplemental_ordinal": 1018918,
+        "parent_ordinal": 201,
+        "supplemental_spelling": "abbaio"
+      },
+      {
+        "supplemental_ordinal": 1018922,
+        "parent_ordinal": 203,
+        "supplemental_spelling": "abbaione"
+      },
+      {
+        "supplemental_ordinal": 1018924,
+        "parent_ordinal": 204,
+        "supplemental_spelling": "abballare"
+      },
+      {
+        "supplemental_ordinal": 1018926,
+        "parent_ordinal": 205,
+        "supplemental_spelling": "abballinare"
+      },
+      {
+        "supplemental_ordinal": 1018930,
+        "parent_ordinal": 207,
+        "supplemental_spelling": "abbambinare"
+      },
+      {
+        "supplemental_ordinal": 1018932,
+        "parent_ordinal": 208,
+        "supplemental_spelling": "abbambolato"
+      },
+      {
+        "supplemental_ordinal": 1018934,
+        "parent_ordinal": 209,
+        "supplemental_spelling": "abbancare"
+      },
+      {
+        "supplemental_ordinal": 1018938,
+        "parent_ordinal": 211,
+        "supplemental_spelling": "abbandonare"
+      },
+      {
+        "supplemental_ordinal": 1018940,
+        "parent_ordinal": 211,
+        "supplemental_spelling": "abbandonarsi"
+      },
+      {
+        "supplemental_ordinal": 1018944,
+        "parent_ordinal": 212,
+        "supplemental_spelling": "abbandonato"
+      },
+      {
+        "supplemental_ordinal": 1018946,
+        "parent_ordinal": 213,
+        "supplemental_spelling": "abbandonico"
+      },
+      {
+        "supplemental_ordinal": 1018948,
+        "parent_ordinal": 214,
+        "supplemental_spelling": "abbandonismo"
+      },
+      {
+        "supplemental_ordinal": 1018950,
+        "parent_ordinal": 215,
+        "supplemental_spelling": "abbandono"
+      },
+      {
+        "supplemental_ordinal": 1018954,
+        "parent_ordinal": 217,
+        "supplemental_spelling": "abbarbagliare"
+      },
+      {
+        "supplemental_ordinal": 1018958,
+        "parent_ordinal": 218,
+        "supplemental_spelling": "abbarbaglio"
+      },
+      {
+        "supplemental_ordinal": 1018962,
+        "parent_ordinal": 220,
+        "supplemental_spelling": "abbarbare"
+      },
+      {
+        "supplemental_ordinal": 1018964,
+        "parent_ordinal": 220,
+        "supplemental_spelling": "abbarbarsi"
+      },
+      {
+        "supplemental_ordinal": 1018968,
+        "parent_ordinal": 222,
+        "supplemental_spelling": "abbarbicare"
+      },
+      {
+        "supplemental_ordinal": 1018970,
+        "parent_ordinal": 222,
+        "supplemental_spelling": "abbarbicarsi"
+      },
+      {
+        "supplemental_ordinal": 1018972,
+        "parent_ordinal": 223,
+        "supplemental_spelling": "abbarcare"
+      },
+      {
+        "supplemental_ordinal": 1018976,
+        "parent_ordinal": 225,
+        "supplemental_spelling": "abbarrare"
+      },
+      {
+        "supplemental_ordinal": 1018978,
+        "parent_ordinal": 226,
+        "supplemental_spelling": "abbaruffamento"
+      },
+      {
+        "supplemental_ordinal": 1018980,
+        "parent_ordinal": 227,
+        "supplemental_spelling": "abbaruffare"
+      },
+      {
+        "supplemental_ordinal": 1018986,
+        "parent_ordinal": 228,
+        "supplemental_spelling": "abbaruffata"
+      },
+      {
+        "supplemental_ordinal": 1018988,
+        "parent_ordinal": 229,
+        "supplemental_spelling": "abbaruffio"
+      },
+      {
+        "supplemental_ordinal": 1018990,
+        "parent_ordinal": 230,
+        "supplemental_spelling": "abbassabile"
+      },
+      {
+        "supplemental_ordinal": 1018992,
+        "parent_ordinal": 231,
+        "supplemental_spelling": "abbassalingua"
+      },
+      {
+        "supplemental_ordinal": 1018996,
+        "parent_ordinal": 233,
+        "supplemental_spelling": "abbassare"
+      },
+      {
+        "supplemental_ordinal": 1018998,
+        "parent_ordinal": 233,
+        "supplemental_spelling": "abbassarsi"
+      },
+      {
+        "supplemental_ordinal": 1019002,
+        "parent_ordinal": 234,
+        "supplemental_spelling": "abbassatore"
+      },
+      {
+        "supplemental_ordinal": 1019004,
+        "parent_ordinal": 235,
+        "supplemental_spelling": "abbasso"
+      },
+      {
+        "supplemental_ordinal": 1019008,
+        "parent_ordinal": 237,
+        "supplemental_spelling": "abbastare"
+      },
+      {
+        "supplemental_ordinal": 1019010,
+        "parent_ordinal": 170,
+        "supplemental_spelling": "abbate"
+      },
+      {
+        "supplemental_ordinal": 1019014,
+        "parent_ordinal": 239,
+        "supplemental_spelling": "abbattaggio"
+      },
+      {
+        "supplemental_ordinal": 1019020,
+        "parent_ordinal": 241,
+        "supplemental_spelling": "abbattibile"
+      },
+      {
+        "supplemental_ordinal": 1019024,
+        "parent_ordinal": 243,
+        "supplemental_spelling": "abbattimento"
+      },
+      {
+        "supplemental_ordinal": 1019026,
+        "parent_ordinal": 244,
+        "supplemental_spelling": "abbattitore"
+      },
+      {
+        "supplemental_ordinal": 1019028,
+        "parent_ordinal": 245,
+        "supplemental_spelling": "abbattuta"
+      },
+      {
+        "supplemental_ordinal": 1019030,
+        "parent_ordinal": 246,
+        "supplemental_spelling": "abbattuto"
+      },
+      {
+        "supplemental_ordinal": 1019034,
+        "parent_ordinal": 248,
+        "supplemental_spelling": "abbazia"
+      },
+      {
+        "supplemental_ordinal": 1019036,
+        "parent_ordinal": 249,
+        "supplemental_spelling": "abbaziale"
+      },
+      {
+        "supplemental_ordinal": 1019040,
+        "parent_ordinal": 251,
+        "supplemental_spelling": "abbellare"
+      },
+      {
+        "supplemental_ordinal": 1019042,
+        "parent_ordinal": 251,
+        "supplemental_spelling": "abbellarsi"
+      },
+      {
+        "supplemental_ordinal": 1019044,
+        "parent_ordinal": 252,
+        "supplemental_spelling": "abbellimento"
+      },
+      {
+        "supplemental_ordinal": 1019046,
+        "parent_ordinal": 253,
+        "supplemental_spelling": "abbellire"
+      },
+      {
+        "supplemental_ordinal": 1019048,
+        "parent_ordinal": 253,
+        "supplemental_spelling": "abbellirsi"
+      },
+      {
+        "supplemental_ordinal": 1019050,
+        "parent_ordinal": 254,
+        "supplemental_spelling": "abbenche"
+      },
+      {
+        "supplemental_ordinal": 1019052,
+        "parent_ordinal": 255,
+        "supplemental_spelling": "abbeveraggio"
+      },
+      {
+        "supplemental_ordinal": 1019056,
+        "parent_ordinal": 256,
+        "supplemental_spelling": "abbeverarsi"
+      },
+      {
+        "supplemental_ordinal": 1019058,
+        "parent_ordinal": 257,
+        "supplemental_spelling": "abbeverata"
+      },
+      {
+        "supplemental_ordinal": 1019060,
+        "parent_ordinal": 258,
+        "supplemental_spelling": "abbeveratoio"
+      },
+      {
+        "supplemental_ordinal": 1019062,
+        "parent_ordinal": 259,
+        "supplemental_spelling": "abbevilliano"
+      },
+      {
+        "supplemental_ordinal": 1019064,
+        "parent_ordinal": 260,
+        "supplemental_spelling": "abbia"
+      },
+      {
+        "supplemental_ordinal": 1019066,
+        "parent_ordinal": 261,
+        "supplemental_spelling": "abbiadare"
+      },
+      {
+        "supplemental_ordinal": 1019068,
+        "parent_ordinal": 262,
+        "supplemental_spelling": "abbiatico"
+      },
+      {
+        "supplemental_ordinal": 1019072,
+        "parent_ordinal": 263,
+        "supplemental_spelling": "abbicare"
+      },
+      {
+        "supplemental_ordinal": 1019074,
+        "parent_ordinal": 263,
+        "supplemental_spelling": "abbicarsi"
+      },
+      {
+        "supplemental_ordinal": 1019076,
+        "parent_ordinal": 264,
+        "supplemental_spelling": "abbicatura"
+      },
+      {
+        "supplemental_ordinal": 1019078,
+        "parent_ordinal": 265,
+        "supplemental_spelling": "abbicci"
+      },
+      {
+        "supplemental_ordinal": 1019080,
+        "parent_ordinal": 265,
+        "supplemental_spelling": "abbici"
+      },
+      {
+        "supplemental_ordinal": 1019082,
+        "parent_ordinal": 266,
+        "supplemental_spelling": "abbiente"
+      },
+      {
+        "supplemental_ordinal": 1019084,
+        "parent_ordinal": 440,
+        "supplemental_spelling": "abbiettare"
+      },
+      {
+        "supplemental_ordinal": 1019086,
+        "parent_ordinal": 441,
+        "supplemental_spelling": "abbiettezza"
+      },
+      {
+        "supplemental_ordinal": 1019088,
+        "parent_ordinal": 267,
+        "supplemental_spelling": "abbietto"
+      },
+      {
+        "supplemental_ordinal": 1019092,
+        "parent_ordinal": 443,
+        "supplemental_spelling": "abbiezione"
+      },
+      {
+        "supplemental_ordinal": 1019096,
+        "parent_ordinal": 269,
+        "supplemental_spelling": "abbigliare"
+      },
+      {
+        "supplemental_ordinal": 1019098,
+        "parent_ordinal": 269,
+        "supplemental_spelling": "abbigliarsi"
+      },
+      {
+        "supplemental_ordinal": 1019102,
+        "parent_ordinal": 271,
+        "supplemental_spelling": "abbigliatura"
+      },
+      {
+        "supplemental_ordinal": 1019104,
+        "parent_ordinal": 272,
+        "supplemental_spelling": "abbinabile"
+      },
+      {
+        "supplemental_ordinal": 1019108,
+        "parent_ordinal": 273,
+        "supplemental_spelling": "abbinamento"
+      },
+      {
+        "supplemental_ordinal": 1019110,
+        "parent_ordinal": 274,
+        "supplemental_spelling": "abbinare"
+      },
+      {
+        "supplemental_ordinal": 1019112,
+        "parent_ordinal": 275,
+        "supplemental_spelling": "abbinata"
+      },
+      {
+        "supplemental_ordinal": 1019114,
+        "parent_ordinal": 276,
+        "supplemental_spelling": "abbinatrice"
+      },
+      {
+        "supplemental_ordinal": 1019116,
+        "parent_ordinal": 277,
+        "supplemental_spelling": "abbinatura"
+      },
+      {
+        "supplemental_ordinal": 1019120,
+        "parent_ordinal": 279,
+        "supplemental_spelling": "abbindolare"
+      },
+      {
+        "supplemental_ordinal": 1019122,
+        "parent_ordinal": 280,
+        "supplemental_spelling": "abbindolatore"
+      },
+      {
+        "supplemental_ordinal": 1019124,
+        "parent_ordinal": 281,
+        "supplemental_spelling": "abbindolatura"
+      },
+      {
+        "supplemental_ordinal": 1019126,
+        "parent_ordinal": 282,
+        "supplemental_spelling": "abbioccare"
+      },
+      {
+        "supplemental_ordinal": 1019128,
+        "parent_ordinal": 282,
+        "supplemental_spelling": "abbioccarsi"
+      },
+      {
+        "supplemental_ordinal": 1019130,
+        "parent_ordinal": 283,
+        "supplemental_spelling": "abbioccato"
+      },
+      {
+        "supplemental_ordinal": 1019132,
+        "parent_ordinal": 284,
+        "supplemental_spelling": "abbiocco"
+      },
+      {
+        "supplemental_ordinal": 1019138,
+        "parent_ordinal": 287,
+        "supplemental_spelling": "abbiosciato"
+      },
+      {
+        "supplemental_ordinal": 1019140,
+        "parent_ordinal": 288,
+        "supplemental_spelling": "abbisciare"
+      },
+      {
+        "supplemental_ordinal": 1019142,
+        "parent_ordinal": 289,
+        "supplemental_spelling": "abbisognare"
+      },
+      {
+        "supplemental_ordinal": 1019144,
+        "parent_ordinal": 290,
+        "supplemental_spelling": "abbittare"
+      },
+      {
+        "supplemental_ordinal": 1019146,
+        "parent_ordinal": 291,
+        "supplemental_spelling": "abbittatura"
+      },
+      {
+        "supplemental_ordinal": 1019148,
+        "parent_ordinal": 292,
+        "supplemental_spelling": "abboccamento"
+      },
+      {
+        "supplemental_ordinal": 1019150,
+        "parent_ordinal": 293,
+        "supplemental_spelling": "abboccare"
+      },
+      {
+        "supplemental_ordinal": 1019154,
+        "parent_ordinal": 294,
+        "supplemental_spelling": "abboccata"
+      },
+      {
+        "supplemental_ordinal": 1019156,
+        "parent_ordinal": 295,
+        "supplemental_spelling": "abboccato"
+      },
+      {
+        "supplemental_ordinal": 1019158,
+        "parent_ordinal": 296,
+        "supplemental_spelling": "abboccatoio"
+      },
+      {
+        "supplemental_ordinal": 1019160,
+        "parent_ordinal": 297,
+        "supplemental_spelling": "abboccatura"
+      },
+      {
+        "supplemental_ordinal": 1019162,
+        "parent_ordinal": 298,
+        "supplemental_spelling": "abbocchevole"
+      },
+      {
+        "supplemental_ordinal": 1019164,
+        "parent_ordinal": 299,
+        "supplemental_spelling": "abbocco"
+      },
+      {
+        "supplemental_ordinal": 1019166,
+        "parent_ordinal": 300,
+        "supplemental_spelling": "abbocconare"
+      },
+      {
+        "supplemental_ordinal": 1019168,
+        "parent_ordinal": 301,
+        "supplemental_spelling": "abboffarsi"
+      },
+      {
+        "supplemental_ordinal": 1019172,
+        "parent_ordinal": 399,
+        "supplemental_spelling": "abboffata"
+      },
+      {
+        "supplemental_ordinal": 1019174,
+        "parent_ordinal": 514,
+        "supplemental_spelling": "abbominabile"
+      },
+      {
+        "supplemental_ordinal": 1019176,
+        "parent_ordinal": 515,
+        "supplemental_spelling": "abbominando"
+      },
+      {
+        "supplemental_ordinal": 1019178,
+        "parent_ordinal": 302,
+        "supplemental_spelling": "abbominare"
+      },
+      {
+        "supplemental_ordinal": 1019184,
+        "parent_ordinal": 518,
+        "supplemental_spelling": "abbominazione"
+      },
+      {
+        "supplemental_ordinal": 1019188,
+        "parent_ordinal": 520,
+        "supplemental_spelling": "abbominio"
+      },
+      {
+        "supplemental_ordinal": 1019190,
+        "parent_ordinal": 521,
+        "supplemental_spelling": "abbominoso"
+      },
+      {
+        "supplemental_ordinal": 1019198,
+        "parent_ordinal": 305,
+        "supplemental_spelling": "abbonamento"
+      },
+      {
+        "supplemental_ordinal": 1019200,
+        "parent_ordinal": 306,
+        "supplemental_spelling": "abbonare"
+      },
+      {
+        "supplemental_ordinal": 1019204,
+        "parent_ordinal": 306,
+        "supplemental_spelling": "abbonarsi"
+      },
+      {
+        "supplemental_ordinal": 1019208,
+        "parent_ordinal": 308,
+        "supplemental_spelling": "abbonato"
+      },
+      {
+        "supplemental_ordinal": 1019210,
+        "parent_ordinal": 309,
+        "supplemental_spelling": "abbondante"
+      },
+      {
+        "supplemental_ordinal": 1019216,
+        "parent_ordinal": 310,
+        "supplemental_spelling": "abbondanza"
+      },
+      {
+        "supplemental_ordinal": 1019218,
+        "parent_ordinal": 311,
+        "supplemental_spelling": "abbondanziere"
+      },
+      {
+        "supplemental_ordinal": 1019220,
+        "parent_ordinal": 312,
+        "supplemental_spelling": "abbondare"
+      },
+      {
+        "supplemental_ordinal": 1019222,
+        "parent_ordinal": 313,
+        "supplemental_spelling": "abbondevole"
+      },
+      {
+        "supplemental_ordinal": 1019228,
+        "parent_ordinal": 314,
+        "supplemental_spelling": "abbondo"
+      },
+      {
+        "supplemental_ordinal": 1019230,
+        "parent_ordinal": 315,
+        "supplemental_spelling": "abbonimento"
+      },
+      {
+        "supplemental_ordinal": 1019232,
+        "parent_ordinal": 316,
+        "supplemental_spelling": "abbonire"
+      },
+      {
+        "supplemental_ordinal": 1019234,
+        "parent_ordinal": 316,
+        "supplemental_spelling": "abbonirsi"
+      },
+      {
+        "supplemental_ordinal": 1019236,
+        "parent_ordinal": 317,
+        "supplemental_spelling": "abbono"
+      },
+      {
+        "supplemental_ordinal": 1019240,
+        "parent_ordinal": 318,
+        "supplemental_spelling": "abbordabile"
+      },
+      {
+        "supplemental_ordinal": 1019242,
+        "parent_ordinal": 318,
+        "supplemental_spelling": "abbordabilita"
+      },
+      {
+        "supplemental_ordinal": 1019246,
+        "parent_ordinal": 320,
+        "supplemental_spelling": "abbordare"
+      },
+      {
+        "supplemental_ordinal": 1019248,
+        "parent_ordinal": 321,
+        "supplemental_spelling": "abbordatore"
+      },
+      {
+        "supplemental_ordinal": 1019250,
+        "parent_ordinal": 322,
+        "supplemental_spelling": "abbordo"
+      },
+      {
+        "supplemental_ordinal": 1019258,
+        "parent_ordinal": 325,
+        "supplemental_spelling": "abborracciato"
+      },
+      {
+        "supplemental_ordinal": 1019264,
+        "parent_ordinal": 328,
+        "supplemental_spelling": "abborraccio"
+      },
+      {
+        "supplemental_ordinal": 1019268,
+        "parent_ordinal": 330,
+        "supplemental_spelling": "abborrare"
+      },
+      {
+        "supplemental_ordinal": 1019270,
+        "parent_ordinal": 526,
+        "supplemental_spelling": "abborrevole"
+      },
+      {
+        "supplemental_ordinal": 1019272,
+        "parent_ordinal": 527,
+        "supplemental_spelling": "abborrimento"
+      },
+      {
+        "supplemental_ordinal": 1019274,
+        "parent_ordinal": 331,
+        "supplemental_spelling": "abborrire"
+      },
+      {
+        "supplemental_ordinal": 1019278,
+        "parent_ordinal": 529,
+        "supplemental_spelling": "abborrito"
+      },
+      {
+        "supplemental_ordinal": 1019280,
+        "parent_ordinal": 530,
+        "supplemental_spelling": "abborritore"
+      },
+      {
+        "supplemental_ordinal": 1019282,
+        "parent_ordinal": 332,
+        "supplemental_spelling": "abbottare"
+      },
+      {
+        "supplemental_ordinal": 1019284,
+        "parent_ordinal": 332,
+        "supplemental_spelling": "abbottarsi"
+      },
+      {
+        "supplemental_ordinal": 1019286,
+        "parent_ordinal": 333,
+        "supplemental_spelling": "abbottinare"
+      },
+      {
+        "supplemental_ordinal": 1019288,
+        "parent_ordinal": 333,
+        "supplemental_spelling": "abbottinarsi"
+      },
+      {
+        "supplemental_ordinal": 1019290,
+        "parent_ordinal": 334,
+        "supplemental_spelling": "abbottonare"
+      },
+      {
+        "supplemental_ordinal": 1019292,
+        "parent_ordinal": 334,
+        "supplemental_spelling": "abbottonarsi"
+      },
+      {
+        "supplemental_ordinal": 1019296,
+        "parent_ordinal": 335,
+        "supplemental_spelling": "abbottonatamente"
+      },
+      {
+        "supplemental_ordinal": 1019298,
+        "parent_ordinal": 335,
+        "supplemental_spelling": "abbottonato"
+      },
+      {
+        "supplemental_ordinal": 1019304,
+        "parent_ordinal": 338,
+        "supplemental_spelling": "abbozzare"
+      },
+      {
+        "supplemental_ordinal": 1019310,
+        "parent_ordinal": 341,
+        "supplemental_spelling": "abbozzata"
+      },
+      {
+        "supplemental_ordinal": 1019312,
+        "parent_ordinal": 343,
+        "supplemental_spelling": "abbozzatamente"
+      },
+      {
+        "supplemental_ordinal": 1019314,
+        "parent_ordinal": 342,
+        "supplemental_spelling": "abbozzaticcio"
+      },
+      {
+        "supplemental_ordinal": 1019316,
+        "parent_ordinal": 343,
+        "supplemental_spelling": "abbozzato"
+      },
+      {
+        "supplemental_ordinal": 1019318,
+        "parent_ordinal": 344,
+        "supplemental_spelling": "abbozzatore"
+      },
+      {
+        "supplemental_ordinal": 1019324,
+        "parent_ordinal": 347,
+        "supplemental_spelling": "abbozzetto"
+      },
+      {
+        "supplemental_ordinal": 1019326,
+        "parent_ordinal": 347,
+        "supplemental_spelling": "abbozzo"
+      },
+      {
+        "supplemental_ordinal": 1019332,
+        "parent_ordinal": 102582,
+        "supplemental_spelling": "abbr"
+      },
+      {
+        "supplemental_ordinal": 1019342,
+        "parent_ordinal": 352,
+        "supplemental_spelling": "abbracciamento"
+      },
+      {
+        "supplemental_ordinal": 1019346,
+        "parent_ordinal": 354,
+        "supplemental_spelling": "abbracciare"
+      },
+      {
+        "supplemental_ordinal": 1019354,
+        "parent_ordinal": 356,
+        "supplemental_spelling": "abbracciata"
+      },
+      {
+        "supplemental_ordinal": 1019356,
+        "parent_ordinal": 357,
+        "supplemental_spelling": "abbraccio"
+      },
+      {
+        "supplemental_ordinal": 1019358,
+        "parent_ordinal": 358,
+        "supplemental_spelling": "abbraciare"
+      },
+      {
+        "supplemental_ordinal": 1019362,
+        "parent_ordinal": 359,
+        "supplemental_spelling": "abbrancare"
+      },
+      {
+        "supplemental_ordinal": 1019366,
+        "parent_ordinal": 359,
+        "supplemental_spelling": "abbrancarsi"
+      },
+      {
+        "supplemental_ordinal": 1019370,
+        "parent_ordinal": 361,
+        "supplemental_spelling": "abbreviamento"
+      },
+      {
+        "supplemental_ordinal": 1019378,
+        "parent_ordinal": 364,
+        "supplemental_spelling": "abbreviato"
+      },
+      {
+        "supplemental_ordinal": 1019388,
+        "parent_ordinal": 369,
+        "supplemental_spelling": "abbriccare"
+      },
+      {
+        "supplemental_ordinal": 1019390,
+        "parent_ordinal": 370,
+        "supplemental_spelling": "abbrivare"
+      },
+      {
+        "supplemental_ordinal": 1019392,
+        "parent_ordinal": 371,
+        "supplemental_spelling": "abbrividire"
+      },
+      {
+        "supplemental_ordinal": 1019394,
+        "parent_ordinal": 372,
+        "supplemental_spelling": "abbrivio"
+      },
+      {
+        "supplemental_ordinal": 1019396,
+        "parent_ordinal": 372,
+        "supplemental_spelling": "abbrivo"
+      },
+      {
+        "supplemental_ordinal": 1019400,
+        "parent_ordinal": 374,
+        "supplemental_spelling": "abbronzante"
+      },
+      {
+        "supplemental_ordinal": 1019402,
+        "parent_ordinal": 375,
+        "supplemental_spelling": "abbronzare"
+      },
+      {
+        "supplemental_ordinal": 1019404,
+        "parent_ordinal": 375,
+        "supplemental_spelling": "abbronzarsi"
+      },
+      {
+        "supplemental_ordinal": 1019406,
+        "parent_ordinal": 376,
+        "supplemental_spelling": "abbronzata"
+      },
+      {
+        "supplemental_ordinal": 1019410,
+        "parent_ordinal": 376,
+        "supplemental_spelling": "abbronzatina"
+      },
+      {
+        "supplemental_ordinal": 1019418,
+        "parent_ordinal": 380,
+        "supplemental_spelling": "abbruciamento"
+      },
+      {
+        "supplemental_ordinal": 1019420,
+        "parent_ordinal": 381,
+        "supplemental_spelling": "abbruciare"
+      },
+      {
+        "supplemental_ordinal": 1019424,
+        "parent_ordinal": 383,
+        "supplemental_spelling": "abbrumare"
+      },
+      {
+        "supplemental_ordinal": 1019428,
+        "parent_ordinal": 385,
+        "supplemental_spelling": "abbrunare"
+      },
+      {
+        "supplemental_ordinal": 1019430,
+        "parent_ordinal": 385,
+        "supplemental_spelling": "abbrunarsi"
+      },
+      {
+        "supplemental_ordinal": 1019434,
+        "parent_ordinal": 386,
+        "supplemental_spelling": "abbrunato"
+      },
+      {
+        "supplemental_ordinal": 1019436,
+        "parent_ordinal": 387,
+        "supplemental_spelling": "abbrunire"
+      },
+      {
+        "supplemental_ordinal": 1019440,
+        "parent_ordinal": 381,
+        "supplemental_spelling": "abbrusciare"
+      },
+      {
+        "supplemental_ordinal": 1019444,
+        "parent_ordinal": 382,
+        "supplemental_spelling": "abbrusciaticcio"
+      },
+      {
+        "supplemental_ordinal": 1019446,
+        "parent_ordinal": 390,
+        "supplemental_spelling": "abbrustiare"
+      },
+      {
+        "supplemental_ordinal": 1019452,
+        "parent_ordinal": 393,
+        "supplemental_spelling": "abbrustolire"
+      },
+      {
+        "supplemental_ordinal": 1019454,
+        "parent_ordinal": 393,
+        "supplemental_spelling": "abbrustolirsi"
+      },
+      {
+        "supplemental_ordinal": 1019456,
+        "parent_ordinal": 394,
+        "supplemental_spelling": "abbrustolita"
+      },
+      {
+        "supplemental_ordinal": 1019460,
+        "parent_ordinal": 395,
+        "supplemental_spelling": "abbrutimento"
+      },
+      {
+        "supplemental_ordinal": 1019462,
+        "parent_ordinal": 396,
+        "supplemental_spelling": "abbrutire"
+      },
+      {
+        "supplemental_ordinal": 1019466,
+        "parent_ordinal": 397,
+        "supplemental_spelling": "abbruttire"
+      },
+      {
+        "supplemental_ordinal": 1019468,
+        "parent_ordinal": 397,
+        "supplemental_spelling": "abbruttirsi"
+      },
+      {
+        "supplemental_ordinal": 1019470,
+        "parent_ordinal": 398,
+        "supplemental_spelling": "abbuffarsi"
+      },
+      {
+        "supplemental_ordinal": 1019472,
+        "parent_ordinal": 399,
+        "supplemental_spelling": "abbuffata"
+      },
+      {
+        "supplemental_ordinal": 1019474,
+        "parent_ordinal": 400,
+        "supplemental_spelling": "abbuiare"
+      },
+      {
+        "supplemental_ordinal": 1019476,
+        "parent_ordinal": 400,
+        "supplemental_spelling": "abbuiarsi"
+      },
+      {
+        "supplemental_ordinal": 1019480,
+        "parent_ordinal": 306,
+        "supplemental_spelling": "abbuonare"
+      },
+      {
+        "supplemental_ordinal": 1019484,
+        "parent_ordinal": 402,
+        "supplemental_spelling": "abbuono"
+      },
+      {
+        "supplemental_ordinal": 1019488,
+        "parent_ordinal": 404,
+        "supplemental_spelling": "abburattare"
+      },
+      {
+        "supplemental_ordinal": 1019490,
+        "parent_ordinal": 405,
+        "supplemental_spelling": "abburattata"
+      },
+      {
+        "supplemental_ordinal": 1019492,
+        "parent_ordinal": 405,
+        "supplemental_spelling": "abburattatina"
+      },
+      {
+        "supplemental_ordinal": 1019496,
+        "parent_ordinal": 407,
+        "supplemental_spelling": "abburattatura"
+      },
+      {
+        "supplemental_ordinal": 1019504,
+        "parent_ordinal": 409,
+        "supplemental_spelling": "abcaso"
+      },
+      {
+        "supplemental_ordinal": 1019508,
+        "parent_ordinal": 102584,
+        "supplemental_spelling": "abcd"
+      },
+      {
+        "supplemental_ordinal": 1019510,
+        "parent_ordinal": 410,
+        "supplemental_spelling": "abdicare"
+      },
+      {
+        "supplemental_ordinal": 1019512,
+        "parent_ordinal": 411,
+        "supplemental_spelling": "abdicatario"
+      },
+      {
+        "supplemental_ordinal": 1019514,
+        "parent_ordinal": 412,
+        "supplemental_spelling": "abdicazione"
+      },
+      {
+        "supplemental_ordinal": 1019516,
+        "parent_ordinal": 413,
+        "supplemental_spelling": "abduano"
+      },
+      {
+        "supplemental_ordinal": 1019518,
+        "parent_ordinal": 414,
+        "supplemental_spelling": "abducente"
+      },
+      {
+        "supplemental_ordinal": 1019520,
+        "parent_ordinal": 415,
+        "supplemental_spelling": "abdurre"
+      },
+      {
+        "supplemental_ordinal": 1019524,
+        "parent_ordinal": 416,
+        "supplemental_spelling": "abduttivo"
+      },
+      {
+        "supplemental_ordinal": 1019526,
+        "parent_ordinal": 417,
+        "supplemental_spelling": "abduttore"
+      },
+      {
+        "supplemental_ordinal": 1019528,
+        "parent_ordinal": 418,
+        "supplemental_spelling": "abduzione"
+      },
+      {
+        "supplemental_ordinal": 1019530,
+        "parent_ordinal": 250,
+        "supplemental_spelling": "abecedario"
+      },
+      {
+        "supplemental_ordinal": 1019534,
+        "parent_ordinal": 420,
+        "supplemental_spelling": "abelia"
+      },
+      {
+        "supplemental_ordinal": 1019536,
+        "parent_ordinal": 421,
+        "supplemental_spelling": "abeliano"
+      },
+      {
+        "supplemental_ordinal": 1019538,
+        "parent_ordinal": 422,
+        "supplemental_spelling": "abelmosco"
+      },
+      {
+        "supplemental_ordinal": 1019540,
+        "parent_ordinal": 423,
+        "supplemental_spelling": "abena"
+      },
+      {
+        "supplemental_ordinal": 1019542,
+        "parent_ordinal": 424,
+        "supplemental_spelling": "abento"
+      },
+      {
+        "supplemental_ordinal": 1019544,
+        "parent_ordinal": 425,
+        "supplemental_spelling": "abenula"
+      },
+      {
+        "supplemental_ordinal": 1019546,
+        "parent_ordinal": 426,
+        "supplemental_spelling": "aberrante"
+      },
+      {
+        "supplemental_ordinal": 1019548,
+        "parent_ordinal": 427,
+        "supplemental_spelling": "aberrare"
+      },
+      {
+        "supplemental_ordinal": 1019550,
+        "parent_ordinal": 428,
+        "supplemental_spelling": "aberrazione"
+      },
+      {
+        "supplemental_ordinal": 1019554,
+        "parent_ordinal": 430,
+        "supplemental_spelling": "abetaia"
+      },
+      {
+        "supplemental_ordinal": 1019556,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abete"
+      },
+      {
+        "supplemental_ordinal": 1019558,
+        "parent_ordinal": 432,
+        "supplemental_spelling": "abetella"
+      },
+      {
+        "supplemental_ordinal": 1019560,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abetello"
+      },
+      {
+        "supplemental_ordinal": 1019562,
+        "parent_ordinal": 165,
+        "supplemental_spelling": "abeterno"
+      },
+      {
+        "supplemental_ordinal": 1019566,
+        "parent_ordinal": 434,
+        "supplemental_spelling": "abetina"
+      },
+      {
+        "supplemental_ordinal": 1019568,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abetino"
+      },
+      {
+        "supplemental_ordinal": 1019572,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abeto"
+      },
+      {
+        "supplemental_ordinal": 1019576,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abetone"
+      },
+      {
+        "supplemental_ordinal": 1019578,
+        "parent_ordinal": 431,
+        "supplemental_spelling": "abezzo"
+      },
+      {
+        "supplemental_ordinal": 1019584,
+        "parent_ordinal": 438,
+        "supplemental_spelling": "abiatico"
+      },
+      {
+        "supplemental_ordinal": 1019586,
+        "parent_ordinal": 265,
+        "supplemental_spelling": "abici"
+      },
+      {
+        "supplemental_ordinal": 1019590,
+        "parent_ordinal": 442,
+        "supplemental_spelling": "abiettamente"
+      },
+      {
+        "supplemental_ordinal": 1019592,
+        "parent_ordinal": 440,
+        "supplemental_spelling": "abiettare"
+      },
+      {
+        "supplemental_ordinal": 1019594,
+        "parent_ordinal": 440,
+        "supplemental_spelling": "abiettarsi"
+      },
+      {
+        "supplemental_ordinal": 1019596,
+        "parent_ordinal": 441,
+        "supplemental_spelling": "abiettezza"
+      },
+      {
+        "supplemental_ordinal": 1019598,
+        "parent_ordinal": 442,
+        "supplemental_spelling": "abietto"
+      },
+      {
+        "supplemental_ordinal": 1019600,
+        "parent_ordinal": 443,
+        "supplemental_spelling": "abiezione"
+      },
+      {
+        "supplemental_ordinal": 1019602,
+        "parent_ordinal": 444,
+        "supplemental_spelling": "abigeatario"
+      },
+      {
+        "supplemental_ordinal": 1019604,
+        "parent_ordinal": 445,
+        "supplemental_spelling": "abigeato"
+      },
+      {
+        "supplemental_ordinal": 1019606,
+        "parent_ordinal": 446,
+        "supplemental_spelling": "abigeo"
+      },
+      {
+        "supplemental_ordinal": 1019608,
+        "parent_ordinal": 447,
+        "supplemental_spelling": "abile"
+      },
+      {
+        "supplemental_ordinal": 1019612,
+        "parent_ordinal": 449,
+        "supplemental_spelling": "abilita"
+      },
+      {
+        "supplemental_ordinal": 1019614,
+        "parent_ordinal": 450,
+        "supplemental_spelling": "abilitante"
+      },
+      {
+        "supplemental_ordinal": 1019616,
+        "parent_ordinal": 451,
+        "supplemental_spelling": "abilitare"
+      },
+      {
+        "supplemental_ordinal": 1019618,
+        "parent_ordinal": 451,
+        "supplemental_spelling": "abilitarsi"
+      },
+      {
+        "supplemental_ordinal": 1019620,
+        "parent_ordinal": 452,
+        "supplemental_spelling": "abilitativo"
+      },
+      {
+        "supplemental_ordinal": 1019622,
+        "parent_ordinal": 453,
+        "supplemental_spelling": "abilitato"
+      },
+      {
+        "supplemental_ordinal": 1019626,
+        "parent_ordinal": 447,
+        "supplemental_spelling": "abilmente"
+      },
+      {
+        "supplemental_ordinal": 1019628,
+        "parent_ordinal": 455,
+        "supplemental_spelling": "abimis"
+      },
+      {
+        "supplemental_ordinal": 1019634,
+        "parent_ordinal": 102586,
+        "supplemental_spelling": "abinit"
+      },
+      {
+        "supplemental_ordinal": 1019636,
+        "parent_ordinal": 458,
+        "supplemental_spelling": "abinitio"
+      },
+      {
+        "supplemental_ordinal": 1019638,
+        "parent_ordinal": 459,
+        "supplemental_spelling": "abintestato"
+      },
+      {
+        "supplemental_ordinal": 1019640,
+        "parent_ordinal": 460,
+        "supplemental_spelling": "abio"
+      },
+      {
+        "supplemental_ordinal": 1019642,
+        "parent_ordinal": 461,
+        "supplemental_spelling": "abiogenesi"
+      },
+      {
+        "supplemental_ordinal": 1019644,
+        "parent_ordinal": 462,
+        "supplemental_spelling": "abiologia"
+      },
+      {
+        "supplemental_ordinal": 1019646,
+        "parent_ordinal": 463,
+        "supplemental_spelling": "abiosfera"
+      },
+      {
+        "supplemental_ordinal": 1019648,
+        "parent_ordinal": 464,
+        "supplemental_spelling": "abiotico"
+      },
+      {
+        "supplemental_ordinal": 1019650,
+        "parent_ordinal": 465,
+        "supplemental_spelling": "abissale"
+      },
+      {
+        "supplemental_ordinal": 1019652,
+        "parent_ordinal": 465,
+        "supplemental_spelling": "abissalmente"
+      },
+      {
+        "supplemental_ordinal": 1019654,
+        "parent_ordinal": 466,
+        "supplemental_spelling": "abissare"
+      },
+      {
+        "supplemental_ordinal": 1019656,
+        "parent_ordinal": 466,
+        "supplemental_spelling": "abissarsi"
+      },
+      {
+        "supplemental_ordinal": 1019658,
+        "parent_ordinal": 467,
+        "supplemental_spelling": "abissino"
+      },
+      {
+        "supplemental_ordinal": 1019660,
+        "parent_ordinal": 468,
+        "supplemental_spelling": "abisso"
+      },
+      {
+        "supplemental_ordinal": 1019662,
+        "parent_ordinal": 469,
+        "supplemental_spelling": "abitabile"
+      },
+      {
+        "supplemental_ordinal": 1019664,
+        "parent_ordinal": 469,
+        "supplemental_spelling": "abitabilita"
+      },
+      {
+        "supplemental_ordinal": 1019668,
+        "parent_ordinal": 479,
+        "supplemental_spelling": "abitaccio"
+      },
+      {
+        "supplemental_ordinal": 1019670,
+        "parent_ordinal": 471,
+        "supplemental_spelling": "abitacolo"
+      },
+      {
+        "supplemental_ordinal": 1019672,
+        "parent_ordinal": 472,
+        "supplemental_spelling": "abitante"
+      },
+      {
+        "supplemental_ordinal": 1019674,
+        "parent_ordinal": 473,
+        "supplemental_spelling": "abitare"
+      },
+      {
+        "supplemental_ordinal": 1019676,
+        "parent_ordinal": 474,
+        "supplemental_spelling": "abitativo"
+      },
+      {
+        "supplemental_ordinal": 1019678,
+        "parent_ordinal": 475,
+        "supplemental_spelling": "abitato"
+      },
+      {
+        "supplemental_ordinal": 1019680,
+        "parent_ordinal": 476,
+        "supplemental_spelling": "abitatore"
+      },
+      {
+        "supplemental_ordinal": 1019682,
+        "parent_ordinal": 477,
+        "supplemental_spelling": "abitazione"
+      },
+      {
+        "supplemental_ordinal": 1019684,
+        "parent_ordinal": 478,
+        "supplemental_spelling": "abitino"
+      },
+      {
+        "supplemental_ordinal": 1019688,
+        "parent_ordinal": 479,
+        "supplemental_spelling": "abito"
+      },
+      {
+        "supplemental_ordinal": 1019692,
+        "parent_ordinal": 479,
+        "supplemental_spelling": "abitone"
+      },
+      {
+        "supplemental_ordinal": 1019694,
+        "parent_ordinal": 481,
+        "supplemental_spelling": "abituale"
+      },
+      {
+        "supplemental_ordinal": 1019698,
+        "parent_ordinal": 482,
+        "supplemental_spelling": "abitualita"
+      },
+      {
+        "supplemental_ordinal": 1019702,
+        "parent_ordinal": 483,
+        "supplemental_spelling": "abituare"
+      },
+      {
+        "supplemental_ordinal": 1019704,
+        "parent_ordinal": 483,
+        "supplemental_spelling": "abituarsi"
+      },
+      {
+        "supplemental_ordinal": 1019706,
+        "parent_ordinal": 484,
+        "supplemental_spelling": "abituato"
+      },
+      {
+        "supplemental_ordinal": 1019708,
+        "parent_ordinal": 485,
+        "supplemental_spelling": "abituazione"
+      },
+      {
+        "supplemental_ordinal": 1019710,
+        "parent_ordinal": 479,
+        "supplemental_spelling": "abituccio"
+      },
+      {
+        "supplemental_ordinal": 1019716,
+        "parent_ordinal": 487,
+        "supplemental_spelling": "abitudinario"
+      },
+      {
+        "supplemental_ordinal": 1019718,
+        "parent_ordinal": 488,
+        "supplemental_spelling": "abitudine"
+      },
+      {
+        "supplemental_ordinal": 1019724,
+        "parent_ordinal": 490,
+        "supplemental_spelling": "abiura"
+      },
+      {
+        "supplemental_ordinal": 1019726,
+        "parent_ordinal": 491,
+        "supplemental_spelling": "abiurare"
+      },
+      {
+        "supplemental_ordinal": 1019728,
+        "parent_ordinal": 492,
+        "supplemental_spelling": "abkhaso"
+      },
+      {
+        "supplemental_ordinal": 1019732,
+        "parent_ordinal": 494,
+        "supplemental_spelling": "ablativo"
+      },
+      {
+        "supplemental_ordinal": 1019734,
+        "parent_ordinal": 495,
+        "supplemental_spelling": "ablatore"
+      },
+      {
+        "supplemental_ordinal": 1019736,
+        "parent_ordinal": 496,
+        "supplemental_spelling": "ablatorio"
+      },
+      {
+        "supplemental_ordinal": 1019738,
+        "parent_ordinal": 497,
+        "supplemental_spelling": "ablazione"
+      },
+      {
+        "supplemental_ordinal": 1019740,
+        "parent_ordinal": 498,
+        "supplemental_spelling": "ablefaria"
+      },
+      {
+        "supplemental_ordinal": 1019742,
+        "parent_ordinal": 499,
+        "supplemental_spelling": "ablegato"
+      },
+      {
+        "supplemental_ordinal": 1019744,
+        "parent_ordinal": 500,
+        "supplemental_spelling": "ablegazione"
+      },
+      {
+        "supplemental_ordinal": 1019746,
+        "parent_ordinal": 501,
+        "supplemental_spelling": "abluzione"
+      },
+      {
+        "supplemental_ordinal": 1019750,
+        "parent_ordinal": 502,
+        "supplemental_spelling": "abnegare"
+      },
+      {
+        "supplemental_ordinal": 1019752,
+        "parent_ordinal": 503,
+        "supplemental_spelling": "abnegazione"
+      },
+      {
+        "supplemental_ordinal": 1019754,
+        "parent_ordinal": 504,
+        "supplemental_spelling": "abnorme"
+      },
+      {
+        "supplemental_ordinal": 1019756,
+        "parent_ordinal": 504,
+        "supplemental_spelling": "abnormemente"
+      },
+      {
+        "supplemental_ordinal": 1019758,
+        "parent_ordinal": 505,
+        "supplemental_spelling": "abolire"
+      },
+      {
+        "supplemental_ordinal": 1019760,
+        "parent_ordinal": 506,
+        "supplemental_spelling": "abolitivo"
+      },
+      {
+        "supplemental_ordinal": 1019762,
+        "parent_ordinal": 507,
+        "supplemental_spelling": "abolitore"
+      },
+      {
+        "supplemental_ordinal": 1019768,
+        "parent_ordinal": 510,
+        "supplemental_spelling": "abolizionista"
+      },
+      {
+        "supplemental_ordinal": 1019772,
+        "parent_ordinal": 512,
+        "supplemental_spelling": "abolla"
+      },
+      {
+        "supplemental_ordinal": 1019774,
+        "parent_ordinal": 513,
+        "supplemental_spelling": "abomaso"
+      },
+      {
+        "supplemental_ordinal": 1019778,
+        "parent_ordinal": 514,
+        "supplemental_spelling": "abominabile"
+      },
+      {
+        "supplemental_ordinal": 1019780,
+        "parent_ordinal": 514,
+        "supplemental_spelling": "abominabilmente"
+      },
+      {
+        "supplemental_ordinal": 1019782,
+        "parent_ordinal": 515,
+        "supplemental_spelling": "abominando"
+      },
+      {
+        "supplemental_ordinal": 1019784,
+        "parent_ordinal": 516,
+        "supplemental_spelling": "abominare"
+      },
+      {
+        "supplemental_ordinal": 1019786,
+        "parent_ordinal": 517,
+        "supplemental_spelling": "abominatore"
+      },
+      {
+        "supplemental_ordinal": 1019794,
+        "parent_ordinal": 520,
+        "supplemental_spelling": "abominio"
+      },
+      {
+        "supplemental_ordinal": 1019796,
+        "parent_ordinal": 521,
+        "supplemental_spelling": "abominoso"
+      },
+      {
+        "supplemental_ordinal": 1019798,
+        "parent_ordinal": 309,
+        "supplemental_spelling": "abondante"
+      },
+      {
+        "supplemental_ordinal": 1019800,
+        "parent_ordinal": 310,
+        "supplemental_spelling": "abondanza"
+      },
+      {
+        "supplemental_ordinal": 1019802,
+        "parent_ordinal": 312,
+        "supplemental_spelling": "abondare"
+      },
+      {
+        "supplemental_ordinal": 1019806,
+        "parent_ordinal": 313,
+        "supplemental_spelling": "abondevole"
+      },
+      {
+        "supplemental_ordinal": 1019808,
+        "parent_ordinal": 314,
+        "supplemental_spelling": "abondo"
+      },
+      {
+        "supplemental_ordinal": 1019810,
+        "parent_ordinal": 523,
+        "supplemental_spelling": "aborale"
+      },
+      {
+        "supplemental_ordinal": 1019812,
+        "parent_ordinal": 524,
+        "supplemental_spelling": "aborigeno"
+      },
+      {
+        "supplemental_ordinal": 1019814,
+        "parent_ordinal": 525,
+        "supplemental_spelling": "aborigine"
+      },
+      {
+        "supplemental_ordinal": 1019816,
+        "parent_ordinal": 526,
+        "supplemental_spelling": "aborrevole"
+      },
+      {
+        "supplemental_ordinal": 1019820,
+        "parent_ordinal": 527,
+        "supplemental_spelling": "aborrimento"
+      },
+      {
+        "supplemental_ordinal": 1019822,
+        "parent_ordinal": 528,
+        "supplemental_spelling": "aborrire"
+      },
+      {
+        "supplemental_ordinal": 1019824,
+        "parent_ordinal": 529,
+        "supplemental_spelling": "aborrito"
+      },
+      {
+        "supplemental_ordinal": 1019826,
+        "parent_ordinal": 530,
+        "supplemental_spelling": "aborritore"
+      },
+      {
+        "supplemental_ordinal": 1019828,
+        "parent_ordinal": 531,
+        "supplemental_spelling": "abortire"
+      },
+      {
+        "supplemental_ordinal": 1019830,
+        "parent_ordinal": 532,
+        "supplemental_spelling": "abortista"
+      },
+      {
+        "supplemental_ordinal": 1019832,
+        "parent_ordinal": 533,
+        "supplemental_spelling": "abortistico"
+      },
+      {
+        "supplemental_ordinal": 1019834,
+        "parent_ordinal": 534,
+        "supplemental_spelling": "abortito"
+      },
+      {
+        "supplemental_ordinal": 1019836,
+        "parent_ordinal": 535,
+        "supplemental_spelling": "abortivo"
+      },
+      {
+        "supplemental_ordinal": 1019838,
+        "parent_ordinal": 536,
+        "supplemental_spelling": "aborto"
+      },
+      {
+        "supplemental_ordinal": 1019840,
+        "parent_ordinal": 537,
+        "supplemental_spelling": "abovo"
+      },
+      {
+        "supplemental_ordinal": 1019842,
+        "parent_ordinal": 538,
+        "supplemental_spelling": "abracadabra"
+      },
+      {
+        "supplemental_ordinal": 1019844,
+        "parent_ordinal": 539,
+        "supplemental_spelling": "abradere"
+      },
+      {
+        "supplemental_ordinal": 1019846,
+        "parent_ordinal": 540,
+        "supplemental_spelling": "abramide"
+      },
+      {
+        "supplemental_ordinal": 1019850,
+        "parent_ordinal": 542,
+        "supplemental_spelling": "abrasi"
+      },
+      {
+        "supplemental_ordinal": 1019852,
+        "parent_ordinal": 543,
+        "supplemental_spelling": "abrasione"
+      },
+      {
+        "supplemental_ordinal": 1019854,
+        "parent_ordinal": 544,
+        "supplemental_spelling": "abrasivita"
+      },
+      {
+        "supplemental_ordinal": 1019856,
+        "parent_ordinal": 545,
+        "supplemental_spelling": "abrasivo"
+      },
+      {
+        "supplemental_ordinal": 1019858,
+        "parent_ordinal": 546,
+        "supplemental_spelling": "abreazione"
+      },
+      {
+        "supplemental_ordinal": 1019860,
+        "parent_ordinal": 547,
+        "supplemental_spelling": "abrege"
+      },
+      {
+        "supplemental_ordinal": 1019862,
+        "parent_ordinal": 548,
+        "supplemental_spelling": "abro"
+      },
+      {
+        "supplemental_ordinal": 1019864,
+        "parent_ordinal": 549,
+        "supplemental_spelling": "abrogabile"
+      },
+      {
+        "supplemental_ordinal": 1019868,
+        "parent_ordinal": 550,
+        "supplemental_spelling": "abrogare"
+      },
+      {
+        "supplemental_ordinal": 1019870,
+        "parent_ordinal": 551,
+        "supplemental_spelling": "abrogativo"
+      },
+      {
+        "supplemental_ordinal": 1019872,
+        "parent_ordinal": 552,
+        "supplemental_spelling": "abrogatorio"
+      },
+      {
+        "supplemental_ordinal": 1019878,
+        "parent_ordinal": 555,
+        "supplemental_spelling": "abrostine"
+      },
+      {
+        "supplemental_ordinal": 1019880,
+        "parent_ordinal": 555,
+        "supplemental_spelling": "abrostino"
+      },
+      {
+        "supplemental_ordinal": 1019882,
+        "parent_ordinal": 556,
+        "supplemental_spelling": "abrotano"
+      },
+      {
+        "supplemental_ordinal": 1019884,
+        "parent_ordinal": 557,
+        "supplemental_spelling": "abruzzese"
+      },
+      {
+        "supplemental_ordinal": 1019892,
+        "parent_ordinal": 560,
+        "supplemental_spelling": "absburgico"
+      },
+      {
+        "supplemental_ordinal": 1019898,
+        "parent_ordinal": 562,
+        "supplemental_spelling": "abscissione"
+      },
+      {
+        "supplemental_ordinal": 1019900,
+        "parent_ordinal": 563,
+        "supplemental_spelling": "absida"
+      },
+      {
+        "supplemental_ordinal": 1019904,
+        "parent_ordinal": 564,
+        "supplemental_spelling": "absidale"
+      },
+      {
+        "supplemental_ordinal": 1019906,
+        "parent_ordinal": 565,
+        "supplemental_spelling": "absidato"
+      },
+      {
+        "supplemental_ordinal": 1019908,
+        "parent_ordinal": 566,
+        "supplemental_spelling": "abside"
+      },
+      {
+        "supplemental_ordinal": 1019910,
+        "parent_ordinal": 566,
+        "supplemental_spelling": "absidiola"
+      },
+      {
+        "supplemental_ordinal": 1019914,
+        "parent_ordinal": 568,
+        "supplemental_spelling": "absintina"
+      },
+      {
+        "supplemental_ordinal": 1019916,
+        "parent_ordinal": 569,
+        "supplemental_spelling": "absintismo"
+      },
+      {
+        "supplemental_ordinal": 1019918,
+        "parent_ordinal": 570,
+        "supplemental_spelling": "abstract"
+      },
+      {
+        "supplemental_ordinal": 1019920,
+        "parent_ordinal": 571,
+        "supplemental_spelling": "abstracto"
+      },
+      {
+        "supplemental_ordinal": 1019922,
+        "parent_ordinal": 572,
+        "supplemental_spelling": "abulia"
+      },
+      {
+        "supplemental_ordinal": 1019926,
+        "parent_ordinal": 573,
+        "supplemental_spelling": "abulico"
+      },
+      {
+        "supplemental_ordinal": 1019928,
+        "parent_ordinal": 574,
+        "supplemental_spelling": "abuna"
+      },
+      {
+        "supplemental_ordinal": 1019932,
+        "parent_ordinal": 583,
+        "supplemental_spelling": "abusaccio"
+      },
+      {
+        "supplemental_ordinal": 1019934,
+        "parent_ordinal": 576,
+        "supplemental_spelling": "abusare"
+      },
+      {
+        "supplemental_ordinal": 1019936,
+        "parent_ordinal": 577,
+        "supplemental_spelling": "abusato"
+      },
+      {
+        "supplemental_ordinal": 1019938,
+        "parent_ordinal": 578,
+        "supplemental_spelling": "abusione"
+      },
+      {
+        "supplemental_ordinal": 1019942,
+        "parent_ordinal": 579,
+        "supplemental_spelling": "abusivismo"
+      },
+      {
+        "supplemental_ordinal": 1019946,
+        "parent_ordinal": 581,
+        "supplemental_spelling": "abusivita"
+      },
+      {
+        "supplemental_ordinal": 1019948,
+        "parent_ordinal": 582,
+        "supplemental_spelling": "abusivo"
+      },
+      {
+        "supplemental_ordinal": 1019950,
+        "parent_ordinal": 583,
+        "supplemental_spelling": "abuso"
+      },
+      {
+        "supplemental_ordinal": 1019952,
+        "parent_ordinal": 584,
+        "supplemental_spelling": "abutilon"
+      },
+      {
+        "supplemental_ordinal": 1019962,
+        "parent_ordinal": 585,
+        "supplemental_spelling": "acacia"
+      },
+      {
+        "supplemental_ordinal": 1019964,
+        "parent_ordinal": 586,
+        "supplemental_spelling": "academia"
+      },
+      {
+        "supplemental_ordinal": 1019968,
+        "parent_ordinal": 625,
+        "supplemental_spelling": "academico"
+      },
+      {
+        "supplemental_ordinal": 1019970,
+        "parent_ordinal": 587,
+        "supplemental_spelling": "acadiano"
+      },
+      {
+        "supplemental_ordinal": 1019972,
+        "parent_ordinal": 588,
+        "supplemental_spelling": "acagiu"
+      },
+      {
+        "supplemental_ordinal": 1019974,
+        "parent_ordinal": 589,
+        "supplemental_spelling": "acaico"
+      },
+      {
+        "supplemental_ordinal": 1019976,
+        "parent_ordinal": 590,
+        "supplemental_spelling": "acajou"
+      },
+      {
+        "supplemental_ordinal": 1019978,
+        "parent_ordinal": 591,
+        "supplemental_spelling": "acalasia"
+      },
+      {
+        "supplemental_ordinal": 1019980,
+        "parent_ordinal": 592,
+        "supplemental_spelling": "acalefe"
+      },
+      {
+        "supplemental_ordinal": 1019982,
+        "parent_ordinal": 593,
+        "supplemental_spelling": "acanino"
+      },
+      {
+        "supplemental_ordinal": 1019984,
+        "parent_ordinal": 594,
+        "supplemental_spelling": "acantacee"
+      },
+      {
+        "supplemental_ordinal": 1019986,
+        "parent_ordinal": 595,
+        "supplemental_spelling": "acanto"
+      },
+      {
+        "supplemental_ordinal": 1019998,
+        "parent_ordinal": 598,
+        "supplemental_spelling": "acantobdellidi"
+      },
+      {
+        "supplemental_ordinal": 1020002,
+        "parent_ordinal": 600,
+        "supplemental_spelling": "acantofide"
+      },
+      {
+        "supplemental_ordinal": 1020004,
+        "parent_ordinal": 601,
+        "supplemental_spelling": "acantosi"
+      },
+      {
+        "supplemental_ordinal": 1020006,
+        "parent_ordinal": 602,
+        "supplemental_spelling": "acapnia"
+      },
+      {
+        "supplemental_ordinal": 1020010,
+        "parent_ordinal": 604,
+        "supplemental_spelling": "acapo"
+      },
+      {
+        "supplemental_ordinal": 1020014,
+        "parent_ordinal": 605,
+        "supplemental_spelling": "acardia"
+      },
+      {
+        "supplemental_ordinal": 1020016,
+        "parent_ordinal": 606,
+        "supplemental_spelling": "acari"
+      },
+      {
+        "supplemental_ordinal": 1020018,
+        "parent_ordinal": 607,
+        "supplemental_spelling": "acariasi"
+      },
+      {
+        "supplemental_ordinal": 1020020,
+        "parent_ordinal": 608,
+        "supplemental_spelling": "acaricida"
+      },
+      {
+        "supplemental_ordinal": 1020022,
+        "parent_ordinal": 609,
+        "supplemental_spelling": "acariosi"
+      },
+      {
+        "supplemental_ordinal": 1020024,
+        "parent_ordinal": 610,
+        "supplemental_spelling": "acaro"
+      },
+      {
+        "supplemental_ordinal": 1020026,
+        "parent_ordinal": 611,
+        "supplemental_spelling": "acaroide"
+      },
+      {
+        "supplemental_ordinal": 1020028,
+        "parent_ordinal": 612,
+        "supplemental_spelling": "acarpo"
+      },
+      {
+        "supplemental_ordinal": 1020030,
+        "parent_ordinal": 613,
+        "supplemental_spelling": "acatalessi"
+      },
+      {
+        "supplemental_ordinal": 1020032,
+        "parent_ordinal": 614,
+        "supplemental_spelling": "acatalessia"
+      },
+      {
+        "supplemental_ordinal": 1020034,
+        "parent_ordinal": 615,
+        "supplemental_spelling": "acatalettico"
+      },
+      {
+        "supplemental_ordinal": 1020038,
+        "parent_ordinal": 617,
+        "supplemental_spelling": "acataletto"
+      },
+      {
+        "supplemental_ordinal": 1020040,
+        "parent_ordinal": 618,
+        "supplemental_spelling": "acatisto"
+      },
+      {
+        "supplemental_ordinal": 1020044,
+        "parent_ordinal": 619,
+        "supplemental_spelling": "acato"
+      },
+      {
+        "supplemental_ordinal": 1020048,
+        "parent_ordinal": 620,
+        "supplemental_spelling": "acattolico"
+      },
+      {
+        "supplemental_ordinal": 1020050,
+        "parent_ordinal": 621,
+        "supplemental_spelling": "acaule"
+      },
+      {
+        "supplemental_ordinal": 1020052,
+        "parent_ordinal": 622,
+        "supplemental_spelling": "acazio"
+      },
+      {
+        "supplemental_ordinal": 1020056,
+        "parent_ordinal": 623,
+        "supplemental_spelling": "acca"
+      },
+      {
+        "supplemental_ordinal": 1020058,
+        "parent_ordinal": 624,
+        "supplemental_spelling": "accademia"
+      },
+      {
+        "supplemental_ordinal": 1020060,
+        "parent_ordinal": 625,
+        "supplemental_spelling": "accademicamente"
+      },
+      {
+        "supplemental_ordinal": 1020064,
+        "parent_ordinal": 626,
+        "supplemental_spelling": "accademismo"
+      },
+      {
+        "supplemental_ordinal": 1020066,
+        "parent_ordinal": 627,
+        "supplemental_spelling": "accademista"
+      },
+      {
+        "supplemental_ordinal": 1020068,
+        "parent_ordinal": 624,
+        "supplemental_spelling": "accademiuccia"
+      },
+      {
+        "supplemental_ordinal": 1020070,
+        "parent_ordinal": 628,
+        "supplemental_spelling": "accadere"
+      },
+      {
+        "supplemental_ordinal": 1020072,
+        "parent_ordinal": 629,
+        "supplemental_spelling": "accadico"
+      },
+      {
+        "supplemental_ordinal": 1020074,
+        "parent_ordinal": 630,
+        "supplemental_spelling": "accadimento"
+      },
+      {
+        "supplemental_ordinal": 1020076,
+        "parent_ordinal": 631,
+        "supplemental_spelling": "accado"
+      },
+      {
+        "supplemental_ordinal": 1020078,
+        "parent_ordinal": 632,
+        "supplemental_spelling": "accaduto"
+      },
+      {
+        "supplemental_ordinal": 1020080,
+        "parent_ordinal": 633,
+        "supplemental_spelling": "accaffare"
+      },
+      {
+        "supplemental_ordinal": 1020082,
+        "parent_ordinal": 634,
+        "supplemental_spelling": "accagionare"
+      },
+      {
+        "supplemental_ordinal": 1020084,
+        "parent_ordinal": 635,
+        "supplemental_spelling": "accagliamento"
+      },
+      {
+        "supplemental_ordinal": 1020086,
+        "parent_ordinal": 636,
+        "supplemental_spelling": "accagliare"
+      },
+      {
+        "supplemental_ordinal": 1020088,
+        "parent_ordinal": 636,
+        "supplemental_spelling": "accagliarsi"
+      },
+      {
+        "supplemental_ordinal": 1020090,
+        "parent_ordinal": 637,
+        "supplemental_spelling": "accagliatura"
+      },
+      {
+        "supplemental_ordinal": 1020092,
+        "parent_ordinal": 638,
+        "supplemental_spelling": "accalappiacani"
+      },
+      {
+        "supplemental_ordinal": 1020096,
+        "parent_ordinal": 640,
+        "supplemental_spelling": "accalappiare"
+      },
+      {
+        "supplemental_ordinal": 1020100,
+        "parent_ordinal": 641,
+        "supplemental_spelling": "accalappiatore"
+      },
+      {
+        "supplemental_ordinal": 1020104,
+        "parent_ordinal": 643,
+        "supplemental_spelling": "accalcare"
+      },
+      {
+        "supplemental_ordinal": 1020106,
+        "parent_ordinal": 643,
+        "supplemental_spelling": "accalcarsi"
+      },
+      {
+        "supplemental_ordinal": 1020108,
+        "parent_ordinal": 644,
+        "supplemental_spelling": "accaldarsi"
+      },
+      {
+        "supplemental_ordinal": 1020110,
+        "parent_ordinal": 645,
+        "supplemental_spelling": "accaldato"
+      },
+      {
+        "supplemental_ordinal": 1020112,
+        "parent_ordinal": 646,
+        "supplemental_spelling": "accallare"
+      },
+      {
+        "supplemental_ordinal": 1020114,
+        "parent_ordinal": 647,
+        "supplemental_spelling": "accalmia"
+      },
+      {
+        "supplemental_ordinal": 1020116,
+        "parent_ordinal": 648,
+        "supplemental_spelling": "accaloramento"
+      },
+      {
+        "supplemental_ordinal": 1020118,
+        "parent_ordinal": 649,
+        "supplemental_spelling": "accalorare"
+      },
+      {
+        "supplemental_ordinal": 1020120,
+        "parent_ordinal": 649,
+        "supplemental_spelling": "accalorarsi"
+      },
+      {
+        "supplemental_ordinal": 1020124,
+        "parent_ordinal": 650,
+        "supplemental_spelling": "accalorato"
+      },
+      {
+        "supplemental_ordinal": 1020126,
+        "parent_ordinal": 651,
+        "supplemental_spelling": "accambiare"
+      },
+      {
+        "supplemental_ordinal": 1020128,
+        "parent_ordinal": 652,
+        "supplemental_spelling": "accampamento"
+      },
+      {
+        "supplemental_ordinal": 1020130,
+        "parent_ordinal": 653,
+        "supplemental_spelling": "accampanare"
+      },
+      {
+        "supplemental_ordinal": 1020132,
+        "parent_ordinal": 654,
+        "supplemental_spelling": "accampare"
+      },
+      {
+        "supplemental_ordinal": 1020134,
+        "parent_ordinal": 654,
+        "supplemental_spelling": "accamparsi"
+      },
+      {
+        "supplemental_ordinal": 1020136,
+        "parent_ordinal": 655,
+        "supplemental_spelling": "accampionamento"
+      },
+      {
+        "supplemental_ordinal": 1020138,
+        "parent_ordinal": 656,
+        "supplemental_spelling": "accampionare"
+      },
+      {
+        "supplemental_ordinal": 1020140,
+        "parent_ordinal": 657,
+        "supplemental_spelling": "accanalare"
+      },
+      {
+        "supplemental_ordinal": 1020142,
+        "parent_ordinal": 658,
+        "supplemental_spelling": "accanare"
+      },
+      {
+        "supplemental_ordinal": 1020144,
+        "parent_ordinal": 659,
+        "supplemental_spelling": "accanato"
+      },
+      {
+        "supplemental_ordinal": 1020148,
+        "parent_ordinal": 661,
+        "supplemental_spelling": "accanimento"
+      },
+      {
+        "supplemental_ordinal": 1020150,
+        "parent_ordinal": 662,
+        "supplemental_spelling": "accanirsi"
+      },
+      {
+        "supplemental_ordinal": 1020154,
+        "parent_ordinal": 663,
+        "supplemental_spelling": "accanito"
+      },
+      {
+        "supplemental_ordinal": 1020158,
+        "parent_ordinal": 665,
+        "supplemental_spelling": "accannellare"
+      },
+      {
+        "supplemental_ordinal": 1020160,
+        "parent_ordinal": 666,
+        "supplemental_spelling": "accanto"
+      },
+      {
+        "supplemental_ordinal": 1020166,
+        "parent_ordinal": 669,
+        "supplemental_spelling": "accantonare"
+      },
+      {
+        "supplemental_ordinal": 1020172,
+        "parent_ordinal": 671,
+        "supplemental_spelling": "accantonato"
+      },
+      {
+        "supplemental_ordinal": 1020174,
+        "parent_ordinal": 672,
+        "supplemental_spelling": "accaparramento"
+      },
+      {
+        "supplemental_ordinal": 1020176,
+        "parent_ordinal": 673,
+        "supplemental_spelling": "accaparrare"
+      },
+      {
+        "supplemental_ordinal": 1020178,
+        "parent_ordinal": 673,
+        "supplemental_spelling": "accaparrarsi"
+      },
+      {
+        "supplemental_ordinal": 1020180,
+        "parent_ordinal": 674,
+        "supplemental_spelling": "accaparratore"
+      },
+      {
+        "supplemental_ordinal": 1020182,
+        "parent_ordinal": 675,
+        "supplemental_spelling": "accapezzare"
+      },
+      {
+        "supplemental_ordinal": 1020186,
+        "parent_ordinal": 677,
+        "supplemental_spelling": "accapezzatura"
+      },
+      {
+        "supplemental_ordinal": 1020190,
+        "parent_ordinal": 679,
+        "supplemental_spelling": "accapigliarsi"
+      },
+      {
+        "supplemental_ordinal": 1020192,
+        "parent_ordinal": 680,
+        "supplemental_spelling": "accapigliatura"
+      },
+      {
+        "supplemental_ordinal": 1020194,
+        "parent_ordinal": 681,
+        "supplemental_spelling": "accapo"
+      },
+      {
+        "supplemental_ordinal": 1020196,
+        "parent_ordinal": 682,
+        "supplemental_spelling": "accappatoio"
+      },
+      {
+        "supplemental_ordinal": 1020198,
+        "parent_ordinal": 683,
+        "supplemental_spelling": "accappiare"
+      },
+      {
+        "supplemental_ordinal": 1020202,
+        "parent_ordinal": 685,
+        "supplemental_spelling": "accappiettare"
+      },
+      {
+        "supplemental_ordinal": 1020204,
+        "parent_ordinal": 686,
+        "supplemental_spelling": "accapponare"
+      },
+      {
+        "supplemental_ordinal": 1020210,
+        "parent_ordinal": 686,
+        "supplemental_spelling": "accapponarsi"
+      },
+      {
+        "supplemental_ordinal": 1020214,
+        "parent_ordinal": 689,
+        "supplemental_spelling": "accaprettare"
+      },
+      {
+        "supplemental_ordinal": 1020220,
+        "parent_ordinal": 691,
+        "supplemental_spelling": "accareggiare"
+      },
+      {
+        "supplemental_ordinal": 1020226,
+        "parent_ordinal": 693,
+        "supplemental_spelling": "accarezzare"
+      },
+      {
+        "supplemental_ordinal": 1020228,
+        "parent_ordinal": 693,
+        "supplemental_spelling": "accarezzarsi"
+      },
+      {
+        "supplemental_ordinal": 1020232,
+        "parent_ordinal": 694,
+        "supplemental_spelling": "accarezzevole"
+      },
+      {
+        "supplemental_ordinal": 1020236,
+        "parent_ordinal": 695,
+        "supplemental_spelling": "accarnare"
+      },
+      {
+        "supplemental_ordinal": 1020242,
+        "parent_ordinal": 698,
+        "supplemental_spelling": "accartocciare"
+      },
+      {
+        "supplemental_ordinal": 1020252,
+        "parent_ordinal": 702,
+        "supplemental_spelling": "accasamento"
+      },
+      {
+        "supplemental_ordinal": 1020254,
+        "parent_ordinal": 703,
+        "supplemental_spelling": "accasare"
+      },
+      {
+        "supplemental_ordinal": 1020256,
+        "parent_ordinal": 703,
+        "supplemental_spelling": "accasarsi"
+      },
+      {
+        "supplemental_ordinal": 1020258,
+        "parent_ordinal": 704,
+        "supplemental_spelling": "accasato"
+      },
+      {
+        "supplemental_ordinal": 1020262,
+        "parent_ordinal": 706,
+        "supplemental_spelling": "accasciare"
+      },
+      {
+        "supplemental_ordinal": 1020266,
+        "parent_ordinal": 707,
+        "supplemental_spelling": "accasciato"
+      },
+      {
+        "supplemental_ordinal": 1020268,
+        "parent_ordinal": 708,
+        "supplemental_spelling": "accasellare"
+      },
+      {
+        "supplemental_ordinal": 1020270,
+        "parent_ordinal": 709,
+        "supplemental_spelling": "accasermamento"
+      },
+      {
+        "supplemental_ordinal": 1020272,
+        "parent_ordinal": 710,
+        "supplemental_spelling": "accasermare"
+      },
+      {
+        "supplemental_ordinal": 1020274,
+        "parent_ordinal": 710,
+        "supplemental_spelling": "accasermarsi"
+      },
+      {
+        "supplemental_ordinal": 1020278,
+        "parent_ordinal": 712,
+        "supplemental_spelling": "accastellare"
+      },
+      {
+        "supplemental_ordinal": 1020280,
+        "parent_ordinal": 713,
+        "supplemental_spelling": "accatarrare"
+      },
+      {
+        "supplemental_ordinal": 1020282,
+        "parent_ordinal": 713,
+        "supplemental_spelling": "accatarrarsi"
+      },
+      {
+        "supplemental_ordinal": 1020284,
+        "parent_ordinal": 714,
+        "supplemental_spelling": "accatastabile"
+      },
+      {
+        "supplemental_ordinal": 1020296,
+        "parent_ordinal": 718,
+        "supplemental_spelling": "accatastare"
+      },
+      {
+        "supplemental_ordinal": 1020300,
+        "parent_ordinal": 718,
+        "supplemental_spelling": "accatastarsi"
+      },
+      {
+        "supplemental_ordinal": 1020304,
+        "parent_ordinal": 721,
+        "supplemental_spelling": "accattafieno"
+      },
+      {
+        "supplemental_ordinal": 1020306,
+        "parent_ordinal": 722,
+        "supplemental_spelling": "accattamento"
+      },
+      {
+        "supplemental_ordinal": 1020308,
+        "parent_ordinal": 723,
+        "supplemental_spelling": "accattapane"
+      },
+      {
+        "supplemental_ordinal": 1020310,
+        "parent_ordinal": 724,
+        "supplemental_spelling": "accattare"
+      },
+      {
+        "supplemental_ordinal": 1020316,
+        "parent_ordinal": 727,
+        "supplemental_spelling": "accattivante"
+      },
+      {
+        "supplemental_ordinal": 1020318,
+        "parent_ordinal": 728,
+        "supplemental_spelling": "accattivare"
+      },
+      {
+        "supplemental_ordinal": 1020320,
+        "parent_ordinal": 728,
+        "supplemental_spelling": "accattivarsi"
+      },
+      {
+        "supplemental_ordinal": 1020322,
+        "parent_ordinal": 729,
+        "supplemental_spelling": "accatto"
+      },
+      {
+        "supplemental_ordinal": 1020324,
+        "parent_ordinal": 730,
+        "supplemental_spelling": "accattonaggio"
+      },
+      {
+        "supplemental_ordinal": 1020326,
+        "parent_ordinal": 731,
+        "supplemental_spelling": "accattone"
+      },
+      {
+        "supplemental_ordinal": 1020328,
+        "parent_ordinal": 732,
+        "supplemental_spelling": "accattoneria"
+      },
+      {
+        "supplemental_ordinal": 1020330,
+        "parent_ordinal": 733,
+        "supplemental_spelling": "accavalcare"
+      },
+      {
+        "supplemental_ordinal": 1020332,
+        "parent_ordinal": 734,
+        "supplemental_spelling": "accavalcatura"
+      },
+      {
+        "supplemental_ordinal": 1020342,
+        "parent_ordinal": 738,
+        "supplemental_spelling": "accavallare"
+      },
+      {
+        "supplemental_ordinal": 1020346,
+        "parent_ordinal": 739,
+        "supplemental_spelling": "accavallatura"
+      },
+      {
+        "supplemental_ordinal": 1020348,
+        "parent_ordinal": 740,
+        "supplemental_spelling": "accavezzare"
+      },
+      {
+        "supplemental_ordinal": 1020350,
+        "parent_ordinal": 741,
+        "supplemental_spelling": "accavigliare"
+      },
+      {
+        "supplemental_ordinal": 1020356,
+        "parent_ordinal": 744,
+        "supplemental_spelling": "accecamento"
+      },
+      {
+        "supplemental_ordinal": 1020358,
+        "parent_ordinal": 745,
+        "supplemental_spelling": "accecante"
+      },
+      {
+        "supplemental_ordinal": 1020360,
+        "parent_ordinal": 746,
+        "supplemental_spelling": "accecare"
+      },
+      {
+        "supplemental_ordinal": 1020362,
+        "parent_ordinal": 746,
+        "supplemental_spelling": "accecarsi"
+      },
+      {
+        "supplemental_ordinal": 1020366,
+        "parent_ordinal": 747,
+        "supplemental_spelling": "accecatoio"
+      },
+      {
+        "supplemental_ordinal": 1020368,
+        "parent_ordinal": 748,
+        "supplemental_spelling": "accecatore"
+      },
+      {
+        "supplemental_ordinal": 1020370,
+        "parent_ordinal": 749,
+        "supplemental_spelling": "accecatura"
+      },
+      {
+        "supplemental_ordinal": 1020372,
+        "parent_ordinal": 750,
+        "supplemental_spelling": "accedere"
+      },
+      {
+        "supplemental_ordinal": 1020374,
+        "parent_ordinal": 751,
+        "supplemental_spelling": "acceffare"
+      },
+      {
+        "supplemental_ordinal": 1020376,
+        "parent_ordinal": 752,
+        "supplemental_spelling": "acceggia"
+      },
+      {
+        "supplemental_ordinal": 1020380,
+        "parent_ordinal": 754,
+        "supplemental_spelling": "accelerando"
+      },
+      {
+        "supplemental_ordinal": 1020382,
+        "parent_ordinal": 755,
+        "supplemental_spelling": "accelerante"
+      },
+      {
+        "supplemental_ordinal": 1020388,
+        "parent_ordinal": 757,
+        "supplemental_spelling": "accelerata"
+      },
+      {
+        "supplemental_ordinal": 1020392,
+        "parent_ordinal": 758,
+        "supplemental_spelling": "accelerativo"
+      },
+      {
+        "supplemental_ordinal": 1020394,
+        "parent_ordinal": 759,
+        "supplemental_spelling": "accelerato"
+      },
+      {
+        "supplemental_ordinal": 1020398,
+        "parent_ordinal": 761,
+        "supplemental_spelling": "acceleratorio"
+      },
+      {
+        "supplemental_ordinal": 1020400,
+        "parent_ordinal": 762,
+        "supplemental_spelling": "accelerazione"
+      },
+      {
+        "supplemental_ordinal": 1020402,
+        "parent_ordinal": 763,
+        "supplemental_spelling": "accelerografo"
+      },
+      {
+        "supplemental_ordinal": 1020404,
+        "parent_ordinal": 764,
+        "supplemental_spelling": "accelerometro"
+      },
+      {
+        "supplemental_ordinal": 1020406,
+        "parent_ordinal": 765,
+        "supplemental_spelling": "accendere"
+      },
+      {
+        "supplemental_ordinal": 1020410,
+        "parent_ordinal": 765,
+        "supplemental_spelling": "accendersi"
+      },
+      {
+        "supplemental_ordinal": 1020412,
+        "parent_ordinal": 766,
+        "supplemental_spelling": "accendibile"
+      },
+      {
+        "supplemental_ordinal": 1020418,
+        "parent_ordinal": 768,
+        "supplemental_spelling": "accendimento"
+      },
+      {
+        "supplemental_ordinal": 1020420,
+        "parent_ordinal": 769,
+        "supplemental_spelling": "accendino"
+      },
+      {
+        "supplemental_ordinal": 1020422,
+        "parent_ordinal": 770,
+        "supplemental_spelling": "accendisigari"
+      },
+      {
+        "supplemental_ordinal": 1020424,
+        "parent_ordinal": 770,
+        "supplemental_spelling": "accendisigaro"
+      },
+      {
+        "supplemental_ordinal": 1020426,
+        "parent_ordinal": 771,
+        "supplemental_spelling": "accenditoio"
+      },
+      {
+        "supplemental_ordinal": 1020428,
+        "parent_ordinal": 772,
+        "supplemental_spelling": "accenditore"
+      },
+      {
+        "supplemental_ordinal": 1020430,
+        "parent_ordinal": 773,
+        "supplemental_spelling": "accennare"
+      },
+      {
+        "supplemental_ordinal": 1020432,
+        "parent_ordinal": 774,
+        "supplemental_spelling": "accenno"
+      },
+      {
+        "supplemental_ordinal": 1020434,
+        "parent_ordinal": 775,
+        "supplemental_spelling": "accensibile"
+      },
+      {
+        "supplemental_ordinal": 1020436,
+        "parent_ordinal": 776,
+        "supplemental_spelling": "accensione"
+      },
+      {
+        "supplemental_ordinal": 1020438,
+        "parent_ordinal": 777,
+        "supplemental_spelling": "accenso"
+      },
+      {
+        "supplemental_ordinal": 1020442,
+        "parent_ordinal": 778,
+        "supplemental_spelling": "accentare"
+      },
+      {
+        "supplemental_ordinal": 1020444,
+        "parent_ordinal": 779,
+        "supplemental_spelling": "accentativo"
+      },
+      {
+        "supplemental_ordinal": 1020448,
+        "parent_ordinal": 780,
+        "supplemental_spelling": "accentato"
+      },
+      {
+        "supplemental_ordinal": 1020450,
+        "parent_ordinal": 781,
+        "supplemental_spelling": "accentatura"
+      },
+      {
+        "supplemental_ordinal": 1020452,
+        "parent_ordinal": 782,
+        "supplemental_spelling": "accentazione"
+      },
+      {
+        "supplemental_ordinal": 1020454,
+        "parent_ordinal": 783,
+        "supplemental_spelling": "accentino"
+      },
+      {
+        "supplemental_ordinal": 1020456,
+        "parent_ordinal": 783,
+        "supplemental_spelling": "accento"
+      },
+      {
+        "supplemental_ordinal": 1020460,
+        "parent_ordinal": 783,
+        "supplemental_spelling": "accentone"
+      },
+      {
+        "supplemental_ordinal": 1020462,
+        "parent_ordinal": 785,
+        "supplemental_spelling": "accentramento"
+      },
+      {
+        "supplemental_ordinal": 1020464,
+        "parent_ordinal": 786,
+        "supplemental_spelling": "accentrare"
+      },
+      {
+        "supplemental_ordinal": 1020466,
+        "parent_ordinal": 786,
+        "supplemental_spelling": "accentrarsi"
+      },
+      {
+        "supplemental_ordinal": 1020468,
+        "parent_ordinal": 787,
+        "supplemental_spelling": "accentratore"
+      },
+      {
+        "supplemental_ordinal": 1020470,
+        "parent_ordinal": 788,
+        "supplemental_spelling": "accentuale"
+      },
+      {
+        "supplemental_ordinal": 1020472,
+        "parent_ordinal": 789,
+        "supplemental_spelling": "accentuare"
+      },
+      {
+        "supplemental_ordinal": 1020474,
+        "parent_ordinal": 789,
+        "supplemental_spelling": "accentuarsi"
+      },
+      {
+        "supplemental_ordinal": 1020476,
+        "parent_ordinal": 791,
+        "supplemental_spelling": "accentuatamente"
+      },
+      {
+        "supplemental_ordinal": 1020484,
+        "parent_ordinal": 793,
+        "supplemental_spelling": "acceppare"
+      },
+      {
+        "supplemental_ordinal": 1020490,
+        "parent_ordinal": 796,
+        "supplemental_spelling": "accerchiare"
+      },
+      {
+        "supplemental_ordinal": 1020492,
+        "parent_ordinal": 796,
+        "supplemental_spelling": "accerchiarsi"
+      },
+      {
+        "supplemental_ordinal": 1020496,
+        "parent_ordinal": 798,
+        "supplemental_spelling": "accercinare"
+      },
+      {
+        "supplemental_ordinal": 1020500,
+        "parent_ordinal": 799,
+        "supplemental_spelling": "accertabilita"
+      },
+      {
+        "supplemental_ordinal": 1020504,
+        "parent_ordinal": 801,
+        "supplemental_spelling": "accertare"
+      },
+      {
+        "supplemental_ordinal": 1020508,
+        "parent_ordinal": 801,
+        "supplemental_spelling": "accertarsi"
+      },
+      {
+        "supplemental_ordinal": 1020510,
+        "parent_ordinal": 803,
+        "supplemental_spelling": "accertatamente"
+      },
+      {
+        "supplemental_ordinal": 1020512,
+        "parent_ordinal": 802,
+        "supplemental_spelling": "accertativo"
+      },
+      {
+        "supplemental_ordinal": 1020514,
+        "parent_ordinal": 803,
+        "supplemental_spelling": "accertato"
+      },
+      {
+        "supplemental_ordinal": 1020516,
+        "parent_ordinal": 804,
+        "supplemental_spelling": "accertatore"
+      },
+      {
+        "supplemental_ordinal": 1020520,
+        "parent_ordinal": 805,
+        "supplemental_spelling": "acceso"
+      },
+      {
+        "supplemental_ordinal": 1020522,
+        "parent_ordinal": 806,
+        "supplemental_spelling": "accessibile"
+      },
+      {
+        "supplemental_ordinal": 1020528,
+        "parent_ordinal": 808,
+        "supplemental_spelling": "accesso"
+      },
+      {
+        "supplemental_ordinal": 1020530,
+        "parent_ordinal": 812,
+        "supplemental_spelling": "accessoriamente"
+      },
+      {
+        "supplemental_ordinal": 1020532,
+        "parent_ordinal": 809,
+        "supplemental_spelling": "accessoriare"
+      },
+      {
+        "supplemental_ordinal": 1020534,
+        "parent_ordinal": 810,
+        "supplemental_spelling": "accessoriato"
+      },
+      {
+        "supplemental_ordinal": 1020536,
+        "parent_ordinal": 811,
+        "supplemental_spelling": "accessorieta"
+      },
+      {
+        "supplemental_ordinal": 1020538,
+        "parent_ordinal": 812,
+        "supplemental_spelling": "accessorio"
+      },
+      {
+        "supplemental_ordinal": 1020544,
+        "parent_ordinal": 815,
+        "supplemental_spelling": "accessuale"
+      },
+      {
+        "supplemental_ordinal": 1020546,
+        "parent_ordinal": 815,
+        "supplemental_spelling": "accessualmente"
+      },
+      {
+        "supplemental_ordinal": 1020548,
+        "parent_ordinal": 816,
+        "supplemental_spelling": "accestimento"
+      },
+      {
+        "supplemental_ordinal": 1020550,
+        "parent_ordinal": 817,
+        "supplemental_spelling": "accestire"
+      },
+      {
+        "supplemental_ordinal": 1020552,
+        "parent_ordinal": 818,
+        "supplemental_spelling": "accetta"
+      },
+      {
+        "supplemental_ordinal": 1020554,
+        "parent_ordinal": 819,
+        "supplemental_spelling": "accettabile"
+      },
+      {
+        "supplemental_ordinal": 1020556,
+        "parent_ordinal": 819,
+        "supplemental_spelling": "accettabilita"
+      },
+      {
+        "supplemental_ordinal": 1020560,
+        "parent_ordinal": 820,
+        "supplemental_spelling": "accettante"
+      },
+      {
+        "supplemental_ordinal": 1020562,
+        "parent_ordinal": 821,
+        "supplemental_spelling": "accettare"
+      },
+      {
+        "supplemental_ordinal": 1020566,
+        "parent_ordinal": 822,
+        "supplemental_spelling": "accettata"
+      },
+      {
+        "supplemental_ordinal": 1020572,
+        "parent_ordinal": 825,
+        "supplemental_spelling": "accettevole"
+      },
+      {
+        "supplemental_ordinal": 1020578,
+        "parent_ordinal": 828,
+        "supplemental_spelling": "accetto"
+      },
+      {
+        "supplemental_ordinal": 1020580,
+        "parent_ordinal": 829,
+        "supplemental_spelling": "accettore"
+      },
+      {
+        "supplemental_ordinal": 1020582,
+        "parent_ordinal": 830,
+        "supplemental_spelling": "accezione"
+      },
+      {
+        "supplemental_ordinal": 1020584,
+        "parent_ordinal": 831,
+        "supplemental_spelling": "acche"
+      },
+      {
+        "supplemental_ordinal": 1020588,
+        "parent_ordinal": 833,
+        "supplemental_spelling": "acchetare"
+      },
+      {
+        "supplemental_ordinal": 1020590,
+        "parent_ordinal": 833,
+        "supplemental_spelling": "acchetarsi"
+      },
+      {
+        "supplemental_ordinal": 1020592,
+        "parent_ordinal": 834,
+        "supplemental_spelling": "acchiappa"
+      },
+      {
+        "supplemental_ordinal": 1020594,
+        "parent_ordinal": 835,
+        "supplemental_spelling": "acchiappacani"
+      },
+      {
+        "supplemental_ordinal": 1020598,
+        "parent_ordinal": 837,
+        "supplemental_spelling": "acchiappamosche"
+      },
+      {
+        "supplemental_ordinal": 1020600,
+        "parent_ordinal": 838,
+        "supplemental_spelling": "acchiappanuvoli"
+      },
+      {
+        "supplemental_ordinal": 1020602,
+        "parent_ordinal": 839,
+        "supplemental_spelling": "acchiappare"
+      },
+      {
+        "supplemental_ordinal": 1020604,
+        "parent_ordinal": 840,
+        "supplemental_spelling": "acchiapparella"
+      },
+      {
+        "supplemental_ordinal": 1020608,
+        "parent_ordinal": 839,
+        "supplemental_spelling": "acchiapparsi"
+      },
+      {
+        "supplemental_ordinal": 1020614,
+        "parent_ordinal": 843,
+        "supplemental_spelling": "acchiappino"
+      },
+      {
+        "supplemental_ordinal": 1020616,
+        "parent_ordinal": 844,
+        "supplemental_spelling": "acchiare"
+      },
+      {
+        "supplemental_ordinal": 1020618,
+        "parent_ordinal": 845,
+        "supplemental_spelling": "acchinea"
+      },
+      {
+        "supplemental_ordinal": 1020622,
+        "parent_ordinal": 846,
+        "supplemental_spelling": "acchio"
+      },
+      {
+        "supplemental_ordinal": 1020632,
+        "parent_ordinal": 850,
+        "supplemental_spelling": "acchione"
+      },
+      {
+        "supplemental_ordinal": 1020634,
+        "parent_ordinal": 851,
+        "supplemental_spelling": "acchiotto"
+      },
+      {
+        "supplemental_ordinal": 1020636,
+        "parent_ordinal": 852,
+        "supplemental_spelling": "acchitare"
+      },
+      {
+        "supplemental_ordinal": 1020638,
+        "parent_ordinal": 853,
+        "supplemental_spelling": "acchito"
+      },
+      {
+        "supplemental_ordinal": 1020642,
+        "parent_ordinal": 855,
+        "supplemental_spelling": "acchiudere"
+      },
+      {
+        "supplemental_ordinal": 1020646,
+        "parent_ordinal": 856,
+        "supplemental_spelling": "accia"
+      },
+      {
+        "supplemental_ordinal": 1020654,
+        "parent_ordinal": 859,
+        "supplemental_spelling": "acciabattare"
+      },
+      {
+        "supplemental_ordinal": 1020656,
+        "parent_ordinal": 860,
+        "supplemental_spelling": "acciabattio"
+      },
+      {
+        "supplemental_ordinal": 1020658,
+        "parent_ordinal": 861,
+        "supplemental_spelling": "acciabattone"
+      },
+      {
+        "supplemental_ordinal": 1020660,
+        "parent_ordinal": 862,
+        "supplemental_spelling": "acciaccamento"
+      },
+      {
+        "supplemental_ordinal": 1020664,
+        "parent_ordinal": 864,
+        "supplemental_spelling": "acciaccata"
+      },
+      {
+        "supplemental_ordinal": 1020666,
+        "parent_ordinal": 865,
+        "supplemental_spelling": "acciaccato"
+      },
+      {
+        "supplemental_ordinal": 1020670,
+        "parent_ordinal": 867,
+        "supplemental_spelling": "acciacco"
+      },
+      {
+        "supplemental_ordinal": 1020674,
+        "parent_ordinal": 868,
+        "supplemental_spelling": "acciaccoso"
+      },
+      {
+        "supplemental_ordinal": 1020676,
+        "parent_ordinal": 869,
+        "supplemental_spelling": "acciaiare"
+      },
+      {
+        "supplemental_ordinal": 1020678,
+        "parent_ordinal": 870,
+        "supplemental_spelling": "acciaiatura"
+      },
+      {
+        "supplemental_ordinal": 1020680,
+        "parent_ordinal": 871,
+        "supplemental_spelling": "acciaieria"
+      },
+      {
+        "supplemental_ordinal": 1020682,
+        "parent_ordinal": 872,
+        "supplemental_spelling": "acciaino"
+      },
+      {
+        "supplemental_ordinal": 1020684,
+        "parent_ordinal": 873,
+        "supplemental_spelling": "acciaio"
+      },
+      {
+        "supplemental_ordinal": 1020688,
+        "parent_ordinal": 875,
+        "supplemental_spelling": "acciaiolino"
+      },
+      {
+        "supplemental_ordinal": 1020690,
+        "parent_ordinal": 875,
+        "supplemental_spelling": "acciaiolo"
+      },
+      {
+        "supplemental_ordinal": 1020692,
+        "parent_ordinal": 875,
+        "supplemental_spelling": "acciaiuolo"
+      },
+      {
+        "supplemental_ordinal": 1020700,
+        "parent_ordinal": 877,
+        "supplemental_spelling": "acciarino"
+      },
+      {
+        "supplemental_ordinal": 1020702,
+        "parent_ordinal": 878,
+        "supplemental_spelling": "acciarito"
+      },
+      {
+        "supplemental_ordinal": 1020704,
+        "parent_ordinal": 873,
+        "supplemental_spelling": "acciaro"
+      },
+      {
+        "supplemental_ordinal": 1020708,
+        "parent_ordinal": 880,
+        "supplemental_spelling": "acciarpare"
+      },
+      {
+        "supplemental_ordinal": 1020712,
+        "parent_ordinal": 882,
+        "supplemental_spelling": "acciarpone"
+      },
+      {
+        "supplemental_ordinal": 1020714,
+        "parent_ordinal": 883,
+        "supplemental_spelling": "accidempoli"
+      },
+      {
+        "supplemental_ordinal": 1020716,
+        "parent_ordinal": 884,
+        "supplemental_spelling": "accidentaccio"
+      },
+      {
+        "supplemental_ordinal": 1020720,
+        "parent_ordinal": 885,
+        "supplemental_spelling": "accidentale"
+      },
+      {
+        "supplemental_ordinal": 1020730,
+        "parent_ordinal": 888,
+        "supplemental_spelling": "accidentato"
+      },
+      {
+        "supplemental_ordinal": 1020732,
+        "parent_ordinal": 889,
+        "supplemental_spelling": "accidente"
+      },
+      {
+        "supplemental_ordinal": 1020734,
+        "parent_ordinal": 890,
+        "supplemental_spelling": "accidenti"
+      },
+      {
+        "supplemental_ordinal": 1020736,
+        "parent_ordinal": 891,
+        "supplemental_spelling": "acciderba"
+      },
+      {
+        "supplemental_ordinal": 1020738,
+        "parent_ordinal": 892,
+        "supplemental_spelling": "accidere"
+      },
+      {
+        "supplemental_ordinal": 1020742,
+        "parent_ordinal": 893,
+        "supplemental_spelling": "accidia"
+      },
+      {
+        "supplemental_ordinal": 1020746,
+        "parent_ordinal": 893,
+        "supplemental_spelling": "accidiaccia"
+      },
+      {
+        "supplemental_ordinal": 1020748,
+        "parent_ordinal": 894,
+        "supplemental_spelling": "accidiare"
+      },
+      {
+        "supplemental_ordinal": 1020750,
+        "parent_ordinal": 895,
+        "supplemental_spelling": "accidiosaggine"
+      },
+      {
+        "supplemental_ordinal": 1020752,
+        "parent_ordinal": 896,
+        "supplemental_spelling": "accidiosamente"
+      },
+      {
+        "supplemental_ordinal": 1020754,
+        "parent_ordinal": 896,
+        "supplemental_spelling": "accidioso"
+      },
+      {
+        "supplemental_ordinal": 1020756,
+        "parent_ordinal": 893,
+        "supplemental_spelling": "accidiuccia"
+      },
+      {
+        "supplemental_ordinal": 1020758,
+        "parent_ordinal": 744,
+        "supplemental_spelling": "acciecamento"
+      },
+      {
+        "supplemental_ordinal": 1020760,
+        "parent_ordinal": 746,
+        "supplemental_spelling": "acciecare"
+      },
+      {
+        "supplemental_ordinal": 1020764,
+        "parent_ordinal": 898,
+        "supplemental_spelling": "accigliamento"
+      },
+      {
+        "supplemental_ordinal": 1020766,
+        "parent_ordinal": 899,
+        "supplemental_spelling": "accigliare"
+      },
+      {
+        "supplemental_ordinal": 1020768,
+        "parent_ordinal": 899,
+        "supplemental_spelling": "accigliarsi"
+      },
+      {
+        "supplemental_ordinal": 1020772,
+        "parent_ordinal": 900,
+        "supplemental_spelling": "accigliato"
+      },
+      {
+        "supplemental_ordinal": 1020776,
+        "parent_ordinal": 902,
+        "supplemental_spelling": "accignere"
+      },
+      {
+        "supplemental_ordinal": 1020780,
+        "parent_ordinal": 903,
+        "supplemental_spelling": "accingere"
+      },
+      {
+        "supplemental_ordinal": 1020782,
+        "parent_ordinal": 903,
+        "supplemental_spelling": "accingersi"
+      },
+      {
+        "supplemental_ordinal": 1020784,
+        "parent_ordinal": 904,
+        "supplemental_spelling": "accinto"
+      },
+      {
+        "supplemental_ordinal": 1020786,
+        "parent_ordinal": 905,
+        "supplemental_spelling": "accio"
+      },
+      {
+        "supplemental_ordinal": 1020792,
+        "parent_ordinal": 908,
+        "supplemental_spelling": "acciocche"
+      },
+      {
+        "supplemental_ordinal": 1020794,
+        "parent_ordinal": 909,
+        "supplemental_spelling": "acciocchire"
+      },
+      {
+        "supplemental_ordinal": 1020796,
+        "parent_ordinal": 908,
+        "supplemental_spelling": "accioche"
+      },
+      {
+        "supplemental_ordinal": 1020802,
+        "parent_ordinal": 912,
+        "supplemental_spelling": "acciottolare"
+      },
+      {
+        "supplemental_ordinal": 1020810,
+        "parent_ordinal": 916,
+        "supplemental_spelling": "accipicchia"
+      },
+      {
+        "supplemental_ordinal": 1020812,
+        "parent_ordinal": 917,
+        "supplemental_spelling": "accipiente"
+      },
+      {
+        "supplemental_ordinal": 1020818,
+        "parent_ordinal": 920,
+        "supplemental_spelling": "accisa"
+      },
+      {
+        "supplemental_ordinal": 1020820,
+        "parent_ordinal": 921,
+        "supplemental_spelling": "accismare"
+      },
+      {
+        "supplemental_ordinal": 1020822,
+        "parent_ordinal": 922,
+        "supplemental_spelling": "acciso"
+      },
+      {
+        "supplemental_ordinal": 1020830,
+        "parent_ordinal": 924,
+        "supplemental_spelling": "acciucchire"
+      },
+      {
+        "supplemental_ordinal": 1020832,
+        "parent_ordinal": 925,
+        "supplemental_spelling": "acciuffare"
+      },
+      {
+        "supplemental_ordinal": 1020834,
+        "parent_ordinal": 925,
+        "supplemental_spelling": "acciuffarsi"
+      },
+      {
+        "supplemental_ordinal": 1020836,
+        "parent_ordinal": 926,
+        "supplemental_spelling": "acciuga"
+      },
+      {
+        "supplemental_ordinal": 1020840,
+        "parent_ordinal": 928,
+        "supplemental_spelling": "acciugata"
+      },
+      {
+        "supplemental_ordinal": 1020842,
+        "parent_ordinal": 929,
+        "supplemental_spelling": "acciughero"
+      },
+      {
+        "supplemental_ordinal": 1020846,
+        "parent_ordinal": 926,
+        "supplemental_spelling": "acciughina"
+      },
+      {
+        "supplemental_ordinal": 1020850,
+        "parent_ordinal": 931,
+        "supplemental_spelling": "accivettare"
+      },
+      {
+        "supplemental_ordinal": 1020854,
+        "parent_ordinal": 933,
+        "supplemental_spelling": "accivire"
+      },
+      {
+        "supplemental_ordinal": 1020856,
+        "parent_ordinal": 934,
+        "supplemental_spelling": "acclamare"
+      },
+      {
+        "supplemental_ordinal": 1020858,
+        "parent_ordinal": 935,
+        "supplemental_spelling": "acclamatore"
+      },
+      {
+        "supplemental_ordinal": 1020864,
+        "parent_ordinal": 937,
+        "supplemental_spelling": "acclarare"
+      },
+      {
+        "supplemental_ordinal": 1020868,
+        "parent_ordinal": 939,
+        "supplemental_spelling": "acclimare"
+      },
+      {
+        "supplemental_ordinal": 1020870,
+        "parent_ordinal": 939,
+        "supplemental_spelling": "acclimarsi"
+      },
+      {
+        "supplemental_ordinal": 1020874,
+        "parent_ordinal": 941,
+        "supplemental_spelling": "acclimatare"
+      },
+      {
+        "supplemental_ordinal": 1020876,
+        "parent_ordinal": 941,
+        "supplemental_spelling": "acclimatarsi"
+      },
+      {
+        "supplemental_ordinal": 1020880,
+        "parent_ordinal": 943,
+        "supplemental_spelling": "acclimatore"
+      },
+      {
+        "supplemental_ordinal": 1020884,
+        "parent_ordinal": 945,
+        "supplemental_spelling": "accline"
+      },
+      {
+        "supplemental_ordinal": 1020886,
+        "parent_ordinal": 945,
+        "supplemental_spelling": "acclino"
+      },
+      {
+        "supplemental_ordinal": 1020888,
+        "parent_ordinal": 946,
+        "supplemental_spelling": "acclive"
+      },
+      {
+        "supplemental_ordinal": 1020890,
+        "parent_ordinal": 947,
+        "supplemental_spelling": "acclivita"
+      },
+      {
+        "supplemental_ordinal": 1020892,
+        "parent_ordinal": 948,
+        "supplemental_spelling": "accludere"
+      },
+      {
+        "supplemental_ordinal": 1020894,
+        "parent_ordinal": 949,
+        "supplemental_spelling": "accluso"
+      },
+      {
+        "supplemental_ordinal": 1020896,
+        "parent_ordinal": 950,
+        "supplemental_spelling": "accoccare"
+      },
+      {
+        "supplemental_ordinal": 1020898,
+        "parent_ordinal": 951,
+        "supplemental_spelling": "accoccolarsi"
+      },
+      {
+        "supplemental_ordinal": 1020900,
+        "parent_ordinal": 952,
+        "supplemental_spelling": "accodamento"
+      },
+      {
+        "supplemental_ordinal": 1020902,
+        "parent_ordinal": 953,
+        "supplemental_spelling": "accodare"
+      },
+      {
+        "supplemental_ordinal": 1020904,
+        "parent_ordinal": 953,
+        "supplemental_spelling": "accodarsi"
+      },
+      {
+        "supplemental_ordinal": 1020906,
+        "parent_ordinal": 954,
+        "supplemental_spelling": "accogliente"
+      },
+      {
+        "supplemental_ordinal": 1020910,
+        "parent_ordinal": 956,
+        "supplemental_spelling": "accogliere"
+      },
+      {
+        "supplemental_ordinal": 1020912,
+        "parent_ordinal": 956,
+        "supplemental_spelling": "accogliersi"
+      },
+      {
+        "supplemental_ordinal": 1020914,
+        "parent_ordinal": 957,
+        "supplemental_spelling": "accoglimento"
+      },
+      {
+        "supplemental_ordinal": 1020918,
+        "parent_ordinal": 959,
+        "supplemental_spelling": "accoglitore"
+      },
+      {
+        "supplemental_ordinal": 1020922,
+        "parent_ordinal": 961,
+        "supplemental_spelling": "accolita"
+      },
+      {
+        "supplemental_ordinal": 1020926,
+        "parent_ordinal": 962,
+        "supplemental_spelling": "accolitato"
+      },
+      {
+        "supplemental_ordinal": 1020928,
+        "parent_ordinal": 963,
+        "supplemental_spelling": "accolito"
+      },
+      {
+        "supplemental_ordinal": 1020932,
+        "parent_ordinal": 965,
+        "supplemental_spelling": "accollamento"
+      },
+      {
+        "supplemental_ordinal": 1020934,
+        "parent_ordinal": 966,
+        "supplemental_spelling": "accollante"
+      },
+      {
+        "supplemental_ordinal": 1020936,
+        "parent_ordinal": 967,
+        "supplemental_spelling": "accollare"
+      },
+      {
+        "supplemental_ordinal": 1020938,
+        "parent_ordinal": 967,
+        "supplemental_spelling": "accollarsi"
+      },
+      {
+        "supplemental_ordinal": 1020940,
+        "parent_ordinal": 968,
+        "supplemental_spelling": "accollata"
+      },
+      {
+        "supplemental_ordinal": 1020942,
+        "parent_ordinal": 969,
+        "supplemental_spelling": "accollatario"
+      },
+      {
+        "supplemental_ordinal": 1020944,
+        "parent_ordinal": 970,
+        "supplemental_spelling": "accollatico"
+      },
+      {
+        "supplemental_ordinal": 1020946,
+        "parent_ordinal": 971,
+        "supplemental_spelling": "accollato"
+      },
+      {
+        "supplemental_ordinal": 1020948,
+        "parent_ordinal": 972,
+        "supplemental_spelling": "accollatura"
+      },
+      {
+        "supplemental_ordinal": 1020950,
+        "parent_ordinal": 973,
+        "supplemental_spelling": "accollo"
+      },
+      {
+        "supplemental_ordinal": 1020952,
+        "parent_ordinal": 974,
+        "supplemental_spelling": "accolta"
+      },
+      {
+        "supplemental_ordinal": 1020956,
+        "parent_ordinal": 976,
+        "supplemental_spelling": "accoltellare"
+      },
+      {
+        "supplemental_ordinal": 1020958,
+        "parent_ordinal": 976,
+        "supplemental_spelling": "accoltellarsi"
+      },
+      {
+        "supplemental_ordinal": 1020962,
+        "parent_ordinal": 978,
+        "supplemental_spelling": "accoltellatore"
+      },
+      {
+        "supplemental_ordinal": 1020964,
+        "parent_ordinal": 979,
+        "supplemental_spelling": "accolto"
+      },
+      {
+        "supplemental_ordinal": 1020966,
+        "parent_ordinal": 980,
+        "supplemental_spelling": "accomandante"
+      },
+      {
+        "supplemental_ordinal": 1020968,
+        "parent_ordinal": 981,
+        "supplemental_spelling": "accomandare"
+      },
+      {
+        "supplemental_ordinal": 1020970,
+        "parent_ordinal": 981,
+        "supplemental_spelling": "accomandarsi"
+      },
+      {
+        "supplemental_ordinal": 1020978,
+        "parent_ordinal": 985,
+        "supplemental_spelling": "accomandita"
+      },
+      {
+        "supplemental_ordinal": 1020982,
+        "parent_ordinal": 987,
+        "supplemental_spelling": "accomiatare"
+      },
+      {
+        "supplemental_ordinal": 1020990,
+        "parent_ordinal": 989,
+        "supplemental_spelling": "accomodabile"
+      },
+      {
+        "supplemental_ordinal": 1020994,
+        "parent_ordinal": 990,
+        "supplemental_spelling": "accomodamento"
+      },
+      {
+        "supplemental_ordinal": 1020996,
+        "parent_ordinal": 991,
+        "supplemental_spelling": "accomodante"
+      },
+      {
+        "supplemental_ordinal": 1020998,
+        "parent_ordinal": 992,
+        "supplemental_spelling": "accomodare"
+      },
+      {
+        "supplemental_ordinal": 1021000,
+        "parent_ordinal": 992,
+        "supplemental_spelling": "accomodarsi"
+      },
+      {
+        "supplemental_ordinal": 1021014,
+        "parent_ordinal": 998,
+        "supplemental_spelling": "accompagnabile"
+      },
+      {
+        "supplemental_ordinal": 1021034,
+        "parent_ordinal": 1006,
+        "supplemental_spelling": "accompagno"
+      },
+      {
+        "supplemental_ordinal": 1021036,
+        "parent_ordinal": 1007,
+        "supplemental_spelling": "accomunabile"
+      },
+      {
+        "supplemental_ordinal": 1021042,
+        "parent_ordinal": 1009,
+        "supplemental_spelling": "accomunarsi"
+      },
+      {
+        "supplemental_ordinal": 1021044,
+        "parent_ordinal": 1010,
+        "supplemental_spelling": "acconcezza"
+      },
+      {
+        "supplemental_ordinal": 1021046,
+        "parent_ordinal": 1011,
+        "supplemental_spelling": "acconciabile"
+      },
+      {
+        "supplemental_ordinal": 1021048,
+        "parent_ordinal": 1018,
+        "supplemental_spelling": "acconciamente"
+      },
+      {
+        "supplemental_ordinal": 1021052,
+        "parent_ordinal": 1013,
+        "supplemental_spelling": "acconciare"
+      },
+      {
+        "supplemental_ordinal": 1021054,
+        "parent_ordinal": 1013,
+        "supplemental_spelling": "acconciarsi"
+      },
+      {
+        "supplemental_ordinal": 1021060,
+        "parent_ordinal": 1015,
+        "supplemental_spelling": "acconciatura"
+      },
+      {
+        "supplemental_ordinal": 1021064,
+        "parent_ordinal": 1017,
+        "supplemental_spelling": "acconcime"
+      },
+      {
+        "supplemental_ordinal": 1021066,
+        "parent_ordinal": 1018,
+        "supplemental_spelling": "acconcio"
+      },
+      {
+        "supplemental_ordinal": 1021074,
+        "parent_ordinal": 1022,
+        "supplemental_spelling": "accondiscendere"
+      },
+      {
+        "supplemental_ordinal": 1021078,
+        "parent_ordinal": 1024,
+        "supplemental_spelling": "acconsentire"
+      },
+      {
+        "supplemental_ordinal": 1021082,
+        "parent_ordinal": 1026,
+        "supplemental_spelling": "accontare"
+      },
+      {
+        "supplemental_ordinal": 1021084,
+        "parent_ordinal": 1026,
+        "supplemental_spelling": "accontarsi"
+      },
+      {
+        "supplemental_ordinal": 1021086,
+        "parent_ordinal": 1027,
+        "supplemental_spelling": "accontato"
+      },
+      {
+        "supplemental_ordinal": 1021090,
+        "parent_ordinal": 1029,
+        "supplemental_spelling": "accontentare"
+      },
+      {
+        "supplemental_ordinal": 1021092,
+        "parent_ordinal": 1029,
+        "supplemental_spelling": "accontentarsi"
+      },
+      {
+        "supplemental_ordinal": 1021094,
+        "parent_ordinal": 1030,
+        "supplemental_spelling": "acconto"
+      },
+      {
+        "supplemental_ordinal": 1021098,
+        "parent_ordinal": 1032,
+        "supplemental_spelling": "accoppare"
+      },
+      {
+        "supplemental_ordinal": 1021100,
+        "parent_ordinal": 1032,
+        "supplemental_spelling": "accopparsi"
+      },
+      {
+        "supplemental_ordinal": 1021102,
+        "parent_ordinal": 1033,
+        "supplemental_spelling": "accoppiabile"
+      },
+      {
+        "supplemental_ordinal": 1021106,
+        "parent_ordinal": 1034,
+        "supplemental_spelling": "accoppiamento"
+      },
+      {
+        "supplemental_ordinal": 1021108,
+        "parent_ordinal": 1035,
+        "supplemental_spelling": "accoppiare"
+      },
+      {
+        "supplemental_ordinal": 1021110,
+        "parent_ordinal": 1035,
+        "supplemental_spelling": "accoppiarsi"
+      },
+      {
+        "supplemental_ordinal": 1021114,
+        "parent_ordinal": 1036,
+        "supplemental_spelling": "accoppiata"
+      },
+      {
+        "supplemental_ordinal": 1021116,
+        "parent_ordinal": 1037,
+        "supplemental_spelling": "accoppiato"
+      },
+      {
+        "supplemental_ordinal": 1021118,
+        "parent_ordinal": 1038,
+        "supplemental_spelling": "accoppiatoio"
+      },
+      {
+        "supplemental_ordinal": 1021120,
+        "parent_ordinal": 1039,
+        "supplemental_spelling": "accoppiatore"
+      },
+      {
+        "supplemental_ordinal": 1021124,
+        "parent_ordinal": 1041,
+        "supplemental_spelling": "accoppiatura"
+      },
+      {
+        "supplemental_ordinal": 1021126,
+        "parent_ordinal": 1042,
+        "supplemental_spelling": "accoramento"
+      },
+      {
+        "supplemental_ordinal": 1021128,
+        "parent_ordinal": 1043,
+        "supplemental_spelling": "accorare"
+      },
+      {
+        "supplemental_ordinal": 1021130,
+        "parent_ordinal": 1043,
+        "supplemental_spelling": "accorarsi"
+      },
+      {
+        "supplemental_ordinal": 1021134,
+        "parent_ordinal": 1044,
+        "supplemental_spelling": "accoratezza"
+      },
+      {
+        "supplemental_ordinal": 1021136,
+        "parent_ordinal": 1045,
+        "supplemental_spelling": "accorato"
+      },
+      {
+        "supplemental_ordinal": 1021138,
+        "parent_ordinal": 1046,
+        "supplemental_spelling": "accoratoio"
+      },
+      {
+        "supplemental_ordinal": 1021140,
+        "parent_ordinal": 1047,
+        "supplemental_spelling": "accorazione"
+      },
+      {
+        "supplemental_ordinal": 1021142,
+        "parent_ordinal": 1048,
+        "supplemental_spelling": "accorciabile"
+      },
+      {
+        "supplemental_ordinal": 1021148,
+        "parent_ordinal": 1050,
+        "supplemental_spelling": "accorciare"
+      },
+      {
+        "supplemental_ordinal": 1021152,
+        "parent_ordinal": 1050,
+        "supplemental_spelling": "accorciarsi"
+      },
+      {
+        "supplemental_ordinal": 1021154,
+        "parent_ordinal": 1051,
+        "supplemental_spelling": "accorciata"
+      },
+      {
+        "supplemental_ordinal": 1021158,
+        "parent_ordinal": 1051,
+        "supplemental_spelling": "accorciatina"
+      },
+      {
+        "supplemental_ordinal": 1021164,
+        "parent_ordinal": 1054,
+        "supplemental_spelling": "accorciatoia"
+      },
+      {
+        "supplemental_ordinal": 1021168,
+        "parent_ordinal": 1056,
+        "supplemental_spelling": "accorcire"
+      },
+      {
+        "supplemental_ordinal": 1021170,
+        "parent_ordinal": 1056,
+        "supplemental_spelling": "accorcirsi"
+      },
+      {
+        "supplemental_ordinal": 1021172,
+        "parent_ordinal": 1057,
+        "supplemental_spelling": "accordabile"
+      },
+      {
+        "supplemental_ordinal": 1021174,
+        "parent_ordinal": 1057,
+        "supplemental_spelling": "accordabilita"
+      },
+      {
+        "supplemental_ordinal": 1021178,
+        "parent_ordinal": 1058,
+        "supplemental_spelling": "accordamento"
+      },
+      {
+        "supplemental_ordinal": 1021180,
+        "parent_ordinal": 1059,
+        "supplemental_spelling": "accordanza"
+      },
+      {
+        "supplemental_ordinal": 1021182,
+        "parent_ordinal": 1060,
+        "supplemental_spelling": "accordare"
+      },
+      {
+        "supplemental_ordinal": 1021188,
+        "parent_ordinal": 1061,
+        "supplemental_spelling": "accordata"
+      },
+      {
+        "supplemental_ordinal": 1021194,
+        "parent_ordinal": 1062,
+        "supplemental_spelling": "accordato"
+      },
+      {
+        "supplemental_ordinal": 1021196,
+        "parent_ordinal": 1063,
+        "supplemental_spelling": "accordatore"
+      },
+      {
+        "supplemental_ordinal": 1021198,
+        "parent_ordinal": 1064,
+        "supplemental_spelling": "accordatura"
+      },
+      {
+        "supplemental_ordinal": 1021200,
+        "parent_ordinal": 1065,
+        "supplemental_spelling": "accordellare"
+      },
+      {
+        "supplemental_ordinal": 1021204,
+        "parent_ordinal": 1067,
+        "supplemental_spelling": "accordeon"
+      },
+      {
+        "supplemental_ordinal": 1021206,
+        "parent_ordinal": 1071,
+        "supplemental_spelling": "accordino"
+      },
+      {
+        "supplemental_ordinal": 1021208,
+        "parent_ordinal": 1068,
+        "supplemental_spelling": "accordio"
+      },
+      {
+        "supplemental_ordinal": 1021212,
+        "parent_ordinal": 1070,
+        "supplemental_spelling": "accordissimo"
+      },
+      {
+        "supplemental_ordinal": 1021214,
+        "parent_ordinal": 1071,
+        "supplemental_spelling": "accordo"
+      },
+      {
+        "supplemental_ordinal": 1021218,
+        "parent_ordinal": 1072,
+        "supplemental_spelling": "accorgersi"
+      },
+      {
+        "supplemental_ordinal": 1021220,
+        "parent_ordinal": 1073,
+        "supplemental_spelling": "accorgimento"
+      },
+      {
+        "supplemental_ordinal": 1021222,
+        "parent_ordinal": 1074,
+        "supplemental_spelling": "accorpamento"
+      },
+      {
+        "supplemental_ordinal": 1021224,
+        "parent_ordinal": 1075,
+        "supplemental_spelling": "accorpare"
+      },
+      {
+        "supplemental_ordinal": 1021226,
+        "parent_ordinal": 956,
+        "supplemental_spelling": "accorre"
+      },
+      {
+        "supplemental_ordinal": 1021230,
+        "parent_ordinal": 1077,
+        "supplemental_spelling": "accorrere"
+      },
+      {
+        "supplemental_ordinal": 1021232,
+        "parent_ordinal": 1078,
+        "supplemental_spelling": "accorruomo"
+      },
+      {
+        "supplemental_ordinal": 1021236,
+        "parent_ordinal": 1079,
+        "supplemental_spelling": "accorsato"
+      },
+      {
+        "supplemental_ordinal": 1021238,
+        "parent_ordinal": 1080,
+        "supplemental_spelling": "accorsi"
+      },
+      {
+        "supplemental_ordinal": 1021242,
+        "parent_ordinal": 1082,
+        "supplemental_spelling": "accorso"
+      },
+      {
+        "supplemental_ordinal": 1021246,
+        "parent_ordinal": 1083,
+        "supplemental_spelling": "accortezza"
+      },
+      {
+        "supplemental_ordinal": 1021248,
+        "parent_ordinal": 1084,
+        "supplemental_spelling": "accorto"
+      },
+      {
+        "supplemental_ordinal": 1021250,
+        "parent_ordinal": 1085,
+        "supplemental_spelling": "accosciarsi"
+      },
+      {
+        "supplemental_ordinal": 1021252,
+        "parent_ordinal": 1086,
+        "supplemental_spelling": "accosciata"
+      },
+      {
+        "supplemental_ordinal": 1021254,
+        "parent_ordinal": 1087,
+        "supplemental_spelling": "accostabile"
+      },
+      {
+        "supplemental_ordinal": 1021258,
+        "parent_ordinal": 1088,
+        "supplemental_spelling": "accostamento"
+      },
+      {
+        "supplemental_ordinal": 1021260,
+        "parent_ordinal": 1089,
+        "supplemental_spelling": "accostare"
+      },
+      {
+        "supplemental_ordinal": 1021262,
+        "parent_ordinal": 1089,
+        "supplemental_spelling": "accostarsi"
+      },
+      {
+        "supplemental_ordinal": 1021266,
+        "parent_ordinal": 1090,
+        "supplemental_spelling": "accostata"
+      },
+      {
+        "supplemental_ordinal": 1021268,
+        "parent_ordinal": 1091,
+        "supplemental_spelling": "accostatura"
+      },
+      {
+        "supplemental_ordinal": 1021270,
+        "parent_ordinal": 1092,
+        "supplemental_spelling": "accostevole"
+      },
+      {
+        "supplemental_ordinal": 1021272,
+        "parent_ordinal": 1093,
+        "supplemental_spelling": "accosto"
+      },
+      {
+        "supplemental_ordinal": 1021274,
+        "parent_ordinal": 1094,
+        "supplemental_spelling": "accostolare"
+      },
+      {
+        "supplemental_ordinal": 1021276,
+        "parent_ordinal": 1095,
+        "supplemental_spelling": "accostolato"
+      },
+      {
+        "supplemental_ordinal": 1021278,
+        "parent_ordinal": 1096,
+        "supplemental_spelling": "accostolatura"
+      },
+      {
+        "supplemental_ordinal": 1021280,
+        "parent_ordinal": 1097,
+        "supplemental_spelling": "accostumare"
+      },
+      {
+        "supplemental_ordinal": 1021284,
+        "parent_ordinal": 1098,
+        "supplemental_spelling": "accotonare"
+      },
+      {
+        "supplemental_ordinal": 1021286,
+        "parent_ordinal": 1099,
+        "supplemental_spelling": "accotonatore"
+      },
+      {
+        "supplemental_ordinal": 1021288,
+        "parent_ordinal": 1100,
+        "supplemental_spelling": "accotonatura"
+      },
+      {
+        "supplemental_ordinal": 1021290,
+        "parent_ordinal": 1101,
+        "supplemental_spelling": "accottimare"
+      },
+      {
+        "supplemental_ordinal": 1021292,
+        "parent_ordinal": 1102,
+        "supplemental_spelling": "account"
+      },
+      {
+        "supplemental_ordinal": 1021298,
+        "parent_ordinal": 1105,
+        "supplemental_spelling": "accovonare"
+      },
+      {
+        "supplemental_ordinal": 1021302,
+        "parent_ordinal": 1107,
+        "supplemental_spelling": "accozzabile"
+      },
+      {
+        "supplemental_ordinal": 1021304,
+        "parent_ordinal": 1108,
+        "supplemental_spelling": "accozzaglia"
+      },
+      {
+        "supplemental_ordinal": 1021306,
+        "parent_ordinal": 1109,
+        "supplemental_spelling": "accozzame"
+      },
+      {
+        "supplemental_ordinal": 1021308,
+        "parent_ordinal": 1110,
+        "supplemental_spelling": "accozzamento"
+      },
+      {
+        "supplemental_ordinal": 1021310,
+        "parent_ordinal": 1111,
+        "supplemental_spelling": "accozzare"
+      },
+      {
+        "supplemental_ordinal": 1021312,
+        "parent_ordinal": 1111,
+        "supplemental_spelling": "accozzarsi"
+      },
+      {
+        "supplemental_ordinal": 1021314,
+        "parent_ordinal": 1112,
+        "supplemental_spelling": "accozzatore"
+      },
+      {
+        "supplemental_ordinal": 1021316,
+        "parent_ordinal": 1113,
+        "supplemental_spelling": "accozzo"
+      },
+      {
+        "supplemental_ordinal": 1021318,
+        "parent_ordinal": 1114,
+        "supplemental_spelling": "accreditabile"
+      },
+      {
+        "supplemental_ordinal": 1021322,
+        "parent_ordinal": 1115,
+        "supplemental_spelling": "accreditamento"
+      },
+      {
+        "supplemental_ordinal": 1021330,
+        "parent_ordinal": 1118,
+        "supplemental_spelling": "accreditatario"
+      },
+      {
+        "supplemental_ordinal": 1021332,
+        "parent_ordinal": 1119,
+        "supplemental_spelling": "accreditato"
+      },
+      {
+        "supplemental_ordinal": 1021334,
+        "parent_ordinal": 1120,
+        "supplemental_spelling": "accredito"
+      },
+      {
+        "supplemental_ordinal": 1021336,
+        "parent_ordinal": 1121,
+        "supplemental_spelling": "accrescere"
+      },
+      {
+        "supplemental_ordinal": 1021338,
+        "parent_ordinal": 1121,
+        "supplemental_spelling": "accrescersi"
+      },
+      {
+        "supplemental_ordinal": 1021340,
+        "parent_ordinal": 1122,
+        "supplemental_spelling": "accrescimento"
+      },
+      {
+        "supplemental_ordinal": 1021344,
+        "parent_ordinal": 1123,
+        "supplemental_spelling": "accrescitivo"
+      },
+      {
+        "supplemental_ordinal": 1021352,
+        "parent_ordinal": 1127,
+        "supplemental_spelling": "accrespatura"
+      },
+      {
+        "supplemental_ordinal": 1021354,
+        "parent_ordinal": 1128,
+        "supplemental_spelling": "accrezione"
+      },
+      {
+        "supplemental_ordinal": 1021356,
+        "parent_ordinal": 1129,
+        "supplemental_spelling": "accroccare"
+      },
+      {
+        "supplemental_ordinal": 1021358,
+        "parent_ordinal": 1130,
+        "supplemental_spelling": "accrocchio"
+      },
+      {
+        "supplemental_ordinal": 1021360,
+        "parent_ordinal": 1130,
+        "supplemental_spelling": "accrocco"
+      },
+      {
+        "supplemental_ordinal": 1021362,
+        "parent_ordinal": 1131,
+        "supplemental_spelling": "accrochage"
+      },
+      {
+        "supplemental_ordinal": 1021364,
+        "parent_ordinal": 1132,
+        "supplemental_spelling": "accubito"
+      },
+      {
+        "supplemental_ordinal": 1021366,
+        "parent_ordinal": 1133,
+        "supplemental_spelling": "accucciarsi"
+      },
+      {
+        "supplemental_ordinal": 1021368,
+        "parent_ordinal": 1134,
+        "supplemental_spelling": "accucciolarsi"
+      },
+      {
+        "supplemental_ordinal": 1021372,
+        "parent_ordinal": 1136,
+        "supplemental_spelling": "accudire"
+      },
+      {
+        "supplemental_ordinal": 1021376,
+        "parent_ordinal": 1137,
+        "supplemental_spelling": "acculamento"
+      },
+      {
+        "supplemental_ordinal": 1021378,
+        "parent_ordinal": 1138,
+        "supplemental_spelling": "acculare"
+      },
+      {
+        "supplemental_ordinal": 1021380,
+        "parent_ordinal": 1138,
+        "supplemental_spelling": "accularsi"
+      },
+      {
+        "supplemental_ordinal": 1021382,
+        "parent_ordinal": 1139,
+        "supplemental_spelling": "acculattare"
+      },
+      {
+        "supplemental_ordinal": 1021384,
+        "parent_ordinal": 1140,
+        "supplemental_spelling": "acculattata"
+      },
+      {
+        "supplemental_ordinal": 1021388,
+        "parent_ordinal": 1142,
+        "supplemental_spelling": "acculturare"
+      },
+      {
+        "supplemental_ordinal": 1021390,
+        "parent_ordinal": 1142,
+        "supplemental_spelling": "acculturarsi"
+      },
+      {
+        "supplemental_ordinal": 1021392,
+        "parent_ordinal": 1143,
+        "supplemental_spelling": "acculturato"
+      },
+      {
+        "supplemental_ordinal": 1021396,
+        "parent_ordinal": 1145,
+        "supplemental_spelling": "accumulabile"
+      },
+      {
+        "supplemental_ordinal": 1021402,
+        "parent_ordinal": 1147,
+        "supplemental_spelling": "accumulare"
+      },
+      {
+        "supplemental_ordinal": 1021404,
+        "parent_ordinal": 1147,
+        "supplemental_spelling": "accumularsi"
+      },
+      {
+        "supplemental_ordinal": 1021406,
+        "parent_ordinal": 1148,
+        "supplemental_spelling": "accumulatore"
+      },
+      {
+        "supplemental_ordinal": 1021410,
+        "parent_ordinal": 1150,
+        "supplemental_spelling": "accumulo"
+      },
+      {
+        "supplemental_ordinal": 1021412,
+        "parent_ordinal": 1009,
+        "supplemental_spelling": "accumunare"
+      },
+      {
+        "supplemental_ordinal": 1021416,
+        "parent_ordinal": 1153,
+        "supplemental_spelling": "accuratamente"
+      },
+      {
+        "supplemental_ordinal": 1021420,
+        "parent_ordinal": 1153,
+        "supplemental_spelling": "accurato"
+      },
+      {
+        "supplemental_ordinal": 1021422,
+        "parent_ordinal": 1154,
+        "supplemental_spelling": "accusa"
+      },
+      {
+        "supplemental_ordinal": 1021424,
+        "parent_ordinal": 1155,
+        "supplemental_spelling": "accusabile"
+      },
+      {
+        "supplemental_ordinal": 1021426,
+        "parent_ordinal": 1155,
+        "supplemental_spelling": "accusabilita"
+      },
+      {
+        "supplemental_ordinal": 1021430,
+        "parent_ordinal": 1156,
+        "supplemental_spelling": "accusare"
+      },
+      {
+        "supplemental_ordinal": 1021432,
+        "parent_ordinal": 1156,
+        "supplemental_spelling": "accusarsi"
+      },
+      {
+        "supplemental_ordinal": 1021436,
+        "parent_ordinal": 1157,
+        "supplemental_spelling": "accusata"
+      },
+      {
+        "supplemental_ordinal": 1021440,
+        "parent_ordinal": 1159,
+        "supplemental_spelling": "accusato"
+      },
+      {
+        "supplemental_ordinal": 1021442,
+        "parent_ordinal": 1160,
+        "supplemental_spelling": "accusatore"
+      },
+      {
+        "supplemental_ordinal": 1021444,
+        "parent_ordinal": 1160,
+        "supplemental_spelling": "accusatorello"
+      },
+      {
+        "supplemental_ordinal": 1021448,
+        "parent_ordinal": 1162,
+        "supplemental_spelling": "accuso"
+      },
+      {
+        "supplemental_ordinal": 1021450,
+        "parent_ordinal": 102594,
+        "supplemental_spelling": "acdig"
+      },
+      {
+        "supplemental_ordinal": 1021458,
+        "parent_ordinal": 102595,
+        "supplemental_spelling": "acea"
+      },
+      {
+        "supplemental_ordinal": 1021460,
+        "parent_ordinal": 893,
+        "supplemental_spelling": "acedia"
+      },
+      {
+        "supplemental_ordinal": 1021466,
+        "parent_ordinal": 1167,
+        "supplemental_spelling": "acee"
+      },
+      {
+        "supplemental_ordinal": 1021468,
+        "parent_ordinal": 1168,
+        "supplemental_spelling": "acefali"
+      },
+      {
+        "supplemental_ordinal": 1021470,
+        "parent_ordinal": 1169,
+        "supplemental_spelling": "acefalia"
+      },
+      {
+        "supplemental_ordinal": 1021474,
+        "parent_ordinal": 1171,
+        "supplemental_spelling": "acellulare"
+      },
+      {
+        "supplemental_ordinal": 1021476,
+        "parent_ordinal": 1172,
+        "supplemental_spelling": "acelomati"
+      },
+      {
+        "supplemental_ordinal": 1021478,
+        "parent_ordinal": 1173,
+        "supplemental_spelling": "aceo"
+      },
+      {
+        "supplemental_ordinal": 1021480,
+        "parent_ordinal": 1174,
+        "supplemental_spelling": "aceracee"
+      },
+      {
+        "supplemental_ordinal": 1021482,
+        "parent_ordinal": 1175,
+        "supplemental_spelling": "aceraia"
+      },
+      {
+        "supplemental_ordinal": 1021484,
+        "parent_ordinal": 1176,
+        "supplemental_spelling": "aceraterio"
+      },
+      {
+        "supplemental_ordinal": 1021486,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbamente"
+      },
+      {
+        "supplemental_ordinal": 1021488,
+        "parent_ordinal": 1177,
+        "supplemental_spelling": "acerbare"
+      },
+      {
+        "supplemental_ordinal": 1021490,
+        "parent_ordinal": 1177,
+        "supplemental_spelling": "acerbarsi"
+      },
+      {
+        "supplemental_ordinal": 1021492,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbetto"
+      },
+      {
+        "supplemental_ordinal": 1021494,
+        "parent_ordinal": 1178,
+        "supplemental_spelling": "acerbezza"
+      },
+      {
+        "supplemental_ordinal": 1021496,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbino"
+      },
+      {
+        "supplemental_ordinal": 1021498,
+        "parent_ordinal": 1179,
+        "supplemental_spelling": "acerbita"
+      },
+      {
+        "supplemental_ordinal": 1021500,
+        "parent_ordinal": 1179,
+        "supplemental_spelling": "acerbitade"
+      },
+      {
+        "supplemental_ordinal": 1021502,
+        "parent_ordinal": 1179,
+        "supplemental_spelling": "acerbitate"
+      },
+      {
+        "supplemental_ordinal": 1021504,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbo"
+      },
+      {
+        "supplemental_ordinal": 1021506,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbotto"
+      },
+      {
+        "supplemental_ordinal": 1021508,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acerbuccio"
+      },
+      {
+        "supplemental_ordinal": 1021510,
+        "parent_ordinal": 1181,
+        "supplemental_spelling": "acereta"
+      },
+      {
+        "supplemental_ordinal": 1021512,
+        "parent_ordinal": 1182,
+        "supplemental_spelling": "acereto"
+      },
+      {
+        "supplemental_ordinal": 1021514,
+        "parent_ordinal": 1183,
+        "supplemental_spelling": "acero"
+      },
+      {
+        "supplemental_ordinal": 1021516,
+        "parent_ordinal": 1184,
+        "supplemental_spelling": "acerra"
+      },
+      {
+        "supplemental_ordinal": 1021520,
+        "parent_ordinal": 1185,
+        "supplemental_spelling": "acerrimo"
+      },
+      {
+        "supplemental_ordinal": 1021522,
+        "parent_ordinal": 1186,
+        "supplemental_spelling": "acervale"
+      },
+      {
+        "supplemental_ordinal": 1021524,
+        "parent_ordinal": 1180,
+        "supplemental_spelling": "acervo"
+      },
+      {
+        "supplemental_ordinal": 1021530,
+        "parent_ordinal": 1189,
+        "supplemental_spelling": "acervolo"
+      },
+      {
+        "supplemental_ordinal": 1021532,
+        "parent_ordinal": 1189,
+        "supplemental_spelling": "acervulo"
+      },
+      {
+        "supplemental_ordinal": 1021534,
+        "parent_ordinal": 1190,
+        "supplemental_spelling": "acescente"
+      },
+      {
+        "supplemental_ordinal": 1021536,
+        "parent_ordinal": 1191,
+        "supplemental_spelling": "acescenza"
+      },
+      {
+        "supplemental_ordinal": 1021538,
+        "parent_ordinal": 1192,
+        "supplemental_spelling": "acese"
+      },
+      {
+        "supplemental_ordinal": 1021540,
+        "parent_ordinal": 1193,
+        "supplemental_spelling": "acetabolo"
+      },
+      {
+        "supplemental_ordinal": 1021542,
+        "parent_ordinal": 1194,
+        "supplemental_spelling": "acetabularia"
+      },
+      {
+        "supplemental_ordinal": 1021544,
+        "parent_ordinal": 1193,
+        "supplemental_spelling": "acetabulo"
+      },
+      {
+        "supplemental_ordinal": 1021548,
+        "parent_ordinal": 1196,
+        "supplemental_spelling": "acetaia"
+      },
+      {
+        "supplemental_ordinal": 1021552,
+        "parent_ordinal": 1198,
+        "supplemental_spelling": "acetale"
+      },
+      {
+        "supplemental_ordinal": 1021554,
+        "parent_ordinal": 1199,
+        "supplemental_spelling": "acetalico"
+      },
+      {
+        "supplemental_ordinal": 1021556,
+        "parent_ordinal": 1200,
+        "supplemental_spelling": "acetammide"
+      },
+      {
+        "supplemental_ordinal": 1021558,
+        "parent_ordinal": 1201,
+        "supplemental_spelling": "acetato"
+      },
+      {
+        "supplemental_ordinal": 1021560,
+        "parent_ordinal": 1202,
+        "supplemental_spelling": "acetico"
+      },
+      {
+        "supplemental_ordinal": 1021562,
+        "parent_ordinal": 1203,
+        "supplemental_spelling": "acetiera"
+      },
+      {
+        "supplemental_ordinal": 1021564,
+        "parent_ordinal": 1204,
+        "supplemental_spelling": "acetificante"
+      },
+      {
+        "supplemental_ordinal": 1021566,
+        "parent_ordinal": 1205,
+        "supplemental_spelling": "acetificare"
+      },
+      {
+        "supplemental_ordinal": 1021568,
+        "parent_ordinal": 1206,
+        "supplemental_spelling": "acetificatore"
+      },
+      {
+        "supplemental_ordinal": 1021572,
+        "parent_ordinal": 1208,
+        "supplemental_spelling": "acetificio"
+      },
+      {
+        "supplemental_ordinal": 1021574,
+        "parent_ordinal": 1209,
+        "supplemental_spelling": "acetil"
+      },
+      {
+        "supplemental_ordinal": 1021576,
+        "parent_ordinal": 1210,
+        "supplemental_spelling": "acetilare"
+      },
+      {
+        "supplemental_ordinal": 1021578,
+        "parent_ordinal": 1211,
+        "supplemental_spelling": "acetilato"
+      },
+      {
+        "supplemental_ordinal": 1021580,
+        "parent_ordinal": 1212,
+        "supplemental_spelling": "acetilazione"
+      },
+      {
+        "supplemental_ordinal": 1021582,
+        "parent_ordinal": 1213,
+        "supplemental_spelling": "acetilcellulosa"
+      },
+      {
+        "supplemental_ordinal": 1021584,
+        "parent_ordinal": 1214,
+        "supplemental_spelling": "acetilcolina"
+      },
+      {
+        "supplemental_ordinal": 1021586,
+        "parent_ordinal": 1215,
+        "supplemental_spelling": "acetile"
+      },
+      {
+        "supplemental_ordinal": 1021588,
+        "parent_ordinal": 1216,
+        "supplemental_spelling": "acetilene"
+      },
+      {
+        "supplemental_ordinal": 1021590,
+        "parent_ordinal": 1217,
+        "supplemental_spelling": "acetilenico"
+      },
+      {
+        "supplemental_ordinal": 1021592,
+        "parent_ordinal": 1218,
+        "supplemental_spelling": "acetilico"
+      },
+      {
+        "supplemental_ordinal": 1021596,
+        "parent_ordinal": 1220,
+        "supplemental_spelling": "acetiluro"
+      },
+      {
+        "supplemental_ordinal": 1021598,
+        "parent_ordinal": 1221,
+        "supplemental_spelling": "acetimetro"
+      },
+      {
+        "supplemental_ordinal": 1021600,
+        "parent_ordinal": 1222,
+        "supplemental_spelling": "acetino"
+      },
+      {
+        "supplemental_ordinal": 1021602,
+        "parent_ordinal": 1223,
+        "supplemental_spelling": "acetire"
+      },
+      {
+        "supplemental_ordinal": 1021604,
+        "parent_ordinal": 1224,
+        "supplemental_spelling": "aceto"
+      },
+      {
+        "supplemental_ordinal": 1021608,
+        "parent_ordinal": 1226,
+        "supplemental_spelling": "acetone"
+      },
+      {
+        "supplemental_ordinal": 1021610,
+        "parent_ordinal": 1227,
+        "supplemental_spelling": "acetonemia"
+      },
+      {
+        "supplemental_ordinal": 1021612,
+        "parent_ordinal": 1228,
+        "supplemental_spelling": "acetonico"
+      },
+      {
+        "supplemental_ordinal": 1021614,
+        "parent_ordinal": 1229,
+        "supplemental_spelling": "acetonuria"
+      },
+      {
+        "supplemental_ordinal": 1021618,
+        "parent_ordinal": 1230,
+        "supplemental_spelling": "acetosa"
+      },
+      {
+        "supplemental_ordinal": 1021620,
+        "parent_ordinal": 1231,
+        "supplemental_spelling": "acetosella"
+      },
+      {
+        "supplemental_ordinal": 1021622,
+        "parent_ordinal": 1232,
+        "supplemental_spelling": "acetosita"
+      },
+      {
+        "supplemental_ordinal": 1021624,
+        "parent_ordinal": 1233,
+        "supplemental_spelling": "acetoso"
+      },
+      {
+        "supplemental_ordinal": 1021630,
+        "parent_ordinal": 831,
+        "supplemental_spelling": "ache"
+      },
+      {
+        "supplemental_ordinal": 1021632,
+        "parent_ordinal": 1234,
+        "supplemental_spelling": "acheiria"
+      },
+      {
+        "supplemental_ordinal": 1021634,
+        "parent_ordinal": 1235,
+        "supplemental_spelling": "achenio"
+      },
+      {
+        "supplemental_ordinal": 1021636,
+        "parent_ordinal": 1236,
+        "supplemental_spelling": "acheo"
+      },
+      {
+        "supplemental_ordinal": 1021638,
+        "parent_ordinal": 1237,
+        "supplemental_spelling": "acheronte"
+      },
+      {
+        "supplemental_ordinal": 1021640,
+        "parent_ordinal": 1238,
+        "supplemental_spelling": "acheronteo"
+      },
+      {
+        "supplemental_ordinal": 1021642,
+        "parent_ordinal": 1239,
+        "supplemental_spelling": "acherontico"
+      },
+      {
+        "supplemental_ordinal": 1021644,
+        "parent_ordinal": 1240,
+        "supplemental_spelling": "acheronzia"
+      },
+      {
+        "supplemental_ordinal": 1021648,
+        "parent_ordinal": 1242,
+        "supplemental_spelling": "acheuleano"
+      },
+      {
+        "supplemental_ordinal": 1021650,
+        "parent_ordinal": 1243,
+        "supplemental_spelling": "achilia"
+      },
+      {
+        "supplemental_ordinal": 1021652,
+        "parent_ordinal": 1244,
+        "supplemental_spelling": "achillea"
+      }
+    ],
+    "rows_truncated": true
+  }
+}

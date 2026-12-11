@@ -1,0 +1,276 @@
+INFO  Using log config file: jar:file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (796 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @7b36aa0c (file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 31 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 106 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2162 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: C:\Users\jkerchek\AppData\Local\Temp\586551f7-7e9a-433f-b93b-ccbb9aa637fc\Step28B (HeadlessAnalyzer)  
+INFO  Creating project: C:\Users\jkerchek\AppData\Local\Temp\586551f7-7e9a-433f-b93b-ccbb9aa637fc\Step28B (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: C:\Users\jkerchek\AppData\Local\Temp\586551f7-7e9a-433f-b93b-ccbb9aa637fc\Step28B (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Java\jdk-27.0.1.1\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Users\jkerchek\AppData\Local\fnm_multishells\12968_1796718114185, C:\Users\jkerchek\AppData\Local\fnm_multishells\1816_1796718114131, C:\Users\jkerchek\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell_8wekyb3d8bbwe, C:\Users\jkerchek\.codex\tmp\arg0-windows\codex-arg08bz9hM, C:\Users\jkerchek\.codex\packages\app-server-daemon\releases\0.174.0-x86_64-pc-windows-msvc\codex-path, C:\Users\jkerchek\.codex\tmp\arg0-windows\codex-arg0hsiJ2g, C:\Users\jkerchek\AppData\Roaming\fnm\node-versions\v26.14.0\installation\node_modules\@openai\codex\node_modules\@openai\codex-win32-x64\vendor\x86_64-pc-windows-msvc\codex-path, C:\Users\jkerchek\AppData\Local\fnm_multishells\15800_1796704178406, C:\Users\jkerchek\AppData\Local\fnm_multishells\12976_1796704178346, C:\Program Files\WindowsApps\Microsoft.PowerShell_7.7.0.0_x64__8wekyb3d8bbwe, C:\Program Files\Common Files\Oracle\Java\javapath, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\Tailscale\, C:\Program Files\WSL\, C:\Users\jkerchek\AppData\Local\agy\bin, C:\Users\jkerchek\AppData\Local\Microsoft\WindowsApps, C:\Users\jkerchek\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\jkerchek\AppData\Local\Python\bin, C:\Users\jkerchek\AppData\Local\Kiro-Cli\, C:\Users\jkerchek\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Sysinternals.ProcessMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\jkerchek\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe] (ProgramLoader)  
+WARN  Invalid or missing function at 5bff1b7c (ExportDataDirectory)  
+INFO  TLS callbacks at 52083754 (TLSDirectory)  
+WARN  Invalid or missing function at 4d513020 (ExportDataDirectory)  
+INFO  TLS callbacks at 68f051d4 (TLSDirectory)  
+INFO  TLS callbacks at 6982dbf8 (TLSDirectory)  
+WARN  Invalid or missing function at 69d62474 (ExportDataDirectory)  
+WARN  Invalid or missing function at 69ebcaf8 (ExportDataDirectory)  
+INFO  TLS callbacks at 4cc821ac (TLSDirectory)  
+WARN  Invalid or missing function at 4ccd97e4 (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe?MD5=1006197f120c10315bea8ace9fc2d65a...
+[zan.exe]: failed to create word at 03f8584c: Conflicting data exists at address 03f85840 to 03f8584c
+[zan.exe]: failed to create word at 03f8585c: Conflicting data exists at address 03f8584e to 03f8585c
+[zan.exe]: failed to create word at 03f8586c: Conflicting data exists at address 03f8585e to 03f8586c
+[zan.exe]: failed to create word at 03f8589c: Conflicting data exists at address 03f85896 to 03f8589c
+[zan.exe]: failed to create word at 03f858aa: Conflicting data exists at address 03f8589e to 03f858aa
+[zan.exe]: failed to create word at 03f858b6: Conflicting data exists at address 03f858ac to 03f858b6
+[zan.exe]: failed to create BitmapResource at 004e5640: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e6270: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e6ea0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004eb7c0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e9330: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e8700: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e9f60: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004e7ad0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004eab90: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004eeb50: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004ec3f0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004ed7a0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f1460: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004eff00: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f09b0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f3470: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f1f10: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f29c0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f6680: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f3f20: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f52d0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f8f90: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f7a30: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f84e0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004fc1a0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004f9a40: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004fadf0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004feab0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004fd550: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004fe000: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00501cc0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 004ff560: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00500910: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00503070: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00503ca0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 005048d0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00505500: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00506130: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00506d60: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 005082f0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00507990: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00507e40: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00509100: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 005087a0: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create BitmapResource at 00508c50: Failed to resolve data length for BitmapResource
+[zan.exe]: failed to create IconResource at 004e2210: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e2510: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e2810: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e2b10: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e2e10: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e3110: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e3410: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e3710: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e3a10: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e3d10: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e4010: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e4310: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e4610: Failed to resolve data length for IconResource
+[zan.exe]: failed to create IconResource at 004e48f8: Failed to resolve data length for IconResource
+------------------------------------------------
+
+Searching 27 paths for library ADVAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/advapi32.dll?MD5=2d60e25b6254163544baa3f6f5864886...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library COMCTL32.DLL...
+Loading file:///C:/Windows/SysWOW64/comctl32.dll?MD5=c2e7629502fe19e0dae65293dbccfda7...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library COMDLG32.DLL...
+Loading file:///C:/Windows/SysWOW64/comdlg32.dll?MD5=076e7f936c9a9e265e5ca14dc7643abc...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comdlg32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library GDI32.DLL...
+Loading file:///C:/Windows/SysWOW64/gdi32.dll?MD5=558eeecfc3df1c34f7443d16af331145...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library KERNEL32.DLL...
+Loading file:///C:/Windows/SysWOW64/kernel32.dll?MD5=c7f729dae9402c68dc4d9a8797a4cb4e...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library OLE32.DLL...
+Loading file:///C:/Windows/SysWOW64/ole32.dll?MD5=31c9bc311d617f16e6e69150345abc22...
+[ole32.dll]: failed to create WEVTResource at 68fc6218: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library SHELL32.DLL...
+Loading file:///C:/Windows/SysWOW64/shell32.dll?MD5=0395db35a28dcf02f801d99b08723007...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library USER32.DLL...
+Loading file:///C:/Windows/SysWOW64/user32.dll?MD5=4f77dddb80bdf2616e79c27fcc2d357a...
+[user32.dll]: failed to create WEVTResource at 69edda70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library WINMM.DLL...
+Loading file:///C:/Windows/SysWOW64/winmm.dll?MD5=cd17feff84b207001e3c3f4020bd33a5...
+[winmm.dll]: failed to create WEVTResource at 4f0a1310: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library WINSPOOL.DRV...
+Loading file:///C:/Windows/SysWOW64/winspool.drv?MD5=be155c75753b11cb5dbaee9e727427af...
+[winspool.drv]: failed to create WEVTResource at 4cce14b8: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winspool.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comdlg32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\user32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winspool.exports
+Linking the External Programs of 'zan.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\jkerchek\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.491 secs
+    Apply Data Archives                        0.605 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.372 secs
+    Create Address Tables - One Time           0.270 secs
+    Create Function                            0.001 secs
+    DWARF                                      0.005 secs
+    Data Reference                             0.010 secs
+    Decompiler Switch Analysis                 0.001 secs
+    Demangler Microsoft                        0.021 secs
+    Disassemble Entry Points                   0.065 secs
+    Embedded Media                             0.027 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.103 secs
+    Function Start Pre Search                  0.082 secs
+    Function Start Search                      0.194 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.183 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Non-Returning Functions - Known            0.005 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.016 secs
+    Scalar Operand References                  0.004 secs
+    Shared Return Calls                        0.006 secs
+    Source Language Support                    0.002 secs
+    Stack                                      0.027 secs
+    Subroutine References                      0.010 secs
+    Subroutine References - One Time           0.000 secs
+    Variadic Function Signature Override       0.009 secs
+    Windows x86 PE Exception Handling          0.009 secs
+    Windows x86 PE RTTI Analyzer               0.003 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.011 secs
+    WindowsResourceReference                   0.708 secs
+    X86 Function Callee Purge                  0.002 secs
+    x86 Constant Reference Analyzer            0.127 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Step28Frames.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts\Step28Frames.java (HeadlessAnalyzer)  
+INFO  Step28Frames.java> FRAME 00470fef block=UPX0 initialized=false instruction=null function=null incoming=0 (GhidraScript)  
+INFO  Step28Frames.java> FRAME 03b70074 block=UPX1 initialized=true instruction=null function=null incoming=0 (GhidraScript)  
+INFO  Step28Frames.java> FRAME 03f83d60 block=UPX1 initialized=true instruction=PUSHAD function=entry incoming=2 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///E:/Users/jkerchek/Desktop/zing2008/zan.exe (HeadlessAnalyzer)  
+INFO  /zan.exe: file created (jkerchek) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /zan.exe (Step28B:/zan.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

@@ -1,0 +1,245 @@
+{
+  "resources": {
+    "slot8_page_samples": {
+      "size": 4096,
+      "count": 64,
+      "unique": 64,
+      "all_zero": 0
+    },
+    "slot9_initial_lengths": [
+      3128,
+      5048,
+      6534,
+      6534,
+      3798,
+      13014,
+      6534,
+      1550,
+      1550,
+      6534,
+      2790,
+      5382,
+      4214,
+      5254,
+      6534,
+      9414,
+      834,
+      6534,
+      2322,
+      6534,
+      3128,
+      55838,
+      91554,
+      3128,
+      3128,
+      3128,
+      5048,
+      2744,
+      5048,
+      2744,
+      5048,
+      2744,
+      1208,
+      2744,
+      22702,
+      287110,
+      5254,
+      210,
+      222,
+      7642
+    ],
+    "slot9_initial_end": 250619392,
+    "interface_numbered_bitmap_references": [
+      1000,
+      1004,
+      1005,
+      1009,
+      1104,
+      1105,
+      1109,
+      1204,
+      1205,
+      1209,
+      1300,
+      1301,
+      1302,
+      1303,
+      1304,
+      1305,
+      1306,
+      1307
+    ],
+    "interface_inline_bitmap_references": [],
+    "article_bitmap_reference_tests": {
+      "0x94112": {
+        "file": {
+          "offset": 606482,
+          "first_u32be": 1108816662,
+          "known_slot9_prefix_ordinal": null,
+          "up_to_eight_following_lengths": []
+        },
+        "slot8": {
+          "offset": 626492,
+          "first_u32be": 604702190,
+          "known_slot9_prefix_ordinal": null,
+          "up_to_eight_following_lengths": []
+        },
+        "slot9": {
+          "offset": 250611306,
+          "first_u32be": 210,
+          "known_slot9_prefix_ordinal": 37,
+          "up_to_eight_following_lengths": [
+            210,
+            222,
+            7642
+          ]
+        }
+      },
+      "0x1e787c": {
+        "file": {
+          "offset": 1996924,
+          "first_u32be": 1065096929,
+          "known_slot9_prefix_ordinal": null,
+          "up_to_eight_following_lengths": []
+        },
+        "slot8": {
+          "offset": 2016934,
+          "first_u32be": 1522869866,
+          "known_slot9_prefix_ordinal": null,
+          "up_to_eight_following_lengths": []
+        },
+        "slot9": {
+          "offset": 252001748,
+          "first_u32be": 1866,
+          "known_slot9_prefix_ordinal": null,
+          "up_to_eight_following_lengths": [
+            1866,
+            10564
+          ]
+        }
+      }
+    }
+  },
+  "negative_postings": {
+    "samples": 96,
+    "distinct_bodies": 95,
+    "repeated_bodies": [
+      [
+        {
+          "bucket": 64,
+          "lexical_offset": 344799321,
+          "count_field": -28626,
+          "posting_offset": 304435181,
+          "bytes": 39427
+        },
+        {
+          "bucket": 79,
+          "lexical_offset": 392644767,
+          "count_field": -28626,
+          "posting_offset": 331870547,
+          "bytes": 39427
+        }
+      ]
+    ]
+  },
+  "uncovered_lemma_field_anchors": [
+    {
+      "lemma_key": "valerio",
+      "lexical_offset": 351504475,
+      "targets": [
+        {
+          "ordinal": 106630,
+          "slot7_record_count": 0
+        }
+      ]
+    }
+  ],
+  "article_representations": {
+    "libro": {
+      "lemma_linked_frames": [
+        {
+          "ordinal": 50662,
+          "file_offset": 447437121,
+          "frame_size": 3239,
+          "marker": 26,
+          "payload_bytes_excluding_6_byte_header": 3233
+        },
+        {
+          "ordinal": 50663,
+          "file_offset": 447440360,
+          "frame_size": 1546,
+          "marker": 44,
+          "payload_bytes_excluding_6_byte_header": 1540
+        },
+        {
+          "ordinal": 50664,
+          "file_offset": 447441906,
+          "frame_size": 464,
+          "marker": 18,
+          "payload_bytes_excluding_6_byte_header": 458
+        }
+      ],
+      "verified_rendering_span_bytes": 9818,
+      "annotated_runtime_span_bytes": [],
+      "fragments": []
+    },
+    "zampillare": {
+      "lemma_linked_frames": [
+        {
+          "ordinal": 101992,
+          "file_offset": 470247094,
+          "frame_size": 540,
+          "marker": 18,
+          "payload_bytes_excluding_6_byte_header": 534
+        }
+      ],
+      "verified_rendering_span_bytes": 1216,
+      "annotated_runtime_span_bytes": [
+        1540
+      ],
+      "fragments": []
+    },
+    "casa": {
+      "lemma_linked_frames": [
+        {
+          "ordinal": 15690,
+          "file_offset": 431893828,
+          "frame_size": 3665,
+          "marker": 25,
+          "payload_bytes_excluding_6_byte_header": 3659
+        },
+        {
+          "ordinal": 15691,
+          "file_offset": 431897493,
+          "frame_size": 1990,
+          "marker": 43,
+          "payload_bytes_excluding_6_byte_header": 1984
+        }
+      ],
+      "verified_rendering_span_bytes": null,
+      "annotated_runtime_span_bytes": [],
+      "fragments": [
+        {
+          "field": "definition",
+          "annotated": false,
+          "bytes": 127
+        },
+        {
+          "field": "etymology",
+          "annotated": false,
+          "bytes": 198
+        },
+        {
+          "field": "etymology",
+          "annotated": true,
+          "bytes": 211
+        },
+        {
+          "field": "grammar",
+          "annotated": false,
+          "bytes": 17
+        }
+      ]
+    }
+  }
+}

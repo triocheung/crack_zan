@@ -1,0 +1,327 @@
+{
+  "step": 39,
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "primary_record_range_inclusive": [
+    403396,
+    543286
+  ],
+  "primary_record_count": 139891,
+  "prefix_family_count": 16,
+  "primary_prefix_counts": {
+    "0ff7e8": 8714,
+    "16d0d7": 8683,
+    "18491a": 8746,
+    "231dad": 8766,
+    "47a581": 8606,
+    "507ce6": 8877,
+    "57cc51": 8873,
+    "685db7": 8697,
+    "7e36bf": 8712,
+    "8ae90a": 8703,
+    "96c4d0": 8790,
+    "abc8fa": 8654,
+    "b4de14": 8842,
+    "c577c9": 8754,
+    "e1bc05": 8644,
+    "e853a4": 8830
+  },
+  "decoded_initial_prefix_counts": {
+    "15": 1,
+    "53_5F_FE": 3822,
+    "FE": 136068
+  },
+  "complete_printable_records": 5364,
+  "partial_records": 134527,
+  "exception_count": 1,
+  "exceptions": [
+    {
+      "record_ordinal": 403396,
+      "source_offset": 416495807,
+      "body_hex": "18491a251456db3a9c60259bc5ca5ebc41c81d04d2148c",
+      "decoded_prefix_hex": "1530303046726f6e746515",
+      "trailer_u32be": 152,
+      "reason": "exceptional 15 record containing 000Fronte"
+    }
+  ],
+  "representatives": {
+    "casa": {
+      "slot7_record_ordinal": 532412,
+      "primary_ordinal": 15690,
+      "source_offset": 420962783,
+      "body_hex": "18491acef8058ad69db02a117cbc0f2602310e",
+      "pad_hex": "00",
+      "trailer_u32be": 15690,
+      "family_prefix": "18411a",
+      "primary_prefix": "18491a",
+      "decoded_prefix_hex": "fedc6361aa73bf61fedc63"
+    },
+    "libro": {
+      "slot7_record_ordinal": 536687,
+      "primary_ordinal": 50662,
+      "source_offset": 421113205,
+      "body_hex": "47a581a02b27403cad4ea33a259f889bdb960e",
+      "pad_hex": "00",
+      "trailer_u32be": 50662,
+      "family_prefix": "47ad81",
+      "primary_prefix": "47a581",
+      "decoded_prefix_hex": "fedc6c69aa62726ffedc6c69aa6272"
+    },
+    "zampillare": {
+      "slot7_record_ordinal": 518205,
+      "primary_ordinal": 101992,
+      "source_offset": 420460817,
+      "body_hex": "507ce6700831145f4b8e59bf07c8cb70f1d4d32dd641ede1261def",
+      "pad_hex": "00",
+      "trailer_u32be": 101992,
+      "family_prefix": "5074e6",
+      "primary_prefix": "507ce6",
+      "decoded_prefix_hex": "fe7a616d70696c6c61aa7265fe7a616d70"
+    }
+  },
+  "family_coverage": {
+    "0fffe8": {
+      "complete_printable_records": 343,
+      "partial_records": 8365,
+      "known_payload_bytes": 112398,
+      "unknown_payload_bytes": 103199
+    },
+    "16d8d7": {
+      "complete_printable_records": 187,
+      "partial_records": 8494,
+      "known_payload_bytes": 95169,
+      "unknown_payload_bytes": 120795
+    },
+    "18411a": {
+      "complete_printable_records": 194,
+      "partial_records": 8550,
+      "known_payload_bytes": 95834,
+      "unknown_payload_bytes": 120661
+    },
+    "2315ad": {
+      "complete_printable_records": 342,
+      "partial_records": 8418,
+      "known_payload_bytes": 113012,
+      "unknown_payload_bytes": 103586
+    },
+    "47ad81": {
+      "complete_printable_records": 534,
+      "partial_records": 8064,
+      "known_payload_bytes": 127408,
+      "unknown_payload_bytes": 85913
+    },
+    "5074e6": {
+      "complete_printable_records": 875,
+      "partial_records": 7994,
+      "known_payload_bytes": 147838,
+      "unknown_payload_bytes": 72183
+    },
+    "57c451": {
+      "complete_printable_records": 301,
+      "partial_records": 8569,
+      "known_payload_bytes": 114604,
+      "unknown_payload_bytes": 105366
+    },
+    "6855b7": {
+      "complete_printable_records": 302,
+      "partial_records": 8391,
+      "known_payload_bytes": 103849,
+      "unknown_payload_bytes": 112230
+    },
+    "7e3ebf": {
+      "complete_printable_records": 192,
+      "partial_records": 8519,
+      "known_payload_bytes": 95479,
+      "unknown_payload_bytes": 118988
+    },
+    "8ae10a": {
+      "complete_printable_records": 318,
+      "partial_records": 8383,
+      "known_payload_bytes": 112336,
+      "unknown_payload_bytes": 103111
+    },
+    "96ccd0": {
+      "complete_printable_records": 510,
+      "partial_records": 8270,
+      "known_payload_bytes": 121967,
+      "unknown_payload_bytes": 96256
+    },
+    "abc0fa": {
+      "complete_printable_records": 66,
+      "partial_records": 8588,
+      "known_payload_bytes": 77817,
+      "unknown_payload_bytes": 136126
+    },
+    "b4d614": {
+      "complete_printable_records": 66,
+      "partial_records": 8776,
+      "known_payload_bytes": 79507,
+      "unknown_payload_bytes": 139398
+    },
+    "c57fc9": {
+      "complete_printable_records": 203,
+      "partial_records": 8550,
+      "known_payload_bytes": 95908,
+      "unknown_payload_bytes": 120305
+    },
+    "e1b405": {
+      "complete_printable_records": 357,
+      "partial_records": 8282,
+      "known_payload_bytes": 111406,
+      "unknown_payload_bytes": 100824
+    },
+    "e85ba4": {
+      "complete_printable_records": 508,
+      "partial_records": 8314,
+      "known_payload_bytes": 130868,
+      "unknown_payload_bytes": 88263
+    }
+  },
+  "negative_cyclic_control": {
+    "stable_primary_family_order": [
+      "0ff7e8",
+      "16d0d7",
+      "18491a",
+      "231dad",
+      "47a581",
+      "507ce6",
+      "57cc51",
+      "685db7",
+      "7e36bf",
+      "8ae90a",
+      "96c4d0",
+      "abc8fa",
+      "b4de14",
+      "c577c9",
+      "e1bc05",
+      "e853a4"
+    ],
+    "shifts": {
+      "1": {
+        "complete_printable_records": 1101,
+        "known_payload_bytes": 1733824,
+        "unknown_payload_bytes": 1728780,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5327
+        }
+      },
+      "2": {
+        "complete_printable_records": 724,
+        "known_payload_bytes": 1733978,
+        "unknown_payload_bytes": 1728626,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5444
+        }
+      },
+      "3": {
+        "complete_printable_records": 607,
+        "known_payload_bytes": 1734648,
+        "unknown_payload_bytes": 1727956,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5393
+        }
+      },
+      "4": {
+        "complete_printable_records": 986,
+        "known_payload_bytes": 1735129,
+        "unknown_payload_bytes": 1727475,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5309
+        }
+      },
+      "5": {
+        "complete_printable_records": 569,
+        "known_payload_bytes": 1734268,
+        "unknown_payload_bytes": 1728336,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5364
+        }
+      },
+      "6": {
+        "complete_printable_records": 1201,
+        "known_payload_bytes": 1733542,
+        "unknown_payload_bytes": 1729062,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5345
+        }
+      },
+      "7": {
+        "complete_printable_records": 748,
+        "known_payload_bytes": 1733823,
+        "unknown_payload_bytes": 1728781,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5447
+        }
+      },
+      "8": {
+        "complete_printable_records": 791,
+        "known_payload_bytes": 1734746,
+        "unknown_payload_bytes": 1727858,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5323
+        }
+      },
+      "9": {
+        "complete_printable_records": 620,
+        "known_payload_bytes": 1735279,
+        "unknown_payload_bytes": 1727325,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5367
+        }
+      },
+      "10": {
+        "complete_printable_records": 1168,
+        "known_payload_bytes": 1735283,
+        "unknown_payload_bytes": 1727321,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5378
+        }
+      },
+      "11": {
+        "complete_printable_records": 480,
+        "known_payload_bytes": 1734729,
+        "unknown_payload_bytes": 1727875,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5338
+        }
+      },
+      "12": {
+        "complete_printable_records": 893,
+        "known_payload_bytes": 1733434,
+        "unknown_payload_bytes": 1729170,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5379
+        }
+      },
+      "13": {
+        "complete_printable_records": 480,
+        "known_payload_bytes": 1734644,
+        "unknown_payload_bytes": 1727960,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5375
+        }
+      },
+      "14": {
+        "complete_printable_records": 1116,
+        "known_payload_bytes": 1735304,
+        "unknown_payload_bytes": 1727300,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5308
+        }
+      },
+      "15": {
+        "complete_printable_records": 1074,
+        "known_payload_bytes": 1735324,
+        "unknown_payload_bytes": 1727280,
+        "decoded_initial_prefix_counts": {
+          "OTHER": 5303
+        }
+      }
+    }
+  },
+  "round_trip": "All record envelopes and raw bodies are preserved in this report; source byte round-trip is validated by the regression script.",
+  "representative_expected_prefixes": {
+    "casa": "fedc6361aa73bf61fedc63",
+    "libro": "fedc6c69aa62726ffedc6c69aa6272",
+    "zampillare": "fe7a616d70696c6c61aa7265fe7a616d70"
+  }
+}

@@ -1,0 +1,1693 @@
+{
+  "step": 38,
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "direct_candidate_count": 23,
+  "runtime_limit": "Saved reads show containment and address alignment. They do not identify the in-memory comparison or selected record.",
+  "queries": {
+    "casa": {
+      "first_read": {
+        "offset": 421681664,
+        "end_exclusive": 422205952,
+        "length": 524288
+      },
+      "exact_indexed_matches": [
+        1060772
+      ],
+      "unresolved_candidates": [
+        1060770,
+        1060774
+      ],
+      "unique_among_decodable_indexed_candidates": true,
+      "unique_across_all_direct_candidates": false,
+      "runtime_selection_proven": false,
+      "candidates": [
+        {
+          "supplemental_frame": {
+            "ordinal": 1060768,
+            "offset": 545106038,
+            "end_exclusive": 545106092,
+            "size": 54,
+            "marker_i16be": -36
+          },
+          "primary_frame": {
+            "ordinal": 103152,
+            "offset": 470593938,
+            "end_exclusive": 470594161,
+            "size": 223,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 561635,
+              "source_offset": 421690497,
+              "end_exclusive": 421690509,
+              "body_length": 6,
+              "body_hex": "5074e6ed1323",
+              "pad_hex": "",
+              "trailer_u32be": 1060768,
+              "prefix_hex": "5074e6",
+              "decoded_text": "cas",
+              "decoded_prefix_hex": "636173",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060770,
+            "offset": 545106096,
+            "end_exclusive": 545106150,
+            "size": 54,
+            "marker_i16be": -36
+          },
+          "primary_frame": {
+            "ordinal": 103153,
+            "offset": 470594161,
+            "end_exclusive": 470594326,
+            "size": 165,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 0,
+          "slot7_references": []
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060772,
+            "offset": 545106154,
+            "end_exclusive": 545106196,
+            "size": 42,
+            "marker_i16be": -25
+          },
+          "primary_frame": {
+            "ordinal": 15690,
+            "offset": 431893828,
+            "end_exclusive": 431897493,
+            "size": 3665,
+            "marker_i16be": 25
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 349527933,
+              "position_value": 2
+            },
+            {
+              "bucket": 73,
+              "lexical_offset": 355805555,
+              "position_value": 602
+            },
+            {
+              "bucket": 73,
+              "lexical_offset": 355805555,
+              "position_value": 2
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 561636,
+              "source_offset": 421690509,
+              "end_exclusive": 421690523,
+              "body_length": 7,
+              "body_hex": "0fffe8d3d8c2a2",
+              "pad_hex": "00",
+              "trailer_u32be": 1060772,
+              "prefix_hex": "0fffe8",
+              "decoded_text": "casa",
+              "decoded_prefix_hex": "63617361",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "exact",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060774,
+            "offset": 545106200,
+            "end_exclusive": 545106269,
+            "size": 69,
+            "marker_i16be": -56
+          },
+          "primary_frame": {
+            "ordinal": 15691,
+            "offset": 431897493,
+            "end_exclusive": 431899483,
+            "size": 1990,
+            "marker_i16be": 43
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 349527933,
+              "position_value": 2
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 50
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 15
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 52
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 28
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 1
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 2
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 30
+            },
+            {
+              "bucket": 74,
+              "lexical_offset": 355855496,
+              "position_value": 177
+            }
+          ],
+          "slot7_reference_count": 0,
+          "slot7_references": []
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060776,
+            "offset": 545106273,
+            "end_exclusive": 545106317,
+            "size": 44,
+            "marker_i16be": -15
+          },
+          "primary_frame": {
+            "ordinal": 15692,
+            "offset": 431899483,
+            "end_exclusive": 431900212,
+            "size": 729,
+            "marker_i16be": 15
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 561637,
+              "source_offset": 421690523,
+              "end_exclusive": 421690539,
+              "body_length": 10,
+              "body_hex": "e85ba4280510d823d268",
+              "pad_hex": "",
+              "trailer_u32be": 1060776,
+              "prefix_hex": "e85ba4",
+              "decoded_text": "casacca",
+              "decoded_prefix_hex": "63617361636361",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060778,
+            "offset": 545106321,
+            "end_exclusive": 545106392,
+            "size": 71,
+            "marker_i16be": -38
+          },
+          "primary_frame": {
+            "ordinal": 15692,
+            "offset": 431899483,
+            "end_exclusive": 431900212,
+            "size": 729,
+            "marker_i16be": 15
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 561638,
+              "source_offset": 421690539,
+              "end_exclusive": 421690559,
+              "body_length": 14,
+              "body_hex": "96ccd0b5eead0c1066e63fd7e90e",
+              "pad_hex": "",
+              "trailer_u32be": 1060778,
+              "prefix_hex": "96ccd0",
+              "decoded_text": "casacchetta",
+              "decoded_prefix_hex": "6361736163636865747461",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1060780,
+            "offset": 545106396,
+            "end_exclusive": 545106467,
+            "size": 71,
+            "marker_i16be": -37
+          },
+          "primary_frame": {
+            "ordinal": 15692,
+            "offset": 431899483,
+            "end_exclusive": 431900212,
+            "size": 729,
+            "marker_i16be": 15
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 561639,
+              "source_offset": 421690559,
+              "end_exclusive": 421690579,
+              "body_length": 13,
+              "body_hex": "7e3ebf32354f6684959f689924",
+              "pad_hex": "00",
+              "trailer_u32be": 1060780,
+              "prefix_hex": "7e3ebf",
+              "decoded_text": "casacchina",
+              "decoded_prefix_hex": "63617361636368696e61",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        }
+      ]
+    },
+    "libro": {
+      "first_read": {
+        "offset": 422459904,
+        "end_exclusive": 422984192,
+        "length": 524288
+      },
+      "exact_indexed_matches": [
+        1157986
+      ],
+      "unresolved_candidates": [],
+      "unique_among_decodable_indexed_candidates": true,
+      "unique_across_all_direct_candidates": true,
+      "runtime_selection_proven": false,
+      "candidates": [
+        {
+          "supplemental_frame": {
+            "ordinal": 1157974,
+            "offset": 547838497,
+            "end_exclusive": 547838569,
+            "size": 72,
+            "marker_i16be": -49
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604546,
+              "source_offset": 422520709,
+              "end_exclusive": 422520729,
+              "body_length": 14,
+              "body_hex": "96ccd0bae6bc1f1a66ed33ccf100",
+              "pad_hex": "",
+              "trailer_u32be": 1157974,
+              "prefix_hex": "96ccd0",
+              "decoded_text": "libricciolo",
+              "decoded_prefix_hex": "6c696272696363696f6c6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157976,
+            "offset": 547838573,
+            "end_exclusive": 547838646,
+            "size": 73,
+            "marker_i16be": -50
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604547,
+              "source_offset": 422520729,
+              "end_exclusive": 422520751,
+              "body_length": 15,
+              "body_hex": "96ccd0bae6bc1f1a66ed33d6f20343",
+              "pad_hex": "00",
+              "trailer_u32be": 1157976,
+              "prefix_hex": "96ccd0",
+              "decoded_text": "libricciuolo",
+              "decoded_prefix_hex": "6c69627269636369756f6c6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157978,
+            "offset": 547838650,
+            "end_exclusive": 547838723,
+            "size": 73,
+            "marker_i16be": -51
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604548,
+              "source_offset": 422520751,
+              "end_exclusive": 422520773,
+              "body_length": 16,
+              "body_hex": "e85ba4270d01cb29d260d8f09017981d",
+              "pad_hex": "",
+              "trailer_u32be": 1157978,
+              "prefix_hex": "e85ba4",
+              "decoded_text": "libriciattolo",
+              "decoded_prefix_hex": "6c6962726963696174746f6c6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157980,
+            "offset": 547838727,
+            "end_exclusive": 547838796,
+            "size": 69,
+            "marker_i16be": -47
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604549,
+              "source_offset": 422520773,
+              "end_exclusive": 422520791,
+              "body_length": 12,
+              "body_hex": "8ae10aa492dd042e43720ae6",
+              "pad_hex": "",
+              "trailer_u32be": 1157980,
+              "prefix_hex": "8ae10a",
+              "decoded_text": "libricino",
+              "decoded_prefix_hex": "6c6962726963696e6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157982,
+            "offset": 547838800,
+            "end_exclusive": 547838876,
+            "size": 76,
+            "marker_i16be": -60
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604550,
+              "source_offset": 422520791,
+              "end_exclusive": 422520809,
+              "body_length": 12,
+              "body_hex": "16d8d722aca5736ceaa4c724",
+              "pad_hex": "",
+              "trailer_u32be": 1157982,
+              "prefix_hex": "16d8d7",
+              "decoded_text": "libricolo",
+              "decoded_prefix_hex": "6c69627269636f6c6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157984,
+            "offset": 547838880,
+            "end_exclusive": 547838948,
+            "size": 68,
+            "marker_i16be": -45
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604551,
+              "source_offset": 422520809,
+              "end_exclusive": 422520825,
+              "body_length": 10,
+              "body_hex": "b4d6143325b3e4269a2e",
+              "pad_hex": "",
+              "trailer_u32be": 1157984,
+              "prefix_hex": "b4d614",
+              "decoded_text": "librino",
+              "decoded_prefix_hex": "6c696272696e6f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1157986,
+            "offset": 547838952,
+            "end_exclusive": 547838994,
+            "size": 42,
+            "marker_i16be": -26
+          },
+          "primary_frame": {
+            "ordinal": 50662,
+            "offset": 447437121,
+            "end_exclusive": 447440360,
+            "size": 3239,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 65,
+              "lexical_offset": 350379498,
+              "position_value": 2
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 220
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 33
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 6
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 26
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 14
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 12
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 8
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 16
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 24
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 5
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 50
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 207
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 89
+            },
+            {
+              "bucket": 75,
+              "lexical_offset": 356224161,
+              "position_value": 70
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 1157
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 3
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 33
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 17
+            },
+            {
+              "bucket": 83,
+              "lexical_offset": 408814718,
+              "position_value": 26
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 604552,
+              "source_offset": 422520825,
+              "end_exclusive": 422520839,
+              "body_length": 8,
+              "body_hex": "96ccd0bae6bc1f1c",
+              "pad_hex": "",
+              "trailer_u32be": 1157986,
+              "prefix_hex": "96ccd0",
+              "decoded_text": "libro",
+              "decoded_prefix_hex": "6c6962726f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "exact",
+              "first_read_relation": "contained"
+            }
+          ]
+        }
+      ]
+    },
+    "zampillare": {
+      "first_read": {
+        "offset": 423643136,
+        "end_exclusive": 424167424,
+        "length": 524288
+      },
+      "exact_indexed_matches": [
+        1297006
+      ],
+      "unresolved_candidates": [
+        1296998
+      ],
+      "unique_among_decodable_indexed_candidates": true,
+      "unique_across_all_direct_candidates": false,
+      "runtime_selection_proven": false,
+      "candidates": [
+        {
+          "supplemental_frame": {
+            "ordinal": 1296990,
+            "offset": 551715371,
+            "end_exclusive": 551715416,
+            "size": 45,
+            "marker_i16be": -19
+          },
+          "primary_frame": {
+            "ordinal": 101986,
+            "offset": 470244852,
+            "end_exclusive": 470245287,
+            "size": 435,
+            "marker_i16be": 19
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665205,
+              "source_offset": 423679987,
+              "end_exclusive": 423680007,
+              "body_length": 14,
+              "body_hex": "0fffe8cad8dcb38bbe1ca04a6727",
+              "pad_hex": "",
+              "trailer_u32be": 1296990,
+              "prefix_hex": "0fffe8",
+              "decoded_text": "zampeggiare",
+              "decoded_prefix_hex": "7a616d7065676769617265",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1296992,
+            "offset": 551715420,
+            "end_exclusive": 551715489,
+            "size": 69,
+            "marker_i16be": -46
+          },
+          "primary_frame": {
+            "ordinal": 101983,
+            "offset": 470241939,
+            "end_exclusive": 470243727,
+            "size": 1788,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665206,
+              "source_offset": 423680007,
+              "end_exclusive": 423680025,
+              "body_length": 11,
+              "body_hex": "16d8d734a4aa7160fdbfca",
+              "pad_hex": "00",
+              "trailer_u32be": 1296992,
+              "prefix_hex": "16d8d7",
+              "decoded_text": "zampetta",
+              "decoded_prefix_hex": "7a616d7065747461",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1296994,
+            "offset": 551715493,
+            "end_exclusive": 551715537,
+            "size": 44,
+            "marker_i16be": -18
+          },
+          "primary_frame": {
+            "ordinal": 101987,
+            "offset": 470245287,
+            "end_exclusive": 470245759,
+            "size": 472,
+            "marker_i16be": 18
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665207,
+              "source_offset": 423680025,
+              "end_exclusive": 423680045,
+              "body_length": 13,
+              "body_hex": "7e3ebf2b355177828283608520",
+              "pad_hex": "00",
+              "trailer_u32be": 1296994,
+              "prefix_hex": "7e3ebf",
+              "decoded_text": "zampettare",
+              "decoded_prefix_hex": "7a616d70657474617265",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1296996,
+            "offset": 551715541,
+            "end_exclusive": 551715609,
+            "size": 68,
+            "marker_i16be": -46
+          },
+          "primary_frame": {
+            "ordinal": 101983,
+            "offset": 470241939,
+            "end_exclusive": 470243727,
+            "size": 1788,
+            "marker_i16be": 26
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665208,
+              "source_offset": 423680045,
+              "end_exclusive": 423680063,
+              "body_length": 11,
+              "body_hex": "c57fc9cd8fe3255bbcf816",
+              "pad_hex": "00",
+              "trailer_u32be": 1296996,
+              "prefix_hex": "c57fc9",
+              "decoded_text": "zampetto",
+              "decoded_prefix_hex": "7a616d706574746f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1296998,
+            "offset": 551715613,
+            "end_exclusive": 551715654,
+            "size": 41,
+            "marker_i16be": -16
+          },
+          "primary_frame": {
+            "ordinal": 101988,
+            "offset": 470245759,
+            "end_exclusive": 470246110,
+            "size": 351,
+            "marker_i16be": 16
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 0,
+          "slot7_references": []
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1297000,
+            "offset": 551715658,
+            "end_exclusive": 551715701,
+            "size": 43,
+            "marker_i16be": -17
+          },
+          "primary_frame": {
+            "ordinal": 101989,
+            "offset": 470246110,
+            "end_exclusive": 470246524,
+            "size": 414,
+            "marker_i16be": 17
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665209,
+              "source_offset": 423680063,
+              "end_exclusive": 423680081,
+              "body_length": 12,
+              "body_hex": "0fffe8cad8dcb387ba1abb4e",
+              "pad_hex": "",
+              "trailer_u32be": 1297000,
+              "prefix_hex": "0fffe8",
+              "decoded_text": "zampicare",
+              "decoded_prefix_hex": "7a616d706963617265",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1297002,
+            "offset": 551715705,
+            "end_exclusive": 551715752,
+            "size": 47,
+            "marker_i16be": -21
+          },
+          "primary_frame": {
+            "ordinal": 101990,
+            "offset": 470246524,
+            "end_exclusive": 470246827,
+            "size": 303,
+            "marker_i16be": 21
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 64,
+              "lexical_offset": 349149274,
+              "position_value": 159
+            },
+            {
+              "bucket": 70,
+              "lexical_offset": 355395379,
+              "position_value": 159
+            },
+            {
+              "bucket": 79,
+              "lexical_offset": 406403589,
+              "position_value": 159
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665210,
+              "source_offset": 423680081,
+              "end_exclusive": 423680103,
+              "body_length": 16,
+              "body_hex": "e1b40517702c7747713897cae28cfa98",
+              "pad_hex": "",
+              "trailer_u32be": 1297002,
+              "prefix_hex": "e1b405",
+              "decoded_text": "zampillamento",
+              "decoded_prefix_hex": "7a616d70696c6c616d656e746f",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1297004,
+            "offset": 551715756,
+            "end_exclusive": 551715801,
+            "size": 45,
+            "marker_i16be": -19
+          },
+          "primary_frame": {
+            "ordinal": 101991,
+            "offset": 470246827,
+            "end_exclusive": 470247094,
+            "size": 267,
+            "marker_i16be": 19
+          },
+          "primary_in_read5_control": false,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 64,
+              "lexical_offset": 349149274,
+              "position_value": 57
+            },
+            {
+              "bucket": 66,
+              "lexical_offset": 351950428,
+              "position_value": 57
+            },
+            {
+              "bucket": 79,
+              "lexical_offset": 406403589,
+              "position_value": 57
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665211,
+              "source_offset": 423680103,
+              "end_exclusive": 423680123,
+              "body_length": 14,
+              "body_hex": "57c451ffe76271d43c1d7b373936",
+              "pad_hex": "",
+              "trailer_u32be": 1297004,
+              "prefix_hex": "57c451",
+              "decoded_text": "zampillante",
+              "decoded_prefix_hex": "7a616d70696c6c616e7465",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "excluded",
+              "first_read_relation": "contained"
+            }
+          ]
+        },
+        {
+          "supplemental_frame": {
+            "ordinal": 1297006,
+            "offset": 551715805,
+            "end_exclusive": 551715849,
+            "size": 44,
+            "marker_i16be": -18
+          },
+          "primary_frame": {
+            "ordinal": 101992,
+            "offset": 470247094,
+            "end_exclusive": 470247634,
+            "size": 540,
+            "marker_i16be": 18
+          },
+          "primary_in_read5_control": true,
+          "primary_query_positive_postings": [
+            {
+              "bucket": 64,
+              "lexical_offset": 349149274,
+              "position_value": 1
+            },
+            {
+              "bucket": 64,
+              "lexical_offset": 349149274,
+              "position_value": 290
+            },
+            {
+              "bucket": 65,
+              "lexical_offset": 351571211,
+              "position_value": 1
+            },
+            {
+              "bucket": 70,
+              "lexical_offset": 355395379,
+              "position_value": 291
+            },
+            {
+              "bucket": 79,
+              "lexical_offset": 406403589,
+              "position_value": 1
+            },
+            {
+              "bucket": 79,
+              "lexical_offset": 406403589,
+              "position_value": 290
+            }
+          ],
+          "slot7_reference_count": 1,
+          "slot7_references": [
+            {
+              "record_ordinal": 665212,
+              "source_offset": 423680123,
+              "end_exclusive": 423680143,
+              "body_length": 13,
+              "body_hex": "c57fc9cd8fe32557a4e01859be",
+              "pad_hex": "00",
+              "trailer_u32be": 1297006,
+              "prefix_hex": "c57fc9",
+              "decoded_text": "zampillare",
+              "decoded_prefix_hex": "7a616d70696c6c617265",
+              "unknown_bytes_hex": "",
+              "byte_round_trip": true,
+              "query_comparison": "exact",
+              "first_read_relation": "contained"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

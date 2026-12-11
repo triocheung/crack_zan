@@ -1,0 +1,12 @@
+zampillare annotated all command counts: {'lh': 3, 'f': 35, '#z': 26, 'lh-': 3, 'ql': 7, 'le': 6, 'lt': 4, 'cf': 30, 'inl': 6, 'pfo': 1, 'fsnp': 16, 'pfu': 1, '#wi': 5, 'il': 5, 'pf': 4}
+zampillare annotated annotation arguments: [(('#wi', ('50',)), 5), (('#z', ('0',)), 3), (('#z', ('1',)), 2), (('#z', ('12',)), 4), (('#z', ('15',)), 1), (('#z', ('2',)), 2), (('#z', ('4',)), 2), (('#z', ('5',)), 2), (('#z', ('6',)), 6), (('#z', ('7',)), 2), (('#z', ('8',)), 2), (('lh', ('', '\x13zampilla�re')), 1), (('lh', ('1', 'Z_72_C00000002')), 1), (('lh', ('1', 'Z_72_V00000000')), 1), (('lt', ('RA_�zampilla�re�zampilla�re',)), 1), (('lt', ('Z_72_C00000001',)), 1), (('lt', ('Z_72_C00000002',)), 1), (('lt', ('Z_72_V00000000',)), 1)]
+casa annotated etymology all command counts: {'pf': 2, 'fsnp': 5, 'f': 4, 'pfo': 1, '#z': 2, 'cf': 3}
+casa annotated etymology annotation arguments: [(('#z', ('15',)), 1), (('#z', ('4',)), 1)]
+libro rendering all command counts: {'f': 202, 'lh-': 9, 'ql': 15, 'le': 14, 'cf': 151, 'inl': 12, 'pf': 50, 'pfo': 17, 'il': 11, 'fsnp': 58, 'lh': 8, 'img': 2}
+libro rendering annotation arguments: [(('lh', ('', 'LIBRO')), 1), (('lh', ('1', 'L_1649_A02000000')), 1), (('lh', ('1', 'L_1649_A03000000')), 1), (('lh', ('1', 'L_1649_A04000000')), 1), (('lh', ('1', 'L_1649_A05000000')), 1), (('lh', ('1', 'L_1649_A06000000')), 1), (('lh', ('1', 'L_1649_V00000000')), 2)]
+Shared observed annotation arguments: [('#z', '15'), ('#z', '4')]
+Exact removal verified for zampillare rendering and casa etymology.
+Embedded fonts (file offset, names, glyph count): [(624977412, ['Ifon100', 'ifon1_00'], 98), (625022998, ['Ifon200', 'ifon2_00'], 47), (625042700, ['Iacc100', 'iacc1_00'], 69), (625063606, ['Iacc200', 'iacc2_00'], 69), (625084448, ['Isymb01', 'isymb_01'], 20), (625096686, ['IGreco_00', 'IGreco_00_R'], 207)]
+libro anchors: ['L_1649_A02000000', 'L_1649_A03000000', 'L_1649_A04000000', 'L_1649_A05000000', 'L_1649_A06000000', 'L_1649_V00000000'] ordinal minus decimal identifier: 49013
+zampillare anchors: ['Z_72_C00000001', 'Z_72_C00000002', 'Z_72_V00000000'] ordinal minus decimal identifier: 101920
+casa anchor C_2353_A02010000, ordinal minus decimal identifier: 13337

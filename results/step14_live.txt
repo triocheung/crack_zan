@@ -1,0 +1,68 @@
+PID: 20440 
+Executable: E:\Users\jkerchek\Desktop\zing2008\zan.exe
+Working directory: E:\Users\jkerchek\Desktop\zing2008\
+Command line: "E:\Users\jkerchek\Desktop\zing2008\zan.exe" 
+Disk handle duplication unavailable: [WinError 5] Access is denied.
+Loaded module: E:\Users\jkerchek\Desktop\zing2008\zan.exe
+Loaded module: C:\Windows\SYSTEM32\ntdll.dll
+Loaded module: C:\Windows\System32\KERNEL32.DLL
+Loaded module: C:\Windows\System32\KERNELBASE.dll
+Loaded module: C:\Windows\SYSTEM32\apphelp.dll
+Loaded module: C:\Windows\System32\ADVAPI32.dll
+Loaded module: C:\Windows\System32\msvcrt.dll
+Loaded module: C:\Windows\System32\sechost.dll
+Loaded module: C:\Windows\System32\RPCRT4.dll
+Loaded module: C:\Windows\System32\bcrypt.dll
+Loaded module: C:\Windows\System32\comdlg32.dll
+Loaded module: C:\Windows\System32\combase.dll
+Loaded module: C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_c0dab36c38bfeda0\COMCTL32.dll
+Loaded module: C:\Windows\System32\GDI32.dll
+Loaded module: C:\Windows\System32\ucrtbase.dll
+Loaded module: C:\Windows\System32\win32u.dll
+Loaded module: C:\Windows\System32\gdi32full.dll
+Loaded module: C:\Windows\System32\shcore.dll
+Loaded module: C:\Windows\System32\msvcp_win.dll
+Loaded module: C:\Windows\System32\USER32.dll
+Loaded module: C:\Windows\System32\SHLWAPI.dll
+Loaded module: C:\Windows\System32\SHELL32.dll
+Loaded module: C:\Windows\System32\ole32.dll
+Loaded module: C:\Windows\SYSTEM32\WINMM.dll
+Loaded module: C:\Windows\SYSTEM32\WINSPOOL.DRV
+Loaded module: C:\Windows\System32\IMM32.DLL
+Loaded module: C:\Windows\system32\uxtheme.dll
+Loaded module: C:\Windows\SYSTEM32\windows.storage.dll
+Loaded module: C:\Windows\SYSTEM32\Wldp.dll
+Loaded module: C:\Windows\SYSTEM32\kernel.appcore.dll
+Loaded module: C:\Windows\System32\bcryptPrimitives.dll
+Loaded module: C:\Windows\System32\OLEAUT32.dll
+Loaded module: C:\Windows\System32\CFGMGR32.dll
+Loaded module: C:\Windows\System32\clbcatq.dll
+Loaded module: C:\Windows\System32\SspiCli.dll
+Loaded module: C:\Windows\System32\PROPSYS.dll
+Loaded module: C:\Windows\SYSTEM32\virtdisk.dll
+Loaded module: C:\Windows\SYSTEM32\FLTLIB.DLL
+Loaded module: C:\Windows\SYSTEM32\profapi.dll
+Loaded module: C:\Windows\System32\MSCTF.dll
+Loaded module: C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.7811_none_a8624fb886758446\comctl32.DLL
+Loaded module: C:\Windows\SYSTEM32\TextShaping.dll
+Loaded module: C:\Windows\SYSTEM32\textinputframework.dll
+Loaded module: C:\Windows\System32\CoreMessaging.dll
+Loaded module: C:\Windows\System32\CoreUIComponents.dll
+Loaded module: C:\Windows\System32\WS2_32.dll
+Loaded module: C:\Windows\SYSTEM32\ntmarta.dll
+Loaded module: C:\Windows\SYSTEM32\wintypes.dll
+Loaded module: C:\Windows\System32\uiautomationcore.dll
+Loaded module: C:\Windows\SYSTEM32\CRYPTBASE.DLL
+Loaded module: C:\Windows\System32\OLEACC.dll
+Loaded module: C:\Windows\SYSTEM32\wtsapi32.dll
+Loaded module: C:\Windows\SYSTEM32\WINSTA.dll
+Loaded module: C:\Windows\System32\dwmapi.dll
+Loaded module: C:\Windows\SYSTEM32\ntdll.dll
+Loaded module: C:\Windows\System32\wow64.dll
+Loaded module: C:\Windows\System32\wow64win.dll
+Loaded module: C:\Windows\System32\wow64cpu.dll
+Mapped DAT paths: ['\\Device\\HarddiskVolume3\\Windows\\Fonts\\StaticCache.dat']
+Cached 48-byte frame signatures (file, file offset, memory address): [('ZING2008.DAT', 447437121, 108195701), ('ZING2008.DAT', 447440360, 108198940), ('ZING2008.DAT', 447441906, 108200486)]
+Candidate memory bytes inspected: 36106240
+Libro window byte-for-byte match: True file offset: 447436800 memory address: 108195380 length: 32768
+Restart Manager query failed: [WinError 29] The system cannot write to the specified device.

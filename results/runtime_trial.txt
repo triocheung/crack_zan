@@ -1,0 +1,3 @@
+﻿Isolated executable launch without DAT: Python subprocess timed out after 8 seconds.
+Isolated executable launch with a byte-for-byte workspace DAT copy: desktop launch timed out and no dictionary window was returned.
+Validation against displayed entries was unavailable on this host.

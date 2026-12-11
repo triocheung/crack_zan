@@ -1,0 +1,28 @@
+{
+  "independent_references": true,
+  "passed": true,
+  "samples": [
+    {
+      "headword": "libro",
+      "reference_sha256": "29a4c3ae0c60f1be6c65970bae31865a06f925fbfba47331294d698a248db48e",
+      "annotation_removal_applied": false,
+      "exact_bytes": true,
+      "headword_check": true,
+      "fields_check": true,
+      "sense_sections_check": true,
+      "reference_text_check": true,
+      "passed": true
+    },
+    {
+      "headword": "zampillare",
+      "reference_sha256": "1fffd5a0d920f59ce5f400fabfdc265617268c26f051c16578db65255cd10595",
+      "annotation_removal_applied": true,
+      "exact_bytes": true,
+      "headword_check": true,
+      "fields_check": true,
+      "sense_sections_check": true,
+      "reference_text_check": true,
+      "passed": true
+    }
+  ]
+}

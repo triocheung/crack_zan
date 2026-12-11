@@ -1,0 +1,365 @@
+INFO  Using log config file: jar:file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (875 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @7b36aa0c (file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 31 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 106 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2890 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\step30_project\Windows (HeadlessAnalyzer)  
+INFO  Creating project: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\step30_project\Windows (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\step30_project\Windows (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///E:/Users/jkerchek/Desktop/zing2008/zing2008_analysis/.step30/zan-analysis.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\Windows\SysWOW64, C:\Program Files\Java\jdk-27.0.1.1\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Users\jkerchek\AppData\Local\fnm_multishells\1972_1796722845690, C:\Users\jkerchek\AppData\Local\fnm_multishells\25516_1796722845606, C:\Users\jkerchek\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell_8wekyb3d8bbwe, C:\Users\jkerchek\.codex\tmp\arg0-windows\codex-arg08bz9hM, C:\Users\jkerchek\.codex\packages\app-server-daemon\releases\0.174.0-x86_64-pc-windows-msvc\codex-path, C:\Users\jkerchek\.codex\tmp\arg0-windows\codex-arg0hsiJ2g, C:\Users\jkerchek\AppData\Roaming\fnm\node-versions\v26.14.0\installation\node_modules\@openai\codex\node_modules\@openai\codex-win32-x64\vendor\x86_64-pc-windows-msvc\codex-path, C:\Users\jkerchek\AppData\Local\fnm_multishells\15800_1796704178406, C:\Users\jkerchek\AppData\Local\fnm_multishells\12976_1796704178346, C:\Program Files\WindowsApps\Microsoft.PowerShell_7.7.0.0_x64__8wekyb3d8bbwe, C:\Program Files\Common Files\Oracle\Java\javapath, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files\Tailscale\, C:\Program Files\WSL\, C:\Users\jkerchek\AppData\Local\agy\bin, C:\Users\jkerchek\AppData\Local\Microsoft\WindowsApps, C:\Users\jkerchek\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\jkerchek\AppData\Local\Python\bin, C:\Users\jkerchek\AppData\Local\Kiro-Cli\, C:\Users\jkerchek\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Sysinternals.ProcessMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Users\jkerchek\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe] (ProgramLoader)  
+WARN  Invalid or missing function at 5bff1b7c (ExportDataDirectory)  
+INFO  TLS callbacks at 52083754 (TLSDirectory)  
+WARN  Invalid or missing function at 4d513020 (ExportDataDirectory)  
+INFO  TLS callbacks at 68f051d4 (TLSDirectory)  
+INFO  TLS callbacks at 6982dbf8 (TLSDirectory)  
+WARN  Invalid or missing function at 69d62474 (ExportDataDirectory)  
+WARN  Invalid or missing function at 69ebcaf8 (ExportDataDirectory)  
+INFO  TLS callbacks at 4cc821ac (TLSDirectory)  
+WARN  Invalid or missing function at 4ccd97e4 (ExportDataDirectory)  
+INFO  Additional info:
+Loading file:///E:/Users/jkerchek/Desktop/zing2008/zing2008_analysis/.step30/zan-analysis.exe?MD5=2ac049f84490ef72d33671a4a94a79cb...
+[zan-analysis.exe]: failed to create word at 0049f3c4: Conflicting data exists at address 0049f3b4 to 0049f3c4
+[zan-analysis.exe]: failed to create word at 0049f3d6: Conflicting data exists at address 0049f3c6 to 0049f3d6
+[zan-analysis.exe]: failed to create word at 0049f412: Conflicting data exists at address 0049f404 to 0049f412
+[zan-analysis.exe]: failed to create word at 0049f41c: Conflicting data exists at address 0049f414 to 0049f41c
+[zan-analysis.exe]: failed to create word at 0049f424: Conflicting data exists at address 0049f41e to 0049f424
+[zan-analysis.exe]: failed to create word at 0049f43c: Conflicting data exists at address 0049f426 to 0049f43c
+[zan-analysis.exe]: failed to create word at 0049f456: Conflicting data exists at address 0049f43e to 0049f456
+[zan-analysis.exe]: failed to create word at 0049f4ba: Conflicting data exists at address 0049f4a4 to 0049f4ba
+[zan-analysis.exe]: failed to create word at 0049f4ca: Conflicting data exists at address 0049f4bc to 0049f4ca
+[zan-analysis.exe]: failed to create word at 0049f4d8: Conflicting data exists at address 0049f4cc to 0049f4d8
+[zan-analysis.exe]: failed to create word at 0049f528: Conflicting data exists at address 0049f51c to 0049f528
+[zan-analysis.exe]: failed to create word at 0049f56a: Conflicting data exists at address 0049f55e to 0049f56a
+[zan-analysis.exe]: failed to create word at 0049f578: Conflicting data exists at address 0049f56c to 0049f578
+[zan-analysis.exe]: failed to create word at 0049f586: Conflicting data exists at address 0049f57a to 0049f586
+[zan-analysis.exe]: failed to create word at 0049f5b4: Conflicting data exists at address 0049f5a6 to 0049f5b4
+[zan-analysis.exe]: failed to create word at 0049f5c4: Conflicting data exists at address 0049f5b6 to 0049f5c4
+[zan-analysis.exe]: failed to create word at 0049f5d2: Conflicting data exists at address 0049f5c6 to 0049f5d2
+[zan-analysis.exe]: failed to create word at 0049f5e2: Conflicting data exists at address 0049f5d4 to 0049f5e2
+[zan-analysis.exe]: failed to create word at 0049f5f2: Conflicting data exists at address 0049f5e4 to 0049f5f2
+[zan-analysis.exe]: failed to create word at 0049f5fc: Conflicting data exists at address 0049f5f4 to 0049f5fc
+[zan-analysis.exe]: failed to create word at 0049f672: Conflicting data exists at address 0049f664 to 0049f672
+[zan-analysis.exe]: failed to create word at 0049f6a6: Conflicting data exists at address 0049f69a to 0049f6a6
+[zan-analysis.exe]: failed to create word at 0049f6b8: Conflicting data exists at address 0049f6a8 to 0049f6b8
+[zan-analysis.exe]: failed to create word at 0049f6c8: Conflicting data exists at address 0049f6ba to 0049f6c8
+[zan-analysis.exe]: failed to create word at 0049f6de: Conflicting data exists at address 0049f6d6 to 0049f6de
+[zan-analysis.exe]: failed to create word at 0049f704: Conflicting data exists at address 0049f6f4 to 0049f704
+[zan-analysis.exe]: failed to create word at 0049f71a: Conflicting data exists at address 0049f706 to 0049f71a
+[zan-analysis.exe]: failed to create word at 0049f736: Conflicting data exists at address 0049f71c to 0049f736
+[zan-analysis.exe]: failed to create word at 0049f740: Conflicting data exists at address 0049f738 to 0049f740
+[zan-analysis.exe]: failed to create word at 0049f77c: Conflicting data exists at address 0049f770 to 0049f77c
+[zan-analysis.exe]: failed to create word at 0049f7a2: Conflicting data exists at address 0049f796 to 0049f7a2
+[zan-analysis.exe]: failed to create word at 0049f7ac: Conflicting data exists at address 0049f7a4 to 0049f7ac
+[zan-analysis.exe]: failed to create word at 0049f7c4: Conflicting data exists at address 0049f7ba to 0049f7c4
+[zan-analysis.exe]: failed to create word at 0049f7da: Conflicting data exists at address 0049f7c6 to 0049f7da
+[zan-analysis.exe]: failed to create word at 0049f7f0: Conflicting data exists at address 0049f7dc to 0049f7f0
+[zan-analysis.exe]: failed to create word at 0049f840: Conflicting data exists at address 0049f834 to 0049f840
+[zan-analysis.exe]: failed to create word at 0049f85e: Conflicting data exists at address 0049f852 to 0049f85e
+[zan-analysis.exe]: failed to create word at 0049f878: Conflicting data exists at address 0049f86c to 0049f878
+[zan-analysis.exe]: failed to create word at 0049f88c: Conflicting data exists at address 0049f87a to 0049f88c
+[zan-analysis.exe]: failed to create word at 0049f896: Conflicting data exists at address 0049f88e to 0049f896
+[zan-analysis.exe]: failed to create word at 0049f8a8: Conflicting data exists at address 0049f898 to 0049f8a8
+[zan-analysis.exe]: failed to create word at 0049f8c8: Conflicting data exists at address 0049f8c0 to 0049f8c8
+[zan-analysis.exe]: failed to create word at 0049f8de: Conflicting data exists at address 0049f8ca to 0049f8de
+[zan-analysis.exe]: failed to create word at 0049f8f4: Conflicting data exists at address 0049f8e0 to 0049f8f4
+[zan-analysis.exe]: failed to create word at 0049f8fc: Conflicting data exists at address 0049f8f6 to 0049f8fc
+[zan-analysis.exe]: failed to create word at 0049f90a: Conflicting data exists at address 0049f8fe to 0049f90a
+[zan-analysis.exe]: failed to create word at 0049f936: Conflicting data exists at address 0049f92a to 0049f936
+[zan-analysis.exe]: failed to create word at 0049f944: Conflicting data exists at address 0049f938 to 0049f944
+[zan-analysis.exe]: failed to create word at 0049f94e: Conflicting data exists at address 0049f946 to 0049f94e
+[zan-analysis.exe]: failed to create word at 0049f962: Conflicting data exists at address 0049f950 to 0049f962
+[zan-analysis.exe]: failed to create word at 0049f976: Conflicting data exists at address 0049f964 to 0049f976
+[zan-analysis.exe]: failed to create word at 0049f992: Conflicting data exists at address 0049f984 to 0049f992
+[zan-analysis.exe]: failed to create word at 0049f9b6: Conflicting data exists at address 0049f9a6 to 0049f9b6
+[zan-analysis.exe]: failed to create word at 0049f9c0: Conflicting data exists at address 0049f9b8 to 0049f9c0
+[zan-analysis.exe]: failed to create word at 0049f9d2: Conflicting data exists at address 0049f9c2 to 0049f9d2
+[zan-analysis.exe]: failed to create word at 0049f9e6: Conflicting data exists at address 0049f9d4 to 0049f9e6
+[zan-analysis.exe]: failed to create word at 0049f9fa: Conflicting data exists at address 0049f9e8 to 0049f9fa
+[zan-analysis.exe]: failed to create word at 0049fa1e: Conflicting data exists at address 0049fa0a to 0049fa1e
+[zan-analysis.exe]: failed to create word at 0049fa5a: Conflicting data exists at address 0049fa4e to 0049fa5a
+[zan-analysis.exe]: failed to create word at 0049fa76: Conflicting data exists at address 0049fa6c to 0049fa76
+[zan-analysis.exe]: failed to create word at 0049fa84: Conflicting data exists at address 0049fa78 to 0049fa84
+[zan-analysis.exe]: failed to create word at 0049fa9e: Conflicting data exists at address 0049fa94 to 0049fa9e
+[zan-analysis.exe]: failed to create word at 0049fac0: Conflicting data exists at address 0049fab6 to 0049fac0
+[zan-analysis.exe]: failed to create word at 0049face: Conflicting data exists at address 0049fac2 to 0049face
+[zan-analysis.exe]: failed to create word at 0049fae4: Conflicting data exists at address 0049fad0 to 0049fae4
+[zan-analysis.exe]: failed to create word at 0049faf2: Conflicting data exists at address 0049fae6 to 0049faf2
+[zan-analysis.exe]: failed to create word at 0049fb02: Conflicting data exists at address 0049faf4 to 0049fb02
+[zan-analysis.exe]: failed to create word at 0049fb16: Conflicting data exists at address 0049fb0c to 0049fb16
+[zan-analysis.exe]: failed to create word at 0049fb48: Conflicting data exists at address 0049fb3a to 0049fb48
+[zan-analysis.exe]: failed to create word at 0049fb68: Conflicting data exists at address 0049fb58 to 0049fb68
+[zan-analysis.exe]: failed to create word at 0049fb84: Conflicting data exists at address 0049fb78 to 0049fb84
+[zan-analysis.exe]: failed to create word at 0049fb96: Conflicting data exists at address 0049fb86 to 0049fb96
+[zan-analysis.exe]: failed to create word at 0049fba8: Conflicting data exists at address 0049fb98 to 0049fba8
+[zan-analysis.exe]: failed to create word at 0049fbf4: Conflicting data exists at address 0049fbe4 to 0049fbf4
+[zan-analysis.exe]: failed to create word at 0049fc38: Conflicting data exists at address 0049fc28 to 0049fc38
+[zan-analysis.exe]: failed to create word at 0049fc4a: Conflicting data exists at address 0049fc3a to 0049fc4a
+[zan-analysis.exe]: failed to create word at 0049fc52: Conflicting data exists at address 0049fc4c to 0049fc52
+[zan-analysis.exe]: failed to create word at 0049fc60: Conflicting data exists at address 0049fc54 to 0049fc60
+[zan-analysis.exe]: failed to create word at 0049fc80: Conflicting data exists at address 0049fc72 to 0049fc80
+[zan-analysis.exe]: failed to create word at 0049fc90: Conflicting data exists at address 0049fc82 to 0049fc90
+[zan-analysis.exe]: failed to create word at 0049fcbc: Conflicting data exists at address 0049fcae to 0049fcbc
+[zan-analysis.exe]: failed to create word at 0049fcc8: Conflicting data exists at address 0049fcbe to 0049fcc8
+[zan-analysis.exe]: failed to create word at 0049fcfc: Conflicting data exists at address 0049fcee to 0049fcfc
+[zan-analysis.exe]: failed to create word at 0049fd1a: Conflicting data exists at address 0049fd12 to 0049fd1a
+[zan-analysis.exe]: failed to create word at 0049fd26: Conflicting data exists at address 0049fd1c to 0049fd26
+[zan-analysis.exe]: failed to create word at 0049fd34: Conflicting data exists at address 0049fd28 to 0049fd34
+[zan-analysis.exe]: failed to create word at 0049fd40: Conflicting data exists at address 0049fd36 to 0049fd40
+[zan-analysis.exe]: failed to create word at 0049fd52: Conflicting data exists at address 0049fd42 to 0049fd52
+[zan-analysis.exe]: failed to create word at 0049fd5a: Conflicting data exists at address 0049fd54 to 0049fd5a
+[zan-analysis.exe]: failed to create word at 0049fd88: Conflicting data exists at address 0049fd7e to 0049fd88
+[zan-analysis.exe]: failed to create word at 0049fd9a: Conflicting data exists at address 0049fd8a to 0049fd9a
+[zan-analysis.exe]: failed to create word at 0049fdc2: Conflicting data exists at address 0049fdb2 to 0049fdc2
+[zan-analysis.exe]: failed to create word at 0049fdd6: Conflicting data exists at address 0049fdc4 to 0049fdd6
+[zan-analysis.exe]: failed to create word at 0049fdde: Conflicting data exists at address 0049fdd8 to 0049fdde
+[zan-analysis.exe]: failed to create word at 0049fdee: Conflicting data exists at address 0049fde0 to 0049fdee
+[zan-analysis.exe]: failed to create word at 0049fe00: Conflicting data exists at address 0049fdf0 to 0049fe00
+[zan-analysis.exe]: failed to create word at 0049fe0e: Conflicting data exists at address 0049fe02 to 0049fe0e
+[zan-analysis.exe]: failed to create word at 0049fe3e: Conflicting data exists at address 0049fe36 to 0049fe3e
+[zan-analysis.exe]: failed to create word at 0049fe46: Conflicting data exists at address 0049fe40 to 0049fe46
+[zan-analysis.exe]: failed to create word at 0049fe54: Conflicting data exists at address 0049fe48 to 0049fe54
+[zan-analysis.exe]: failed to create word at 0049fe68: Conflicting data exists at address 0049fe56 to 0049fe68
+[zan-analysis.exe]: failed to create word at 0049fe8c: Conflicting data exists at address 0049fe84 to 0049fe8c
+[zan-analysis.exe]: failed to create word at 0049fea2: Conflicting data exists at address 0049fe9c to 0049fea2
+[zan-analysis.exe]: failed to create word at 0049feb0: Conflicting data exists at address 0049fea4 to 0049feb0
+[zan-analysis.exe]: failed to create word at 0049febc: Conflicting data exists at address 0049feb2 to 0049febc
+[zan-analysis.exe]: failed to create word at 0049fee4: Conflicting data exists at address 0049fed6 to 0049fee4
+[zan-analysis.exe]: failed to create word at 0049feee: Conflicting data exists at address 0049fee6 to 0049feee
+[zan-analysis.exe]: failed to create word at 0049ff00: Conflicting data exists at address 0049fef0 to 0049ff00
+[zan-analysis.exe]: failed to create word at 0049ff0c: Conflicting data exists at address 0049ff02 to 0049ff0c
+[zan-analysis.exe]: failed to create word at 0049ff36: Conflicting data exists at address 0049ff2a to 0049ff36
+[zan-analysis.exe]: failed to create word at 0049ff6a: Conflicting data exists at address 0049ff62 to 0049ff6a
+[zan-analysis.exe]: failed to create word at 0049ffb0: Conflicting data exists at address 0049ffa6 to 0049ffb0
+[zan-analysis.exe]: failed to create word at 0049fffc: Conflicting data exists at address 0049ffec to 0049fffc
+[zan-analysis.exe]: failed to create word at 004a000c: Conflicting data exists at address 0049fffe to 004a000c
+[zan-analysis.exe]: failed to create word at 004a001a: Conflicting data exists at address 004a000e to 004a001a
+[zan-analysis.exe]: failed to create word at 004a002c: Conflicting data exists at address 004a001c to 004a002c
+[zan-analysis.exe]: failed to create word at 004a003c: Conflicting data exists at address 004a002e to 004a003c
+[zan-analysis.exe]: failed to create word at 004a0058: Conflicting data exists at address 004a003e to 004a0058
+[zan-analysis.exe]: failed to create word at 004a006e: Conflicting data exists at address 004a005a to 004a006e
+[zan-analysis.exe]: failed to create word at 004a007e: Conflicting data exists at address 004a0070 to 004a007e
+[zan-analysis.exe]: failed to create word at 004a008a: Conflicting data exists at address 004a0080 to 004a008a
+[zan-analysis.exe]: failed to create word at 004a00bc: Conflicting data exists at address 004a00aa to 004a00bc
+[zan-analysis.exe]: failed to create word at 004a00d0: Conflicting data exists at address 004a00be to 004a00d0
+[zan-analysis.exe]: failed to create word at 004a00ee: Conflicting data exists at address 004a00e6 to 004a00ee
+[zan-analysis.exe]: failed to create word at 004a0114: Conflicting data exists at address 004a0106 to 004a0114
+[zan-analysis.exe]: failed to create word at 004a0128: Conflicting data exists at address 004a0116 to 004a0128
+[zan-analysis.exe]: failed to create word at 004a0132: Conflicting data exists at address 004a012a to 004a0132
+[zan-analysis.exe]: failed to create word at 004a0156: Conflicting data exists at address 004a0146 to 004a0156
+[zan-analysis.exe]: failed to create word at 004a0176: Conflicting data exists at address 004a016a to 004a0176
+[zan-analysis.exe]: failed to create word at 004a0190: Conflicting data exists at address 004a0186 to 004a0190
+[zan-analysis.exe]: failed to create word at 004a019a: Conflicting data exists at address 004a0192 to 004a019a
+[zan-analysis.exe]: failed to create word at 004a01aa: Conflicting data exists at address 004a019c to 004a01aa
+[zan-analysis.exe]: failed to create word at 004a01ec: Conflicting data exists at address 004a01da to 004a01ec
+[zan-analysis.exe]: failed to create word at 004a0208: Conflicting data exists at address 004a01ee to 004a0208
+[zan-analysis.exe]: failed to create word at 004a0228: Conflicting data exists at address 004a021c to 004a0228
+[zan-analysis.exe]: failed to create word at 004a0236: Conflicting data exists at address 004a022a to 004a0236
+[zan-analysis.exe]: failed to create word at 004a025a: Conflicting data exists at address 004a024a to 004a025a
+[zan-analysis.exe]: failed to create word at 004a027a: Conflicting data exists at address 004a026a to 004a027a
+[zan-analysis.exe]: failed to create word at 004a028c: Conflicting data exists at address 004a027c to 004a028c
+[zan-analysis.exe]: failed to create word at 004a02b2: Conflicting data exists at address 004a029e to 004a02b2
+[zan-analysis.exe]: failed to create word at 004a02dc: Conflicting data exists at address 004a02cc to 004a02dc
+[zan-analysis.exe]: failed to create word at 004a02fc: Conflicting data exists at address 004a02f0 to 004a02fc
+[zan-analysis.exe]: failed to create word at 004a032c: Conflicting data exists at address 004a031e to 004a032c
+[zan-analysis.exe]: failed to create word at 004a035a: Conflicting data exists at address 004a0340 to 004a035a
+[zan-analysis.exe]: failed to create word at 004a0396: Conflicting data exists at address 004a0386 to 004a0396
+[zan-analysis.exe]: failed to create word at 004a03b6: Conflicting data exists at address 004a03a6 to 004a03b6
+[zan-analysis.exe]: failed to create word at 004a03e0: Conflicting data exists at address 004a03d4 to 004a03e0
+[zan-analysis.exe]: failed to create word at 004a03ee: Conflicting data exists at address 004a03e2 to 004a03ee
+[zan-analysis.exe]: failed to create word at 004a03fc: Conflicting data exists at address 004a03f0 to 004a03fc
+[zan-analysis.exe]: failed to create word at 004a0410: Conflicting data exists at address 004a0408 to 004a0410
+[zan-analysis.exe]: failed to create word at 004a043c: Conflicting data exists at address 004a042e to 004a043c
+[zan-analysis.exe]: failed to create word at 004a0466: Conflicting data exists at address 004a0458 to 004a0466
+[zan-analysis.exe]: failed to create word at 004a04ac: Conflicting data exists at address 004a049e to 004a04ac
+[zan-analysis.exe]: failed to create word at 004a04c6: Conflicting data exists at address 004a04be to 004a04c6
+[zan-analysis.exe]: failed to create word at 004a04e6: Conflicting data exists at address 004a04de to 004a04e6
+[zan-analysis.exe]: failed to create word at 004a0516: Conflicting data exists at address 004a0508 to 004a0516
+[zan-analysis.exe]: failed to create word at 004a0526: Conflicting data exists at address 004a0518 to 004a0526
+[zan-analysis.exe]: failed to create word at 004a054a: Conflicting data exists at address 004a0538 to 004a054a
+[zan-analysis.exe]: failed to create word at 004a0584: Conflicting data exists at address 004a056e to 004a0584
+[zan-analysis.exe]: failed to create word at 004a0598: Conflicting data exists at address 004a0586 to 004a0598
+[zan-analysis.exe]: failed to create word at 004a05b6: Conflicting data exists at address 004a05ac to 004a05b6
+[zan-analysis.exe]: failed to create word at 004a05c4: Conflicting data exists at address 004a05b8 to 004a05c4
+[zan-analysis.exe]: failed to create word at 004a05d4: Conflicting data exists at address 004a05c6 to 004a05d4
+[zan-analysis.exe]: failed to create word at 004a05e2: Conflicting data exists at address 004a05d6 to 004a05e2
+[zan-analysis.exe]: failed to create word at 004a05f8: Conflicting data exists at address 004a05e4 to 004a05f8
+[zan-analysis.exe]: failed to create word at 004a0608: Conflicting data exists at address 004a05fa to 004a0608
+[zan-analysis.exe]: failed to create word at 004a0618: Conflicting data exists at address 004a060a to 004a0618
+[zan-analysis.exe]: failed to create word at 004a062a: Conflicting data exists at address 004a061a to 004a062a
+[zan-analysis.exe]: failed to create word at 004a0652: Conflicting data exists at address 004a0648 to 004a0652
+[zan-analysis.exe]: failed to create word at 004a065c: Conflicting data exists at address 004a0654 to 004a065c
+[zan-analysis.exe]: failed to create word at 004a0684: Conflicting data exists at address 004a067c to 004a0684
+[zan-analysis.exe]: failed to create word at 004a0696: Conflicting data exists at address 004a0686 to 004a0696
+[zan-analysis.exe]: failed to create word at 004a06fe: Conflicting data exists at address 004a06f2 to 004a06fe
+[zan-analysis.exe]: failed to create word at 004a0718: Conflicting data exists at address 004a0710 to 004a0718
+[zan-analysis.exe]: failed to create word at 004a0724: Conflicting data exists at address 004a071a to 004a0724
+[zan-analysis.exe]: failed to create word at 004a073a: Conflicting data exists at address 004a0732 to 004a073a
+[zan-analysis.exe]: failed to create word at 004a076c: Conflicting data exists at address 004a0762 to 004a076c
+[zan-analysis.exe]: failed to create word at 004a078e: Conflicting data exists at address 004a077e to 004a078e
+[zan-analysis.exe]: failed to create word at 004a079c: Conflicting data exists at address 004a0790 to 004a079c
+[zan-analysis.exe]: failed to create word at 004a07a8: Conflicting data exists at address 004a079e to 004a07a8
+[zan-analysis.exe]: failed to create word at 004a07b8: Conflicting data exists at address 004a07aa to 004a07b8
+[zan-analysis.exe]: failed to create word at 004a07f2: Conflicting data exists at address 004a07e8 to 004a07f2
+[zan-analysis.exe]: failed to create word at 004a082a: Conflicting data exists at address 004a081c to 004a082a
+[zan-analysis.exe]: failed to create word at 004a083c: Conflicting data exists at address 004a082c to 004a083c
+[zan-analysis.exe]: failed to create word at 004a084c: Conflicting data exists at address 004a083e to 004a084c
+[zan-analysis.exe]: failed to create word at 004a08a0: Conflicting data exists at address 004a0890 to 004a08a0
+[zan-analysis.exe]: failed to create word at 004a08ae: Conflicting data exists at address 004a08a2 to 004a08ae
+[zan-analysis.exe]: failed to create word at 004a08c0: Conflicting data exists at address 004a08b0 to 004a08c0
+[zan-analysis.exe]: failed to create word at 004a08e0: Conflicting data exists at address 004a08d4 to 004a08e0
+[zan-analysis.exe]: failed to create word at 004a0906: Conflicting data exists at address 004a08fa to 004a0906
+[zan-analysis.exe]: failed to create word at 004a0912: Conflicting data exists at address 004a0908 to 004a0912
+[zan-analysis.exe]: failed to create word at 004a0922: Conflicting data exists at address 004a0914 to 004a0922
+[zan-analysis.exe]: failed to create word at 004a0956: Conflicting data exists at address 004a0948 to 004a0956
+[zan-analysis.exe]: failed to create word at 004a0962: Conflicting data exists at address 004a0958 to 004a0962
+[zan-analysis.exe]: failed to create word at 004a096e: Conflicting data exists at address 004a0964 to 004a096e
+[zan-analysis.exe]: failed to create word at 004a097e: Conflicting data exists at address 004a0970 to 004a097e
+[zan-analysis.exe]: failed to create word at 004a0996: Conflicting data exists at address 004a098e to 004a0996
+[zan-analysis.exe]: failed to create word at 004a09b0: Conflicting data exists at address 004a09a4 to 004a09b0
+[zan-analysis.exe]: failed to create word at 004a09ba: Conflicting data exists at address 004a09b2 to 004a09ba
+[zan-analysis.exe]: failed to create word at 004a09c4: Conflicting data exists at address 004a09bc to 004a09c4
+[zan-analysis.exe]: failed to create word at 004a09e4: Conflicting data exists at address 004a09d8 to 004a09e4
+[zan-analysis.exe]: failed to create word at 004a0a04: Conflicting data exists at address 004a09f6 to 004a0a04
+[zan-analysis.exe]: failed to create word at 004a0a14: Conflicting data exists at address 004a0a06 to 004a0a14
+[zan-analysis.exe]: failed to create word at 004a0a3a: Conflicting data exists at address 004a0a32 to 004a0a3a
+[zan-analysis.exe]: failed to create word at 004a0a48: Conflicting data exists at address 004a0a3c to 004a0a48
+[zan-analysis.exe]: failed to create word at 004a0a74: Conflicting data exists at address 004a0a68 to 004a0a74
+------------------------------------------------
+
+Searching 27 paths for library ADVAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/advapi32.dll?MD5=2d60e25b6254163544baa3f6f5864886...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library COMCTL32.DLL...
+Loading file:///C:/Windows/SysWOW64/comctl32.dll?MD5=c2e7629502fe19e0dae65293dbccfda7...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library COMDLG32.DLL...
+Loading file:///C:/Windows/SysWOW64/comdlg32.dll?MD5=076e7f936c9a9e265e5ca14dc7643abc...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comdlg32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library GDI32.DLL...
+Loading file:///C:/Windows/SysWOW64/gdi32.dll?MD5=558eeecfc3df1c34f7443d16af331145...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library KERNEL32.DLL...
+Loading file:///C:/Windows/SysWOW64/kernel32.dll?MD5=c7f729dae9402c68dc4d9a8797a4cb4e...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library OLE32.DLL...
+Loading file:///C:/Windows/SysWOW64/ole32.dll?MD5=31c9bc311d617f16e6e69150345abc22...
+[ole32.dll]: failed to create WEVTResource at 68fc6218: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library SHELL32.DLL...
+Loading file:///C:/Windows/SysWOW64/shell32.dll?MD5=0395db35a28dcf02f801d99b08723007...
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library USER32.DLL...
+Loading file:///C:/Windows/SysWOW64/user32.dll?MD5=4f77dddb80bdf2616e79c27fcc2d357a...
+[user32.dll]: failed to create WEVTResource at 69edda70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library WINMM.DLL...
+Loading file:///C:/Windows/SysWOW64/winmm.dll?MD5=cd17feff84b207001e3c3f4020bd33a5...
+[winmm.dll]: failed to create WEVTResource at 4f0a1310: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 27 paths for library WINSPOOL.DRV...
+Loading file:///C:/Windows/SysWOW64/winspool.drv?MD5=be155c75753b11cb5dbaee9e727427af...
+[winspool.drv]: failed to create WEVTResource at 4cce14b8: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winspool.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comdlg32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\user32.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Applying C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winspool.exports
+Linking the External Programs of 'zan-analysis.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Step30Windows.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts\Step30Windows.java (HeadlessAnalyzer)  
+INFO  Step30.java> TARGET 00470fef block=.text(00401000 - 00495fff) function=FUN_00470f5e instruction=TEST EAX,EAX (GhidraScript)  
+INFO  Step30.java> BODY [[00470f5e, 00471001] [0047108a, 00471140] [00471155, 00471198] [004711aa, 004711dd]] callers=[] callees=[] (GhidraScript)  
+INFO  Step30.java> PREVIOUS 00470fed CALL EAX (GhidraScript)  
+INFO  Step30.java> TARGET 03b70074 block=g-max(00e30000 - 03f80fff) function=null instruction=null (GhidraScript)  
+INFO  /zan-analysis.exe: file created (jkerchek) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /zan-analysis.exe (Windows:/zan-analysis.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

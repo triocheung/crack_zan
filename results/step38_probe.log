@@ -1,0 +1,299 @@
+﻿{
+  "step": 38,
+  "scope": "Slot 7 lexical encoding candidates and bounded negative controls",
+  "source": {
+    "path": "E:\\Users\\jkerchek\\Desktop\\zing2008\\ZING2008.DAT",
+    "sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962"
+  },
+  "inputs": {
+    "lemma_anchors": 254,
+    "watched_content_targets": 278,
+    "slot7_record_total": 728892,
+    "slot2_mask_count": 16
+  },
+  "candidate_summary": {
+    "length_rule": "slot7_body_bytes == cp1252_lemma_key_bytes + 2",
+    "distinct_candidate_pairs": 173,
+    "distinct_slot7_records": 173,
+    "keys_with_multiple_candidate_records": 9,
+    "association_warning": "Length and target agreement do not independently verify the body plaintext."
+  },
+  "encoding_tests": {
+    "offset_0_identity": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      },
+      "exact_slot2_mask_matches": 0
+    },
+    "offset_0_reversed": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      },
+      "exact_slot2_mask_matches": 0
+    },
+    "offset_2_identity": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      },
+      "exact_slot2_mask_matches": 0
+    },
+    "offset_2_reversed": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      },
+      "exact_slot2_mask_matches": 0
+    },
+    "adjusted_previous_plaintext": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "adjusted_next_plaintext": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "adjusted_previous_ciphertext": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "adjusted_next_ciphertext": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "identity_prefix_2": {
+      "values": 173,
+      "unique": 167,
+      "reuse_excess": 6,
+      "multiplicity_histogram": {
+        "1": 161,
+        "2": 6
+      }
+    },
+    "identity_suffix_2": {
+      "values": 173,
+      "unique": 172,
+      "reuse_excess": 1,
+      "multiplicity_histogram": {
+        "1": 171,
+        "2": 1
+      }
+    },
+    "identity_prefix_3": {
+      "values": 173,
+      "unique": 172,
+      "reuse_excess": 1,
+      "multiplicity_histogram": {
+        "1": 171,
+        "2": 1
+      }
+    },
+    "identity_suffix_3": {
+      "values": 173,
+      "unique": 172,
+      "reuse_excess": 1,
+      "multiplicity_histogram": {
+        "1": 171,
+        "2": 1
+      }
+    },
+    "identity_prefix_4": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "identity_suffix_4": {
+      "values": 173,
+      "unique": 173,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 173
+      }
+    },
+    "identity_prefix_6": {
+      "values": 167,
+      "unique": 167,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 167
+      }
+    },
+    "identity_suffix_6": {
+      "values": 167,
+      "unique": 167,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 167
+      }
+    },
+    "identity_prefix_8": {
+      "values": 144,
+      "unique": 144,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 144
+      }
+    },
+    "identity_suffix_8": {
+      "values": 144,
+      "unique": 144,
+      "reuse_excess": 0,
+      "multiplicity_histogram": {
+        "1": 144
+      }
+    }
+  },
+  "crc16_tests": {
+    "ccitt_false": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    },
+    "xmodem": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    },
+    "x25": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    },
+    "kermit": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    },
+    "modbus": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    },
+    "arc": {
+      "prefix": 0,
+      "suffix": 0,
+      "prefix_byte_swapped": 0,
+      "suffix_byte_swapped": 0
+    }
+  },
+  "slot6_pairs": {
+    "pairs": 201,
+    "identical_bodies": 9,
+    "unique_full_pairwise_xor": 183,
+    "unique_first_xor_byte": 88,
+    "first_bytes_with_multiple_full_streams": {
+      "00": 7,
+      "07": 3,
+      "0e": 2,
+      "10": 2,
+      "19": 2,
+      "1c": 2,
+      "29": 3,
+      "2c": 2,
+      "2f": 3,
+      "38": 2,
+      "3e": 2,
+      "43": 4,
+      "48": 2,
+      "4a": 3,
+      "4b": 3,
+      "4f": 3,
+      "51": 2,
+      "58": 3,
+      "5c": 3,
+      "5f": 2,
+      "62": 2,
+      "64": 2,
+      "6b": 2,
+      "6e": 2,
+      "73": 2,
+      "77": 2,
+      "7e": 3,
+      "85": 2,
+      "88": 5,
+      "89": 2,
+      "8e": 2,
+      "96": 2,
+      "a4": 2,
+      "ad": 2,
+      "af": 2,
+      "b5": 2,
+      "b6": 4,
+      "b8": 3,
+      "bb": 5,
+      "bf": 2,
+      "ca": 3,
+      "cd": 2,
+      "d1": 4,
+      "da": 2,
+      "dc": 2,
+      "dd": 7,
+      "e2": 2,
+      "e7": 3,
+      "ec": 2,
+      "ee": 3,
+      "f7": 4,
+      "f9": 5,
+      "fb": 2,
+      "fe": 3
+    },
+    "interpretation_limit": "The linked sparse and dense bodies have equal lengths but are not independently verified to represent the same plaintext; pairwise XOR is not a proven pad difference."
+  },
+  "zampillare_holdout": {
+    "content_ordinal": 101992,
+    "key": "zampillare",
+    "candidate_records": [
+      {
+        "lemma_key": "zampillare",
+        "lemma_key_hex": "7a616d70696c6c617265",
+        "lexical_offset": null,
+        "record_ordinal": 87431,
+        "source_offset": 410503467,
+        "content_ordinal": 101992,
+        "content_offset": 470247094,
+        "body_length": 12,
+        "body_hex": "854cf7da9ee73952a9260b4e",
+        "prefix_two_bytes_hex": "854c",
+        "suffix_two_bytes_hex": "0b4e",
+        "pad_key_at_0_hex": "ff2d9aaaf78b5533db43",
+        "pad_key_at_2_hex": "8dbbf397503ec547792b"
+      }
+    ],
+    "exact_slot2_mask_matches": 0
+  },
+  "conclusion": "The candidate associations and two-byte length surplus are reproducible, but no Slot 7 plaintext decoder is validated. Reuse of the 16 Slot 2 masks and the tested static/chained pad projections are rejected for this candidate set."
+}

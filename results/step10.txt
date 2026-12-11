@@ -1,0 +1,6 @@
+test word 73 {'key': 'casa', 'key_hex': '63617361', 'tag': 0, 'record_offset': 355814281, 'text_offset': 355814287, 'section_relative_reference': 11008806, 'referenced_offset': 355805555}
+test word 79 {'key': 'stracciassero', 'key_hex': '7374726163636961737365726f', 'tag': 0, 'record_offset': 406456317, 'text_offset': 406456323, 'section_relative_reference': 60336040, 'referenced_offset': 405132789}
+test word 79 {'key': 'zampillino', 'key_hex': '7a616d70696c6c696e6f', 'tag': 0, 'record_offset': 406456707, 'text_offset': 406456713, 'section_relative_reference': 61607605, 'referenced_offset': 406404354}
+nonempty slots: 20
+parsed slots: 20 key counts: Counter({255: 10, 253: 2, 1: 2, 9: 1, 58: 1, 33: 1, 65: 1, 82: 1, 250: 1})
+total keys: 3555

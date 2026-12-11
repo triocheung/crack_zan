@@ -1,0 +1,218 @@
+{
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "baseline": {
+    "supplemental": {
+      "complete_printable": 101674,
+      "partial": 20893
+    },
+    "primary": {
+      "complete_byte_covered": 5364,
+      "fully_printable": 5298,
+      "partial": 134527
+    }
+  },
+  "experimental_totals": {
+    "supplemental_complete_printable": 101736,
+    "supplemental_complete_byte_covered": 101736,
+    "primary_complete_byte_covered": 8995,
+    "primary_fully_printable": 8921,
+    "primary_partial": 130896
+  },
+  "by_family_primary": {
+    "18411a": {
+      "baseline_complete_byte_covered": 196,
+      "baseline_printable": 194,
+      "experimental_complete_byte_covered": 196,
+      "experimental_printable": 194
+    },
+    "c57fc9": {
+      "baseline_complete_byte_covered": 204,
+      "baseline_printable": 203,
+      "experimental_complete_byte_covered": 204,
+      "experimental_printable": 203
+    },
+    "6855b7": {
+      "baseline_complete_byte_covered": 306,
+      "baseline_printable": 302,
+      "experimental_complete_byte_covered": 306,
+      "experimental_printable": 302
+    },
+    "0fffe8": {
+      "baseline_complete_byte_covered": 349,
+      "baseline_printable": 343,
+      "experimental_complete_byte_covered": 349,
+      "experimental_printable": 343
+    },
+    "8ae10a": {
+      "baseline_complete_byte_covered": 320,
+      "baseline_printable": 318,
+      "experimental_complete_byte_covered": 320,
+      "experimental_printable": 318
+    },
+    "e1b405": {
+      "baseline_complete_byte_covered": 362,
+      "baseline_printable": 357,
+      "experimental_complete_byte_covered": 362,
+      "experimental_printable": 357
+    },
+    "47ad81": {
+      "baseline_complete_byte_covered": 542,
+      "baseline_printable": 534,
+      "experimental_complete_byte_covered": 542,
+      "experimental_printable": 534
+    },
+    "2315ad": {
+      "baseline_complete_byte_covered": 348,
+      "baseline_printable": 342,
+      "experimental_complete_byte_covered": 348,
+      "experimental_printable": 342
+    },
+    "57c451": {
+      "baseline_complete_byte_covered": 304,
+      "baseline_printable": 301,
+      "experimental_complete_byte_covered": 304,
+      "experimental_printable": 301
+    },
+    "16d8d7": {
+      "baseline_complete_byte_covered": 189,
+      "baseline_printable": 187,
+      "experimental_complete_byte_covered": 189,
+      "experimental_printable": 187
+    },
+    "b4d614": {
+      "baseline_complete_byte_covered": 66,
+      "baseline_printable": 66,
+      "experimental_complete_byte_covered": 66,
+      "experimental_printable": 66
+    },
+    "e85ba4": {
+      "baseline_complete_byte_covered": 516,
+      "baseline_printable": 508,
+      "experimental_complete_byte_covered": 516,
+      "experimental_printable": 508
+    },
+    "7e3ebf": {
+      "baseline_complete_byte_covered": 193,
+      "baseline_printable": 192,
+      "experimental_complete_byte_covered": 193,
+      "experimental_printable": 192
+    },
+    "5074e6": {
+      "baseline_complete_byte_covered": 883,
+      "baseline_printable": 875,
+      "experimental_complete_byte_covered": 4514,
+      "experimental_printable": 4498
+    },
+    "abc0fa": {
+      "baseline_complete_byte_covered": 66,
+      "baseline_printable": 66,
+      "experimental_complete_byte_covered": 66,
+      "experimental_printable": 66
+    },
+    "96ccd0": {
+      "baseline_complete_byte_covered": 520,
+      "baseline_printable": 510,
+      "experimental_complete_byte_covered": 520,
+      "experimental_printable": 510
+    }
+  },
+  "by_family_supplemental": {
+    "0fffe8": {
+      "baseline_complete_printable": 6850,
+      "baseline_complete_byte_covered": 6850,
+      "experimental_complete_printable": 6850,
+      "experimental_complete_byte_covered": 6850
+    },
+    "16d8d7": {
+      "baseline_complete_printable": 5808,
+      "baseline_complete_byte_covered": 5808,
+      "experimental_complete_printable": 5808,
+      "experimental_complete_byte_covered": 5808
+    },
+    "18411a": {
+      "baseline_complete_printable": 5853,
+      "baseline_complete_byte_covered": 5853,
+      "experimental_complete_printable": 5853,
+      "experimental_complete_byte_covered": 5853
+    },
+    "2315ad": {
+      "baseline_complete_printable": 7053,
+      "baseline_complete_byte_covered": 7053,
+      "experimental_complete_printable": 7053,
+      "experimental_complete_byte_covered": 7053
+    },
+    "47ad81": {
+      "baseline_complete_printable": 7474,
+      "baseline_complete_byte_covered": 7474,
+      "experimental_complete_printable": 7474,
+      "experimental_complete_byte_covered": 7474
+    },
+    "5074e6": {
+      "baseline_complete_printable": 7799,
+      "baseline_complete_byte_covered": 7799,
+      "experimental_complete_printable": 7861,
+      "experimental_complete_byte_covered": 7861
+    },
+    "57c451": {
+      "baseline_complete_printable": 6941,
+      "baseline_complete_byte_covered": 6941,
+      "experimental_complete_printable": 6941,
+      "experimental_complete_byte_covered": 6941
+    },
+    "6855b7": {
+      "baseline_complete_printable": 6404,
+      "baseline_complete_byte_covered": 6404,
+      "experimental_complete_printable": 6404,
+      "experimental_complete_byte_covered": 6404
+    },
+    "7e3ebf": {
+      "baseline_complete_printable": 5872,
+      "baseline_complete_byte_covered": 5872,
+      "experimental_complete_printable": 5872,
+      "experimental_complete_byte_covered": 5872
+    },
+    "8ae10a": {
+      "baseline_complete_printable": 6873,
+      "baseline_complete_byte_covered": 6873,
+      "experimental_complete_printable": 6873,
+      "experimental_complete_byte_covered": 6873
+    },
+    "96ccd0": {
+      "baseline_complete_printable": 7288,
+      "baseline_complete_byte_covered": 7288,
+      "experimental_complete_printable": 7288,
+      "experimental_complete_byte_covered": 7288
+    },
+    "abc0fa": {
+      "baseline_complete_printable": 3616,
+      "baseline_complete_byte_covered": 3616,
+      "experimental_complete_printable": 3616,
+      "experimental_complete_byte_covered": 3616
+    },
+    "b4d614": {
+      "baseline_complete_printable": 3669,
+      "baseline_complete_byte_covered": 3669,
+      "experimental_complete_printable": 3669,
+      "experimental_complete_byte_covered": 3669
+    },
+    "c57fc9": {
+      "baseline_complete_printable": 5822,
+      "baseline_complete_byte_covered": 5822,
+      "experimental_complete_printable": 5822,
+      "experimental_complete_byte_covered": 5822
+    },
+    "e1b405": {
+      "baseline_complete_printable": 6893,
+      "baseline_complete_byte_covered": 6893,
+      "experimental_complete_printable": 6893,
+      "experimental_complete_byte_covered": 6893
+    },
+    "e85ba4": {
+      "baseline_complete_printable": 7459,
+      "baseline_complete_byte_covered": 7459,
+      "experimental_complete_printable": 7459,
+      "experimental_complete_byte_covered": 7459
+    }
+  },
+  "production_masks_modified": false
+}

@@ -1,0 +1,561 @@
+{
+  "step": "38 supplemental",
+  "source": {
+    "path": "E:\\Users\\jkerchek\\Desktop\\zing2008\\ZING2008.DAT",
+    "sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962"
+  },
+  "target_class_counts": {
+    "referenced primary frame": 431352,
+    "other nonnegative frame": 174973,
+    "supplemental frame": 122567
+  },
+  "distinct_targets_by_class": {
+    "referenced primary frame": 106148,
+    "other nonnegative frame": 164846,
+    "supplemental frame": 122567
+  },
+  "supplemental_slot7_records": {
+    "count": 122567,
+    "record_ordinal_range_inclusive": [
+      543288,
+      665854
+    ],
+    "distinct_content_targets": 122567,
+    "distinct_primary_parents": 96794,
+    "targets_strictly_increasing": true,
+    "first_five_record_target_pairs": [
+      [
+        543288,
+        1018668
+      ],
+      [
+        543289,
+        1018670
+      ],
+      [
+        543290,
+        1018672
+      ],
+      [
+        543291,
+        1018674
+      ],
+      [
+        543292,
+        1018676
+      ]
+    ],
+    "last_record_target_pair": [
+      665854,
+      1298458
+    ],
+    "parent_fanout_histogram": {
+      "1": 79359,
+      "2": 13239,
+      "3": 2438,
+      "4": 775,
+      "5": 369,
+      "6": 271,
+      "7": 153,
+      "8": 88,
+      "9": 40,
+      "10": 26,
+      "11": 14,
+      "12": 8,
+      "13": 6,
+      "14": 5,
+      "15": 2,
+      "22": 1
+    },
+    "marker_relation_counts": {
+      "opposite": 92595,
+      "other": 29972
+    },
+    "common_parent_supplement_marker_pairs": [
+      {
+        "parent": 17,
+        "supplement": -17,
+        "count": 12086
+      },
+      {
+        "parent": 18,
+        "supplement": -18,
+        "count": 11994
+      },
+      {
+        "parent": 19,
+        "supplement": -19,
+        "count": 10576
+      },
+      {
+        "parent": 16,
+        "supplement": -16,
+        "count": 9627
+      },
+      {
+        "parent": 20,
+        "supplement": -20,
+        "count": 7749
+      },
+      {
+        "parent": 15,
+        "supplement": -15,
+        "count": 7478
+      },
+      {
+        "parent": 21,
+        "supplement": -21,
+        "count": 5038
+      },
+      {
+        "parent": 14,
+        "supplement": -14,
+        "count": 4311
+      },
+      {
+        "parent": 22,
+        "supplement": -22,
+        "count": 2980
+      },
+      {
+        "parent": 13,
+        "supplement": -13,
+        "count": 2319
+      },
+      {
+        "parent": 30,
+        "supplement": -30,
+        "count": 1859
+      },
+      {
+        "parent": 29,
+        "supplement": -29,
+        "count": 1735
+      },
+      {
+        "parent": 31,
+        "supplement": -31,
+        "count": 1646
+      },
+      {
+        "parent": 23,
+        "supplement": -23,
+        "count": 1632
+      },
+      {
+        "parent": 28,
+        "supplement": -28,
+        "count": 1579
+      },
+      {
+        "parent": 32,
+        "supplement": -32,
+        "count": 1344
+      },
+      {
+        "parent": 26,
+        "supplement": -36,
+        "count": 1277
+      },
+      {
+        "parent": 27,
+        "supplement": -27,
+        "count": 1137
+      },
+      {
+        "parent": 33,
+        "supplement": -33,
+        "count": 1020
+      },
+      {
+        "parent": 12,
+        "supplement": -12,
+        "count": 976
+      },
+      {
+        "parent": 24,
+        "supplement": -24,
+        "count": 880
+      },
+      {
+        "parent": 26,
+        "supplement": -26,
+        "count": 870
+      },
+      {
+        "parent": 27,
+        "supplement": -37,
+        "count": 761
+      },
+      {
+        "parent": 17,
+        "supplement": -39,
+        "count": 732
+      },
+      {
+        "parent": 18,
+        "supplement": -41,
+        "count": 708
+      },
+      {
+        "parent": 34,
+        "supplement": -34,
+        "count": 689
+      },
+      {
+        "parent": 25,
+        "supplement": -25,
+        "count": 678
+      },
+      {
+        "parent": 19,
+        "supplement": -43,
+        "count": 616
+      },
+      {
+        "parent": 35,
+        "supplement": -35,
+        "count": 583
+      },
+      {
+        "parent": 18,
+        "supplement": -45,
+        "count": 520
+      }
+    ],
+    "raw_two_byte_marker_matches": {
+      "supplemental_signed_prefix_big": 0,
+      "supplemental_signed_prefix_little": 0,
+      "supplemental_signed_suffix_big": 0,
+      "supplemental_signed_suffix_little": 0,
+      "supplemental_absolute_prefix_big": 0,
+      "supplemental_absolute_prefix_little": 0,
+      "supplemental_absolute_suffix_big": 0,
+      "supplemental_absolute_suffix_little": 1,
+      "parent_signed_prefix_big": 0,
+      "parent_signed_prefix_little": 0,
+      "parent_signed_suffix_big": 0,
+      "parent_signed_suffix_little": 0,
+      "parent_absolute_prefix_big": 0,
+      "parent_absolute_prefix_little": 0,
+      "parent_absolute_suffix_big": 0,
+      "parent_absolute_suffix_little": 0
+    }
+  },
+  "included_versus_omitted_supplemental_frames": {
+    "included": {
+      "frames": 122567,
+      "even_content_ordinals": 122567,
+      "opposite_markers": 92595,
+      "content_ordinal_min": 1018668,
+      "content_ordinal_max": 1298458
+    },
+    "omitted": {
+      "frames": 143975,
+      "even_content_ordinals": 80078,
+      "opposite_markers": 92153,
+      "content_ordinal_min": 615398,
+      "content_ordinal_max": 1298414
+    }
+  },
+  "selection_limit": "All indexed supplemental targets are even, but parity is not a sufficient selection rule: 80,078 even supplemental frames are omitted.",
+  "parent_resolved_lexical_candidates": {
+    "rule": "Slot 7 body bytes == parent anchor CP1252 key bytes + 2",
+    "record_count": 22,
+    "distinct_primary_parents": 20,
+    "rows": [
+      {
+        "record_ordinal": 546383,
+        "supplemental_ordinal": 1025558,
+        "parent_ordinal": 2530,
+        "body_hex": "96ccd0b7e8ab0c076a",
+        "candidates": [
+          {
+            "lemma_key": "agguato",
+            "lemma_key_hex": "6167677561746f",
+            "lexical_offset": 349227626
+          }
+        ]
+      },
+      {
+        "record_ordinal": 560132,
+        "supplemental_ordinal": 1057210,
+        "parent_ordinal": 14392,
+        "body_hex": "96ccd0b5eeb00a12",
+        "candidates": [
+          {
+            "lemma_key": "cangia",
+            "lemma_key_hex": "63616e676961",
+            "lexical_offset": 349497895
+          }
+        ]
+      },
+      {
+        "record_ordinal": 563963,
+        "supplemental_ordinal": 1066272,
+        "parent_ordinal": 17589,
+        "body_hex": "c57fc9d486e73a4dbcfe1045b4",
+        "candidates": [
+          {
+            "lemma_key": "chiostretto",
+            "lemma_key_hex": "6368696f7374726574746f",
+            "lexical_offset": 349572551
+          }
+        ]
+      },
+      {
+        "record_ordinal": 571182,
+        "supplemental_ordinal": 1082724,
+        "parent_ordinal": 23536,
+        "body_hex": "e1b4050e632e6b427c2693",
+        "candidates": [
+          {
+            "lemma_key": "crollarsi",
+            "lemma_key_hex": "63726f6c6c61727369",
+            "lexical_offset": 349718441
+          }
+        ]
+      },
+      {
+        "record_ordinal": 581341,
+        "supplemental_ordinal": 1105874,
+        "parent_ordinal": 32089,
+        "body_hex": "7e3ebf3424557386858468",
+        "candidates": [
+          {
+            "lemma_key": "epitassia",
+            "lemma_key_hex": "657069746173736961",
+            "lexical_offset": 349919840
+          }
+        ]
+      },
+      {
+        "record_ordinal": 582779,
+        "supplemental_ordinal": 1109118,
+        "parent_ordinal": 33314,
+        "body_hex": "0fffe8d5cac5a69cb71abb4e",
+        "candidates": [
+          {
+            "lemma_key": "esternarsi",
+            "lemma_key_hex": "65737465726e61727369",
+            "lexical_offset": 349948072
+          }
+        ]
+      },
+      {
+        "record_ordinal": 589047,
+        "supplemental_ordinal": 1123324,
+        "parent_ordinal": 38314,
+        "body_hex": "18411a57450a8a129a602680",
+        "candidates": [
+          {
+            "lemma_key": "galantuomo",
+            "lemma_key_hex": "67616c616e74756f6d6f",
+            "lexical_offset": 350068506
+          }
+        ]
+      },
+      {
+        "record_ordinal": 590968,
+        "supplemental_ordinal": 1127768,
+        "parent_ordinal": 39952,
+        "body_hex": "e1b4050a7834654771358ccee88ceb",
+        "candidates": [
+          {
+            "lemma_key": "giubbilazione",
+            "lemma_key_hex": "6769756262696c617a696f6e65",
+            "lexical_offset": 350105441
+          }
+        ]
+      },
+      {
+        "record_ordinal": 592535,
+        "supplemental_ordinal": 1131386,
+        "parent_ordinal": 23536,
+        "body_hex": "16d8d729b7a86d69e8b9ce",
+        "candidates": [
+          {
+            "lemma_key": "crollarsi",
+            "lemma_key_hex": "63726f6c6c61727369",
+            "lexical_offset": 349718441
+          }
+        ]
+      },
+      {
+        "record_ordinal": 598190,
+        "supplemental_ordinal": 1143722,
+        "parent_ordinal": 45565,
+        "body_hex": "2315ad75bb8d2a0551e736935c",
+        "candidates": [
+          {
+            "lemma_key": "infreddarsi",
+            "lemma_key_hex": "696e667265646461727369",
+            "lexical_offset": 350252169
+          }
+        ]
+      },
+      {
+        "record_ordinal": 609236,
+        "supplemental_ordinal": 1168914,
+        "parent_ordinal": 54722,
+        "body_hex": "6855b7dfa024e0974563",
+        "candidates": [
+          {
+            "lemma_key": "megatone",
+            "lemma_key_hex": "6d656761746f6e65",
+            "lexical_offset": 350470641
+          }
+        ]
+      },
+      {
+        "record_ordinal": 609519,
+        "supplemental_ordinal": 1169564,
+        "parent_ordinal": 31227,
+        "body_hex": "96ccd0bbeab009127fe735cdf8",
+        "candidates": [
+          {
+            "lemma_key": "emendazione",
+            "lemma_key_hex": "656d656e64617a696f6e65",
+            "lexical_offset": 349901146
+          }
+        ]
+      },
+      {
+        "record_ordinal": 609713,
+        "supplemental_ordinal": 1169992,
+        "parent_ordinal": 55140,
+        "body_hex": "47ad813392394affae55a3a896",
+        "candidates": [
+          {
+            "lemma_key": "merciaiuolo",
+            "lemma_key_hex": "6d657263696169756f6c6f",
+            "lexical_offset": 350479878
+          }
+        ]
+      },
+      {
+        "record_ordinal": 613067,
+        "supplemental_ordinal": 1177570,
+        "parent_ordinal": 58081,
+        "body_hex": "96ccd0bbfabd041f64e933cdf8",
+        "candidates": [
+          {
+            "lemma_key": "mucilaggine",
+            "lemma_key_hex": "6d7563696c616767696e65",
+            "lexical_offset": 350546154
+          }
+        ]
+      },
+      {
+        "record_ordinal": 618383,
+        "supplemental_ordinal": 1189864,
+        "parent_ordinal": 62626,
+        "body_hex": "16d8d721b6b36477e0aedf3f76",
+        "candidates": [
+          {
+            "lemma_key": "osteriuccia",
+            "lemma_key_hex": "6f73746572697563636961",
+            "lexical_offset": 350647088
+          }
+        ]
+      },
+      {
+        "record_ordinal": 623013,
+        "supplemental_ordinal": 1200498,
+        "parent_ordinal": 66562,
+        "body_hex": "8ae10ab892de15224e6f01fbda",
+        "candidates": [
+          {
+            "lemma_key": "piasentiere",
+            "lemma_key_hex": "70696173656e7469657265",
+            "lexical_offset": 350741397
+          }
+        ]
+      },
+      {
+        "record_ordinal": 625640,
+        "supplemental_ordinal": 1206526,
+        "parent_ordinal": 68821,
+        "body_hex": "5074e6fe1d221a47479641b1c3df",
+        "candidates": [
+          {
+            "lemma_key": "porcacchione",
+            "lemma_key_hex": "706f726361636368696f6e65",
+            "lexical_offset": 350787911
+          }
+        ]
+      },
+      {
+        "record_ordinal": 625649,
+        "supplemental_ordinal": 1206546,
+        "parent_ordinal": 68821,
+        "body_hex": "abc0facc066cf2b8616ee2c0289d",
+        "candidates": [
+          {
+            "lemma_key": "porcacchione",
+            "lemma_key_hex": "706f726361636368696f6e65",
+            "lexical_offset": 350787911
+          }
+        ]
+      },
+      {
+        "record_ordinal": 640035,
+        "supplemental_ordinal": 1239012,
+        "parent_ordinal": 80880,
+        "body_hex": "16d8d73da7b56066eaa2ca3972",
+        "candidates": [
+          {
+            "lemma_key": "sbracciarsi",
+            "lemma_key_hex": "7362726163636961727369",
+            "lexical_offset": 351078243
+          }
+        ]
+      },
+      {
+        "record_ordinal": 641966,
+        "supplemental_ordinal": 1243488,
+        "parent_ordinal": 82514,
+        "body_hex": "6855b7c1a62ced8c5864e2cf",
+        "candidates": [
+          {
+            "lemma_key": "scolorirsi",
+            "lemma_key_hex": "73636f6c6f7269727369",
+            "lexical_offset": 351117146
+          }
+        ]
+      },
+      {
+        "record_ordinal": 651123,
+        "supplemental_ordinal": 1264486,
+        "parent_ordinal": 90129,
+        "body_hex": "e1b4051e6520754b",
+        "candidates": [
+          {
+            "lemma_key": "starsi",
+            "lemma_key_hex": "737461727369",
+            "lexical_offset": 351299429
+          }
+        ]
+      },
+      {
+        "record_ordinal": 656942,
+        "supplemental_ordinal": 1277732,
+        "parent_ordinal": 95092,
+        "body_hex": "96ccd0a2e6ac020777e12acaf30e",
+        "candidates": [
+          {
+            "lemma_key": "tireotropina",
+            "lemma_key_hex": "746972656f74726f70696e61",
+            "lexical_offset": 351412622
+          }
+        ]
+      }
+    ],
+    "warning": "Parent and length agreement are candidate evidence, not verified plaintext."
+  },
+  "export": {
+    "path": "E:\\Users\\jkerchek\\Desktop\\zing2008\\zing2008_analysis\\exports\\slot7_supplemental_records.json.gz",
+    "sha256": "0f70c42c3a603e3c350b450a85d0223d7f9d2d7bc84daf9695109e6d709ff22e",
+    "bytes": 5085978
+  }
+}

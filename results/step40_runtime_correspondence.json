@@ -1,0 +1,692 @@
+{
+  "step": "40",
+  "source_hashes": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "zampillare_runtime": {
+    "source_artifact": "exports/zampillare_runtime_rendering.json",
+    "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+    "annotated_span_sha256": "75ac45cd646962c2b153d427e21e590db18476227b8b6559baba0ee9a6429b06",
+    "annotated_span_byte_length": 1540,
+    "lt_command_half_open_span": [
+      74,
+      106
+    ],
+    "argument_prefix_span": [
+      81,
+      105
+    ],
+    "argument_exact_source_interval": [
+      81,
+      105
+    ],
+    "cp1252_argument_hex": "fe7a616d70696c6c61aa7265fe7a616d70696c6c61aa7265",
+    "argument_length": 24,
+    "record": {
+      "slot7_record_ordinal": 518205,
+      "primary_article_ordinal": 101992,
+      "source_offset": 420460817,
+      "body_length": 27,
+      "family_prefix": "5074e6",
+      "primary_prefix": "507ce6",
+      "existing_known_prefix_hex": "fe7a616d70696c6c61aa7265fe7a616d70",
+      "unknown_suffix_hex": "d641ede1261def",
+      "payload_length": 24,
+      "known_matching_bytes": 17,
+      "contradictory_bytes": 0,
+      "unknown_bytes": 7
+    },
+    "other_equally_strong_candidates": [
+      {
+        "record_ordinal": 518205,
+        "primary_ordinal": 101992,
+        "source_offset": 420460817,
+        "payload_length": 24,
+        "known_matching_bytes": 17,
+        "contradictory_bytes": 0,
+        "unknown_bytes": 7,
+        "same_payload_length": true
+      }
+    ]
+  },
+  "runtime_argument_inventory": [
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        16,
+        34
+      ],
+      "raw_cp1252_hex": "7b6c687c7c137a616d70696c6c61aa72657d",
+      "argument_text": "|\u0013zampillaªre",
+      "argument_length": 13,
+      "raw_arguments": [
+        "",
+        "\u0013zampillaªre"
+      ],
+      "complete_or_partial": "partial"
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        74,
+        106
+      ],
+      "raw_cp1252_hex": "7b6c747c52415ffe7a616d70696c6c61aa7265fe7a616d70696c6c61aa72657d",
+      "argument_text": "RA_þzampillaªreþzampillaªre",
+      "argument_length": 27,
+      "raw_arguments": [
+        "RA_þzampillaªreþzampillaªre"
+      ],
+      "complete_or_partial": "complete",
+      "associated_article_ordinal": 101992,
+      "slot7_record_ordinal": 518205,
+      "known_matching_byte_count": 17,
+      "contradictory_byte_count": 0,
+      "unknown_byte_count": 7,
+      "candidate_slot7_matches": [
+        {
+          "record_ordinal": 518205,
+          "primary_ordinal": 101992,
+          "source_offset": 420460817,
+          "payload_length": 24,
+          "known_matching_bytes": 17,
+          "contradictory_bytes": 0,
+          "unknown_bytes": 7,
+          "same_payload_length": true
+        }
+      ]
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        106,
+        125
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f5630303030303030307d",
+      "argument_text": "Z_72_V00000000",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        509,
+        528
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f4330303030303030317d",
+      "argument_text": "Z_72_C00000001",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_C00000001"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        528,
+        549
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f4330303030303030327d",
+      "argument_text": "1|Z_72_C00000002",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_C00000002"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        1108,
+        1127
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f4330303030303030327d",
+      "argument_text": "Z_72_C00000002",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_C00000002"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_runtime_rendering.json",
+      "source_sha256": "76469843f90c1395d965dca14e4ae64f78a4c7aef7a6f2e8d4ff5cd4e7ad9fe6",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        1127,
+        1148
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f5630303030303030307d",
+      "argument_text": "1|Z_72_V00000000",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        575,
+        598
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130323030303030307d",
+      "argument_text": "1|L_1649_A02000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A02000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4200,
+        4223
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130333030303030307d",
+      "argument_text": "1|L_1649_A03000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A03000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4461,
+        4484
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130343030303030307d",
+      "argument_text": "1|L_1649_A04000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A04000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4748,
+        4771
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130353030303030307d",
+      "argument_text": "1|L_1649_A05000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A05000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        5172,
+        5195
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130363030303030307d",
+      "argument_text": "1|L_1649_A06000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A06000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        6860,
+        6883
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f5630303030303030307d",
+      "argument_text": "1|L_1649_V00000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        7118,
+        7141
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f5630303030303030307d",
+      "argument_text": "1|L_1649_V00000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_runtime_rendering.json",
+      "source_sha256": "29a601652abb3883afc482c7efd5c48260d50270a4dfab34879dae5656b02a06",
+      "article_headword": "libro",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        9781,
+        9792
+      ],
+      "raw_cp1252_hex": "7b6c687c7c4c4942524f7d",
+      "argument_text": "|LIBRO",
+      "argument_length": 6,
+      "raw_arguments": [
+        "",
+        "LIBRO"
+      ],
+      "complete_or_partial": "partial"
+    },
+    {
+      "source_artifact": "exports/casa_runtime_rendering.json",
+      "source_sha256": "3e9aa2edba619da92100aa3f9173e1ecb220188f05d7799f6330a4fdce55d560",
+      "article_headword": "casa",
+      "article_field": "definition",
+      "command_type": "lh",
+      "source_byte_span": [
+        0,
+        23
+      ],
+      "raw_cp1252_hex": "7b6c687c317c435f323335335f4130323031303030307d",
+      "argument_text": "1|C_2353_A02010000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "C_2353_A02010000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        16,
+        34
+      ],
+      "raw_cp1252_hex": "7b6c687c7c137a616d70696c6c61aa72657d",
+      "argument_text": "|\u0013zampillaªre",
+      "argument_length": 13,
+      "raw_arguments": [
+        "",
+        "\u0013zampillaªre"
+      ],
+      "complete_or_partial": "partial"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        74,
+        106
+      ],
+      "raw_cp1252_hex": "7b6c747c52415ffe7a616d70696c6c61aa7265fe7a616d70696c6c61aa72657d",
+      "argument_text": "RA_þzampillaªreþzampillaªre",
+      "argument_length": 27,
+      "raw_arguments": [
+        "RA_þzampillaªreþzampillaªre"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        106,
+        125
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f5630303030303030307d",
+      "argument_text": "Z_72_V00000000",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        509,
+        528
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f4330303030303030317d",
+      "argument_text": "Z_72_C00000001",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_C00000001"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        528,
+        549
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f4330303030303030327d",
+      "argument_text": "1|Z_72_C00000002",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_C00000002"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lt",
+      "source_byte_span": [
+        1108,
+        1127
+      ],
+      "raw_cp1252_hex": "7b6c747c5a5f37325f4330303030303030327d",
+      "argument_text": "Z_72_C00000002",
+      "argument_length": 14,
+      "raw_arguments": [
+        "Z_72_C00000002"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_annotated_parsed.json",
+      "source_sha256": "61e1ed178d04634844ba6fb760457039eb853c3e151fc5b077d81768f0d655f4",
+      "article_headword": "zampillare",
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        1127,
+        1148
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f5630303030303030307d",
+      "argument_text": "1|Z_72_V00000000",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_rendering_parsed.json",
+      "source_sha256": "2fe2327741ce5beeb1f8a8ead67962a1b22a7d1435b3962f01b1f186a14240cd",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        357,
+        378
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f4330303030303030327d",
+      "argument_text": "1|Z_72_C00000002",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_C00000002"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/zampillare_rendering_parsed.json",
+      "source_sha256": "2fe2327741ce5beeb1f8a8ead67962a1b22a7d1435b3962f01b1f186a14240cd",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        872,
+        893
+      ],
+      "raw_cp1252_hex": "7b6c687c317c5a5f37325f5630303030303030307d",
+      "argument_text": "1|Z_72_V00000000",
+      "argument_length": 16,
+      "raw_arguments": [
+        "1",
+        "Z_72_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        575,
+        598
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130323030303030307d",
+      "argument_text": "1|L_1649_A02000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A02000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4200,
+        4223
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130333030303030307d",
+      "argument_text": "1|L_1649_A03000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A03000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4461,
+        4484
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130343030303030307d",
+      "argument_text": "1|L_1649_A04000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A04000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        4748,
+        4771
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130353030303030307d",
+      "argument_text": "1|L_1649_A05000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A05000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        5172,
+        5195
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f4130363030303030307d",
+      "argument_text": "1|L_1649_A06000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_A06000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        6860,
+        6883
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f5630303030303030307d",
+      "argument_text": "1|L_1649_V00000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        7118,
+        7141
+      ],
+      "raw_cp1252_hex": "7b6c687c317c4c5f313634395f5630303030303030307d",
+      "argument_text": "1|L_1649_V00000000",
+      "argument_length": 18,
+      "raw_arguments": [
+        "1",
+        "L_1649_V00000000"
+      ],
+      "complete_or_partial": "complete"
+    },
+    {
+      "source_artifact": "exports/libro_rendering_parsed.json",
+      "source_sha256": "e6dc9a1788ecb722fbbbbf4f957956e533e7b5254290c1c8eeffb553316c58a9",
+      "article_headword": null,
+      "article_field": "runtime_span",
+      "command_type": "lh",
+      "source_byte_span": [
+        9781,
+        9792
+      ],
+      "raw_cp1252_hex": "7b6c687c7c4c4942524f7d",
+      "argument_text": "|LIBRO",
+      "argument_length": 6,
+      "raw_arguments": [
+        "",
+        "LIBRO"
+      ],
+      "complete_or_partial": "partial"
+    }
+  ]
+}

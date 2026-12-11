@@ -1,0 +1,1886 @@
+{
+  "status": "PASS",
+  "source": "E:\\Users\\jkerchek\\Desktop\\zing2008\\zing2008_analysis\\exports\\articles\\manifest.json",
+  "document_frames": 902501,
+  "supplemental_frames": 266542,
+  "zero_frames": 252197,
+  "undecoded_frames": 0,
+  "document_field_coverage": {
+    "with_fields": 902500,
+    "without_fields": 1,
+    "with_headword": 229702,
+    "without_headword": 672799,
+    "with_cross_references": 253215
+  },
+  "supplemental_parent_coverage": {
+    "supplements_with_parent": 266542,
+    "supplements_total": 266542
+  },
+  "markup_command_census": {
+    "f": {
+      "frequency": 11241467,
+      "distinct_argument_strings": 35,
+      "top_argument_strings": [
+        [
+          "5|13",
+          3099180
+        ],
+        [
+          "6|13",
+          1458169
+        ],
+        [
+          "0|10",
+          1199248
+        ],
+        [
+          "1|11",
+          1190281
+        ],
+        [
+          "1|10",
+          963718
+        ],
+        [
+          "0|11",
+          921055
+        ],
+        [
+          "0|14",
+          507814
+        ],
+        [
+          "0|18",
+          403154
+        ],
+        [
+          "0|16",
+          259191
+        ],
+        [
+          "4|11",
+          250092
+        ],
+        [
+          "2|11",
+          239714
+        ],
+        [
+          "5|10",
+          214082
+        ],
+        [
+          "2|10",
+          126694
+        ],
+        [
+          "0|9",
+          122731
+        ],
+        [
+          "1|8",
+          88398
+        ],
+        [
+          "4|13",
+          76243
+        ],
+        [
+          "7|13",
+          42535
+        ],
+        [
+          "3|16",
+          25455
+        ],
+        [
+          "0|12",
+          13406
+        ],
+        [
+          "5|12",
+          12152
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "cf": {
+      "frequency": 4686711,
+      "distinct_argument_strings": 10,
+      "top_argument_strings": [
+        [
+          "127",
+          934685
+        ],
+        [
+          "8323072",
+          804055
+        ],
+        [
+          "32512",
+          302855
+        ],
+        [
+          "8323199",
+          89116
+        ],
+        [
+          "8355584",
+          42302
+        ],
+        [
+          "",
+          38488
+        ],
+        [
+          "255",
+          1019
+        ],
+        [
+          "32896",
+          317
+        ],
+        [
+          "0",
+          46
+        ],
+        [
+          "Rgb.192.0.0",
+          34
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "ql": {
+      "frequency": 3951983,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#z": {
+      "frequency": 2656904,
+      "distinct_argument_strings": 18,
+      "top_argument_strings": [
+        [
+          "0",
+          823974
+        ],
+        [
+          "14",
+          507789
+        ],
+        [
+          "6",
+          342159
+        ],
+        [
+          "4",
+          180237
+        ],
+        [
+          "1",
+          162676
+        ],
+        [
+          "2",
+          133867
+        ],
+        [
+          "19",
+          133590
+        ],
+        [
+          "5",
+          127319
+        ],
+        [
+          "15",
+          89116
+        ],
+        [
+          "12",
+          68834
+        ],
+        [
+          "11",
+          42302
+        ],
+        [
+          "17",
+          14586
+        ],
+        [
+          "8",
+          11218
+        ],
+        [
+          "7",
+          11123
+        ],
+        [
+          "3",
+          5421
+        ],
+        [
+          "10",
+          1510
+        ],
+        [
+          "20",
+          866
+        ],
+        [
+          "9",
+          317
+        ]
+      ],
+      "export_articles_handling": "recognized by visible_markup: removed or hidden for text projection"
+    },
+    "inl": {
+      "frequency": 1499482,
+      "distinct_argument_strings": 10,
+      "top_argument_strings": [
+        [
+          "6",
+          1001467
+        ],
+        [
+          "0",
+          497588
+        ],
+        [
+          "10",
+          137
+        ],
+        [
+          "9",
+          82
+        ],
+        [
+          "50%",
+          71
+        ],
+        [
+          "40%",
+          65
+        ],
+        [
+          "50",
+          35
+        ],
+        [
+          "40",
+          28
+        ],
+        [
+          "6pt",
+          6
+        ],
+        [
+          "20%",
+          3
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "t": {
+      "frequency": 1469376,
+      "distinct_argument_strings": 20,
+      "top_argument_strings": [
+        [
+          "10%|4",
+          412524
+        ],
+        [
+          "1%",
+          265194
+        ],
+        [
+          "34%",
+          265194
+        ],
+        [
+          "67%",
+          265194
+        ],
+        [
+          "15%|4",
+          210306
+        ],
+        [
+          "54%",
+          49125
+        ],
+        [
+          "5%",
+          1000
+        ],
+        [
+          "50%",
+          200
+        ],
+        [
+          "30%",
+          165
+        ],
+        [
+          "10",
+          137
+        ],
+        [
+          "10%",
+          74
+        ],
+        [
+          "40%lp",
+          65
+        ],
+        [
+          "40|0",
+          63
+        ],
+        [
+          "50",
+          35
+        ],
+        [
+          "10%lp",
+          30
+        ],
+        [
+          "33%",
+          22
+        ],
+        [
+          "66%",
+          22
+        ],
+        [
+          "45px",
+          18
+        ],
+        [
+          "20%",
+          5
+        ],
+        [
+          "20%lp",
+          3
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "il": {
+      "frequency": 1391517,
+      "distinct_argument_strings": 5,
+      "top_argument_strings": [
+        [
+          "18",
+          772550
+        ],
+        [
+          "6",
+          618650
+        ],
+        [
+          "0",
+          287
+        ],
+        [
+          "4",
+          15
+        ],
+        [
+          "5",
+          15
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "le": {
+      "frequency": 1096946,
+      "distinct_argument_strings": 13,
+      "top_argument_strings": [
+        [
+          "3pt",
+          636159
+        ],
+        [
+          "6pt",
+          335710
+        ],
+        [
+          "10pt",
+          122479
+        ],
+        [
+          "18pt",
+          2138
+        ],
+        [
+          "4",
+          257
+        ],
+        [
+          "2",
+          56
+        ],
+        [
+          "12pt",
+          55
+        ],
+        [
+          "8pt",
+          32
+        ],
+        [
+          "16pt",
+          31
+        ],
+        [
+          "5",
+          15
+        ],
+        [
+          "30pt",
+          11
+        ],
+        [
+          "50pt",
+          2
+        ],
+        [
+          "3",
+          1
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "lh": {
+      "frequency": 1088912,
+      "distinct_argument_strings": 380888,
+      "top_argument_strings": [
+        [
+          "|ACCENTO",
+          71
+        ],
+        [
+          "|ELISIONE",
+          36
+        ],
+        [
+          "|FEMMINILE",
+          35
+        ],
+        [
+          "|STEREOTIPO",
+          31
+        ],
+        [
+          "|\u0012abbacaªre",
+          9
+        ],
+        [
+          "|\u0012abbacchiaªre",
+          9
+        ],
+        [
+          "|\u0012abbacinaªre",
+          9
+        ],
+        [
+          "|\u0012abbadaªre",
+          9
+        ],
+        [
+          "|\u0012abbagliaªre",
+          9
+        ],
+        [
+          "|\u0012abbaiaªre",
+          9
+        ],
+        [
+          "|\u0012abballaªre",
+          9
+        ],
+        [
+          "|\u0012abballinaªre",
+          9
+        ],
+        [
+          "|\u0012abballottaªre",
+          9
+        ],
+        [
+          "|\u0012abbambinaªre",
+          9
+        ],
+        [
+          "|\u0012abbancaªre",
+          9
+        ],
+        [
+          "|\u0012abbandonaªre",
+          9
+        ],
+        [
+          "|\u0012abbarbagliaªre",
+          9
+        ],
+        [
+          "|\u0012abbarbaªre",
+          9
+        ],
+        [
+          "|\u0012abbarbicaªre",
+          9
+        ],
+        [
+          "|\u0012abbarcaªre_(1)",
+          9
+        ]
+      ],
+      "export_articles_handling": "explicitly parsed for cross-references"
+    },
+    "lh-": {
+      "frequency": 1088912,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "fsnp": {
+      "frequency": 936195,
+      "distinct_argument_strings": 6,
+      "top_argument_strings": [
+        [
+          "120",
+          811059
+        ],
+        [
+          "80",
+          122605
+        ],
+        [
+          "250",
+          2299
+        ],
+        [
+          "-250",
+          175
+        ],
+        [
+          "1000",
+          29
+        ],
+        [
+          "500",
+          28
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "pf": {
+      "frequency": 931776,
+      "distinct_argument_strings": 142,
+      "top_argument_strings": [
+        [
+          "79|12",
+          132256
+        ],
+        [
+          "124|5|13",
+          92653
+        ],
+        [
+          "91|5|13",
+          90455
+        ],
+        [
+          "93|5|13",
+          90455
+        ],
+        [
+          "134|5",
+          86247
+        ],
+        [
+          "133",
+          83974
+        ],
+        [
+          "183|8|13",
+          79082
+        ],
+        [
+          "168|8|10",
+          41753
+        ],
+        [
+          "150|0",
+          37724
+        ],
+        [
+          "134|5|13",
+          28660
+        ],
+        [
+          "134|5|10",
+          27821
+        ],
+        [
+          "40|1",
+          21946
+        ],
+        [
+          "41|1",
+          21946
+        ],
+        [
+          "47|9|13",
+          12132
+        ],
+        [
+          "45|13|14",
+          8028
+        ],
+        [
+          "56|12",
+          6680
+        ],
+        [
+          "239|14",
+          5736
+        ],
+        [
+          "218|14",
+          5189
+        ],
+        [
+          "168|8|13",
+          4550
+        ],
+        [
+          "229|14",
+          4532
+        ]
+      ],
+      "export_articles_handling": "heading/typography token; generic literal_text removal"
+    },
+    "pfo": {
+      "frequency": 887905,
+      "distinct_argument_strings": 63,
+      "top_argument_strings": [
+        [
+          "82|0|-100ury|12",
+          681207
+        ],
+        [
+          "83|0|-100ury|12",
+          148575
+        ],
+        [
+          "66|100urx|-100ury|12",
+          27636
+        ],
+        [
+          "67|100urx|-100ury|12",
+          17653
+        ],
+        [
+          "132|0|500ury|14",
+          5769
+        ],
+        [
+          "131|0|500ury|14",
+          1795
+        ],
+        [
+          "60|100urx|-250ury|12",
+          1505
+        ],
+        [
+          "134|0|500ury|14",
+          718
+        ],
+        [
+          "66|100urx|-100ury|11",
+          482
+        ],
+        [
+          "138|0|500ury|14",
+          426
+        ],
+        [
+          "59|0|-100ury|12",
+          325
+        ],
+        [
+          "67|100urx|-100ury|11",
+          296
+        ],
+        [
+          "34|0|-100ury|10",
+          287
+        ],
+        [
+          "62|100urx|-100ury|12",
+          179
+        ],
+        [
+          "36|0|-100ury|12",
+          128
+        ],
+        [
+          "154|0|500ury|14",
+          125
+        ],
+        [
+          "153|0|500ury|14",
+          115
+        ],
+        [
+          "137|0|500ury|14",
+          104
+        ],
+        [
+          "61|100urx|-100ury|12",
+          103
+        ],
+        [
+          "60|0|-100ury|12",
+          58
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "l": {
+      "frequency": 760338,
+      "distinct_argument_strings": 1,
+      "top_argument_strings": [
+        [
+          "6",
+          380169
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#wi": {
+      "frequency": 641184,
+      "distinct_argument_strings": 1,
+      "top_argument_strings": [
+        [
+          "50",
+          641184
+        ]
+      ],
+      "export_articles_handling": "recognized by visible_markup: removed or hidden for text projection"
+    },
+    "lt": {
+      "frequency": 606325,
+      "distinct_argument_strings": 606325,
+      "top_argument_strings": [
+        [
+          "$z:AiutoOpera",
+          1
+        ],
+        [
+          "$z:AiutoOpera_InBreve",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Lancio",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Installazione",
+          1
+        ],
+        [
+          "$z:AiutoOpera_InstallazioneMulti",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicercaImmediata",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicercaSemplice",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicercaAvanzata",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicercaTommaseo",
+          1
+        ],
+        [
+          "$z:AiutoOpera_NavigazioneRicerca",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Preferenze",
+          1
+        ],
+        [
+          "$z:AiutoOpera_IndiceGenerale",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicercaAnagrammi",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Giochi",
+          1
+        ],
+        [
+          "$z:AiutoOpera_RicerchePredefinite",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Indici",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Navigatore",
+          1
+        ],
+        [
+          "$z:AiutoOpera_TrovaTesto",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Generalita",
+          1
+        ],
+        [
+          "$z:AiutoOpera_Barre",
+          1
+        ]
+      ],
+      "export_articles_handling": "recognized by visible_markup: removed or hidden for text projection"
+    },
+    "fs": {
+      "frequency": 244045,
+      "distinct_argument_strings": 4,
+      "top_argument_strings": [
+        [
+          "1000",
+          107669
+        ],
+        [
+          "250",
+          88099
+        ],
+        [
+          "500",
+          48137
+        ],
+        [
+          "2000",
+          140
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "pfu": {
+      "frequency": 213598,
+      "distinct_argument_strings": 21,
+      "top_argument_strings": [
+        [
+          "86|0|100ury|12",
+          165594
+        ],
+        [
+          "89|0|100ury|12",
+          32628
+        ],
+        [
+          "87|0|100ury|12",
+          13214
+        ],
+        [
+          "63|-100urx|100ury|11",
+          1222
+        ],
+        [
+          "66|-100urx|100ury|11",
+          391
+        ],
+        [
+          "63|-100urx|100ury|12",
+          190
+        ],
+        [
+          "64|-100urx|100ury|11",
+          129
+        ],
+        [
+          "41|0|100ury|11",
+          54
+        ],
+        [
+          "130|0|0|14",
+          52
+        ],
+        [
+          "40|0|100ury|11",
+          51
+        ],
+        [
+          "66|-100urx|100ury|12",
+          25
+        ],
+        [
+          "67|-100urx|100ury|12",
+          22
+        ],
+        [
+          "35|0|100ury|10",
+          7
+        ],
+        [
+          "109|-100urx|100ury|11",
+          5
+        ],
+        [
+          "33|0|100ury|10",
+          5
+        ],
+        [
+          "43|0|100ury|11",
+          2
+        ],
+        [
+          "112|-100urx|100ury|11",
+          2
+        ],
+        [
+          "62|-100urx|100ury|12",
+          2
+        ],
+        [
+          "47|0|0|11",
+          1
+        ],
+        [
+          "44|-100urx|100ury|2",
+          1
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#ht-": {
+      "frequency": 36684,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#hk-": {
+      "frequency": 36684,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#hg-": {
+      "frequency": 36684,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "img": {
+      "frequency": 11830,
+      "distinct_argument_strings": 67,
+      "top_argument_strings": [
+        [
+          "@BMP:@000941e8|||||||-1|-1",
+          7541
+        ],
+        [
+          "@BMP:@001e5781|||||||-1|-1",
+          2223
+        ],
+        [
+          "@BMP:@00094112|||5px|23px||6px|100%lp-176px|23px",
+          875
+        ],
+        [
+          "@BMP:@001e787c|||148px|23px||6px|148px|23px",
+          866
+        ],
+        [
+          "@BMP:@001ecb45|||192px|23px||6px|192px|23px",
+          118
+        ],
+        [
+          "@BMP:@00094112|||5px|23px||6px|100%lp-220px|23px",
+          118
+        ],
+        [
+          "@BMP:@001fb41c|||148px|23px||6px|148px|23px",
+          9
+        ],
+        [
+          "@BMP:@02e7255e||||||2|-1|-1",
+          7
+        ],
+        [
+          "@BMP:@02e7235e|||||||-1|-1",
+          4
+        ],
+        [
+          "@BMP:@02e7200e|||||||-1|-1",
+          3
+        ],
+        [
+          "@BMP:@00000c3c|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@0000530c|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@000061e6|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@0000ae4a|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@0000b45c|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@000196b4|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@000462d4|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@02e721b2|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@02e72d7a|||||||-1|-1",
+          2
+        ],
+        [
+          "@BMP:@00000000|||||||-1|-1",
+          1
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "qc": {
+      "frequency": 1370,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "e-": {
+      "frequency": 646,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "e": {
+      "frequency": 604,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "dh": {
+      "frequency": 368,
+      "distinct_argument_strings": 2,
+      "top_argument_strings": [
+        [
+          "7|3|32512",
+          367
+        ],
+        [
+          "6|2",
+          1
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "d": {
+      "frequency": 42,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "#fr": {
+      "frequency": 30,
+      "distinct_argument_strings": 2,
+      "top_argument_strings": [
+        [
+          "$tbTitolo",
+          15
+        ],
+        [
+          "$tbTesto",
+          15
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "sq": {
+      "frequency": 26,
+      "distinct_argument_strings": 1,
+      "top_argument_strings": [
+        [
+          "_|0|0|l",
+          26
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "ir": {
+      "frequency": 15,
+      "distinct_argument_strings": 1,
+      "top_argument_strings": [
+        [
+          "5",
+          15
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "pfa": {
+      "frequency": 10,
+      "distinct_argument_strings": 1,
+      "top_argument_strings": [
+        [
+          "45|0|-50ury",
+          10
+        ]
+      ],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "qr": {
+      "frequency": 6,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "AnnullaRientroIns": {
+      "frequency": 3,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    },
+    "qj": {
+      "frequency": 2,
+      "distinct_argument_strings": 0,
+      "top_argument_strings": [],
+      "export_articles_handling": "preserved in markup; removed by generic literal_text/COMMAND parser"
+    }
+  },
+  "zone_census": {
+    "0": 823974,
+    "1": 162676,
+    "10": 1510,
+    "11": 42302,
+    "12": 68834,
+    "14": 507789,
+    "15": 89116,
+    "17": 14586,
+    "19": 133590,
+    "2": 133867,
+    "20": 866,
+    "3": 5421,
+    "4": 180237,
+    "5": 127319,
+    "6": 342159,
+    "7": 11123,
+    "8": 11218,
+    "9": 317
+  },
+  "unmapped_zone_codes": [
+    {
+      "code": "0",
+      "frequency": 823974,
+      "export_articles_handling": "stored under fallback field \"zone_0\""
+    },
+    {
+      "code": "14",
+      "frequency": 507789,
+      "export_articles_handling": "stored under fallback field \"zone_14\""
+    },
+    {
+      "code": "17",
+      "frequency": 14586,
+      "export_articles_handling": "stored under fallback field \"zone_17\""
+    },
+    {
+      "code": "20",
+      "frequency": 866,
+      "export_articles_handling": "stored under fallback field \"zone_20\""
+    }
+  ],
+  "control_character_census": [
+    {
+      "code": "U+00AA",
+      "frequency": 851267,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+001D",
+      "frequency": 795582,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+00FE",
+      "frequency": 492082,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+0012",
+      "frequency": 385702,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+0013",
+      "frequency": 171516,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+008D",
+      "frequency": 891,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+0019",
+      "frequency": 472,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+001A",
+      "frequency": 104,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+001B",
+      "frequency": 36,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    },
+    {
+      "code": "U+0015",
+      "frequency": 4,
+      "export_articles_handling": "preserved as decoded text/control character; no semantic command mapping"
+    }
+  ],
+  "heading_prefix_census": {
+    "f|f": 666889,
+    "f": 346668,
+    "f|pf": 49367,
+    "f|pf|fs": 29122,
+    "f|f|f": 24071,
+    "f|pf|pf": 18656,
+    "f|pf|f": 16076,
+    "f|pf|pf|pf": 8366,
+    "f|f|f|pf": 7856,
+    "f|pf|cf|f": 1012,
+    "f|pf|pf|fs": 405,
+    "literal-only": 200,
+    "f|fsnp|f": 111,
+    "f|f|pf|fs": 80,
+    "f|pf|pf|f": 65,
+    "f|f|pf|pf": 31,
+    "f|f|pf": 22,
+    "f|e|e-|pf": 10,
+    "f|pfo": 9,
+    "f|fsnp|f|fsnp": 7,
+    "f|pfa": 3,
+    "f|pfo|f": 3,
+    "f|fsnp": 3,
+    "f|f|d|e-": 2,
+    "f|d|e-|pf": 2,
+    "f|pfo|pfo|f": 1,
+    "f|pfo|f|f": 1,
+    "f|pfa|f": 1,
+    "f|pfo|pfo|pf": 1,
+    "f|pfo|pf": 1,
+    "f|pf|fs|f": 1,
+    "f|pf|fs|pf": 1
+  },
+  "multi_frame_representation": {
+    "casa": {
+      "main_ordinals": [
+        15690,
+        15691
+      ],
+      "supplemental_children": 27,
+      "document_and_supplement_grouping": "main ordinals are document rows; supplemental children point to them by parent_ordinal"
+    },
+    "libro": {
+      "ordinals": [
+        50662,
+        50663,
+        50664
+      ],
+      "supplemental_children": 36,
+      "document_and_supplement_grouping": "three document frames plus parent-linked supplemental lookup frames"
+    },
+    "zampillare": {
+      "ordinals": [
+        101992
+      ],
+      "supplemental_children": 2,
+      "document_and_supplement_grouping": "single verified document frame plus parent-linked supplemental lookup frames"
+    }
+  },
+  "non_dictionary_document_samples": [
+    {
+      "ordinal": 152,
+      "title": "Frontespizio",
+      "headword": null,
+      "field_names": [],
+      "cross_reference_count": 0
+    }
+  ],
+  "diverse_samples": [
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 153,
+      "offset": 425220104,
+      "kind": "document",
+      "headword": "a, A",
+      "title": "Pronuncia: a, A",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 13338,
+      "offset": 430861633,
+      "kind": "document",
+      "headword": "c, C",
+      "title": "Pronuncia: c, C",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 24125,
+      "offset": 435715548,
+      "kind": "document",
+      "headword": "d, D",
+      "title": "Pronuncia: d, D",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 34080,
+      "offset": 439971251,
+      "kind": "document",
+      "headword": "f, F",
+      "title": "Pronuncia: f, F",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 41883,
+      "offset": 443513253,
+      "kind": "document",
+      "headword": "i, I",
+      "title": "Pronuncia: i, I",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 49014,
+      "offset": 446700355,
+      "kind": "document",
+      "headword": "l, L",
+      "title": "Pronuncia: l, L",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 52084,
+      "offset": 448053913,
+      "kind": "document",
+      "headword": "m, M",
+      "title": "Pronuncia: m, M",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 58557,
+      "offset": 450881266,
+      "kind": "document",
+      "headword": "n, N",
+      "title": "Pronuncia: n, N",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 62980,
+      "offset": 452814685,
+      "kind": "document",
+      "headword": "p, P",
+      "title": "Pronuncia: p, P",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 72775,
+      "offset": 457277755,
+      "kind": "document",
+      "headword": "r, R",
+      "title": "Pronuncia: r, R",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 79399,
+      "offset": 460162185,
+      "kind": "document",
+      "headword": "s, S",
+      "title": "Pronuncia: s, S",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 92709,
+      "offset": 465949182,
+      "kind": "document",
+      "headword": "t, T",
+      "title": "Pronuncia: t, T",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 97991,
+      "offset": 468353397,
+      "kind": "document",
+      "headword": "u, U",
+      "title": "Pronuncia: u, U",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 0,
+      "anchor_count": 2,
+      "ordinal": 98950,
+      "offset": 468805929,
+      "kind": "document",
+      "headword": "v, V",
+      "title": "Pronuncia: v, V",
+      "parent_ordinal": null,
+      "runtime_verification": "export-field structural verification only"
+    },
+    {
+      "field_names": [
+        "dating",
+        "definitions",
+        "etymology",
+        "forms",
+        "grammar",
+        "lemma",
+        "phrases",
+        "proverbs",
+        "usage",
+        "zone_0",
+        "zone_17"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": true,
+      "has_usage": true,
+      "has_definitions": true,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 22,
+      "anchor_count": 31,
+      "ordinal": 15690,
+      "offset": 431893828,
+      "kind": "document",
+      "headword": "casa",
+      "title": "casa",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    },
+    {
+      "field_names": [
+        "forms",
+        "lemma",
+        "nomenclature"
+      ],
+      "has_lemma": true,
+      "has_grammar": false,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": true,
+      "cross_reference_count": 0,
+      "anchor_count": 3,
+      "ordinal": 15691,
+      "offset": 431897493,
+      "kind": "document",
+      "headword": "casa",
+      "title": "Nomenclatura: casa",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    },
+    {
+      "field_names": [
+        "dating",
+        "definitions",
+        "etymology",
+        "forms",
+        "grammar",
+        "lemma",
+        "phrases",
+        "usage",
+        "zone_0",
+        "zone_17",
+        "zone_20"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": true,
+      "has_usage": true,
+      "has_definitions": true,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 9,
+      "anchor_count": 26,
+      "ordinal": 50662,
+      "offset": 447437121,
+      "kind": "document",
+      "headword": "libro",
+      "title": "libro",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    },
+    {
+      "field_names": [
+        "forms",
+        "lemma",
+        "nomenclature"
+      ],
+      "has_lemma": true,
+      "has_grammar": false,
+      "has_language": false,
+      "has_etymology": false,
+      "has_usage": false,
+      "has_definitions": false,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": true,
+      "cross_reference_count": 0,
+      "anchor_count": 3,
+      "ordinal": 50663,
+      "offset": 447440360,
+      "kind": "document",
+      "headword": "libro",
+      "title": "Nomenclatura: libro",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    },
+    {
+      "field_names": [
+        "dating",
+        "definitions",
+        "etymology",
+        "grammar",
+        "lemma",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": true,
+      "has_usage": false,
+      "has_definitions": true,
+      "has_examples": false,
+      "has_authors": false,
+      "has_nomenclature": false,
+      "cross_reference_count": 2,
+      "anchor_count": 3,
+      "ordinal": 50664,
+      "offset": 447441906,
+      "kind": "document",
+      "headword": "libro-game",
+      "title": "libro-game",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    },
+    {
+      "field_names": [
+        "authors",
+        "dating",
+        "definitions",
+        "etymology",
+        "examples_and_quotations",
+        "forms",
+        "grammar",
+        "lemma",
+        "usage",
+        "zone_0"
+      ],
+      "has_lemma": true,
+      "has_grammar": true,
+      "has_language": false,
+      "has_etymology": true,
+      "has_usage": true,
+      "has_definitions": true,
+      "has_examples": true,
+      "has_authors": true,
+      "has_nomenclature": false,
+      "cross_reference_count": 3,
+      "anchor_count": 5,
+      "ordinal": 101992,
+      "offset": 470247094,
+      "kind": "document",
+      "headword": "zampillare",
+      "title": "zampillare",
+      "parent_ordinal": null,
+      "runtime_verification": "verified article family reference"
+    }
+  ],
+  "recommendations": [
+    "Define one explicit union schema for article fields and zone codes instead of emitting dynamic \"zone_<n>\" fallback keys.",
+    "Expose a separate markup/control metadata object for retained annotations, and keep the visible projected text field deterministic.",
+    "Separate document-frame grouping from supplemental parent-linked rows; add article_id/headword grouping and a stable frame_order list.",
+    "Represent 0xFE/0xAA and low control bytes as named semantic flags or preserve both hex and Unicode text in the field objects.",
+    "Promote known zones 1, 2, 4, 6, 7, 15 and 19 to first-class typed fields; keep unknown zones under explicit diagnostics.",
+    "Distinguish examples/quotations, authors, proverbs, nomenclature and inflection/appendix documents with an explicit document_type field."
+  ]
+}

@@ -1,0 +1,1700 @@
+[
+  {
+    "query": "libriciattolo",
+    "bucket": 64,
+    "lexical_offset": 347035561,
+    "posting_offset": 309724471,
+    "posting_count_field": 2,
+    "postings": [
+      {
+        "content_ordinal": 41985,
+        "content_offset": 443553586,
+        "position_value": 183,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1091,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 64,
+    "lexical_offset": 347035622,
+    "posting_offset": 309724490,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1096,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 64,
+    "lexical_offset": 347035655,
+    "posting_offset": 309724501,
+    "posting_count_field": -711,
+    "postings": null
+  },
+  {
+    "query": "librone",
+    "bucket": 64,
+    "lexical_offset": 347035670,
+    "posting_offset": 309726366,
+    "posting_count_field": 2,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1098,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 66996,
+        "content_offset": 454647874,
+        "position_value": 396,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 64,
+    "lexical_offset": 347035707,
+    "posting_offset": 309726380,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1100,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 65,
+    "lexical_offset": 350379404,
+    "posting_offset": 314334237,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1091,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 65,
+    "lexical_offset": 350379465,
+    "posting_offset": 314334252,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1096,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 65,
+    "lexical_offset": 350379498,
+    "posting_offset": 314334261,
+    "posting_count_field": 3,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 2,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50663,
+        "content_offset": 447440360,
+        "position_value": 2,
+        "content_marker": 44
+      },
+      {
+        "content_ordinal": 50664,
+        "content_offset": 447441906,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "query": "librone",
+    "bucket": 65,
+    "lexical_offset": 350379513,
+    "posting_offset": 314334269,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1098,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 65,
+    "lexical_offset": 350379550,
+    "posting_offset": 314334279,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1100,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 66,
+    "lexical_offset": 351766436,
+    "posting_offset": 314927795,
+    "posting_count_field": 4,
+    "postings": [
+      {
+        "content_ordinal": 8816,
+        "content_offset": 428956797,
+        "position_value": 29,
+        "content_marker": 31
+      },
+      {
+        "content_ordinal": 31014,
+        "content_offset": 438681811,
+        "position_value": 709,
+        "content_marker": 50
+      },
+      {
+        "content_ordinal": 31014,
+        "content_offset": 438681811,
+        "position_value": 167,
+        "content_marker": 50
+      },
+      {
+        "content_ordinal": 31014,
+        "content_offset": 438681811,
+        "position_value": 314,
+        "content_marker": 50
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 68,
+    "lexical_offset": 352651913,
+    "posting_offset": 315898787,
+    "posting_count_field": 47,
+    "postings": [
+      {
+        "content_ordinal": 3282,
+        "content_offset": 426558670,
+        "position_value": 57,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 7872,
+        "content_offset": 428559035,
+        "position_value": 69,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 7885,
+        "content_offset": 428563740,
+        "position_value": 56,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 10273,
+        "content_offset": 429582269,
+        "position_value": 65,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 10726,
+        "content_offset": 429771732,
+        "position_value": 55,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 11905,
+        "content_offset": 430252278,
+        "position_value": 56,
+        "content_marker": 12
+      },
+      {
+        "content_ordinal": 11906,
+        "content_offset": 430252749,
+        "position_value": 58,
+        "content_marker": 20
+      },
+      {
+        "content_ordinal": 11908,
+        "content_offset": 430253629,
+        "position_value": 60,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 11909,
+        "content_offset": 430254056,
+        "position_value": 58,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 12178,
+        "content_offset": 430369736,
+        "position_value": 62,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 23876,
+        "content_offset": 435604533,
+        "position_value": 57,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 27130,
+        "content_offset": 437008088,
+        "position_value": 56,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 27617,
+        "content_offset": 437210901,
+        "position_value": 56,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 29004,
+        "content_offset": 437792760,
+        "position_value": 72,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 29004,
+        "content_offset": 437792760,
+        "position_value": 12,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 30111,
+        "content_offset": 438297919,
+        "position_value": 62,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 31492,
+        "content_offset": 438877354,
+        "position_value": 62,
+        "content_marker": 31
+      },
+      {
+        "content_ordinal": 34003,
+        "content_offset": 439941487,
+        "position_value": 65,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 36262,
+        "content_offset": 440986380,
+        "position_value": 70,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 37106,
+        "content_offset": 441367124,
+        "position_value": 56,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 39532,
+        "content_offset": 442437343,
+        "position_value": 62,
+        "content_marker": 20
+      },
+      {
+        "content_ordinal": 41563,
+        "content_offset": 443366015,
+        "position_value": 57,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 46399,
+        "content_offset": 445561631,
+        "position_value": 63,
+        "content_marker": 20
+      },
+      {
+        "content_ordinal": 48958,
+        "content_offset": 446677470,
+        "position_value": 70,
+        "content_marker": 22
+      },
+      {
+        "content_ordinal": 50390,
+        "content_offset": 447304749,
+        "position_value": 57,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 50585,
+        "content_offset": 447395247,
+        "position_value": 59,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 50612,
+        "content_offset": 447409229,
+        "position_value": 59,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 50647,
+        "content_offset": 447429953,
+        "position_value": 62,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 50652,
+        "content_offset": 447431991,
+        "position_value": 60,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 50658,
+        "content_offset": 447434718,
+        "position_value": 58,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 50664,
+        "content_offset": 447441906,
+        "position_value": 57,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 51333,
+        "content_offset": 447724409,
+        "position_value": 61,
+        "content_marker": 35
+      },
+      {
+        "content_ordinal": 51354,
+        "content_offset": 447733596,
+        "position_value": 58,
+        "content_marker": 23
+      },
+      {
+        "content_ordinal": 51355,
+        "content_offset": 447734020,
+        "position_value": 58,
+        "content_marker": 22
+      },
+      {
+        "content_ordinal": 53539,
+        "content_offset": 448698342,
+        "position_value": 58,
+        "content_marker": 35
+      },
+      {
+        "content_ordinal": 55368,
+        "content_offset": 449497567,
+        "position_value": 56,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 60161,
+        "content_offset": 451571025,
+        "position_value": 62,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 66750,
+        "content_offset": 454532986,
+        "position_value": 60,
+        "content_marker": 32
+      },
+      {
+        "content_ordinal": 68047,
+        "content_offset": 455087525,
+        "position_value": 62,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 74544,
+        "content_offset": 458029906,
+        "position_value": 58,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 83600,
+        "content_offset": 461976523,
+        "position_value": 56,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 86606,
+        "content_offset": 463299314,
+        "position_value": 64,
+        "content_marker": 12
+      },
+      {
+        "content_ordinal": 93205,
+        "content_offset": 466166022,
+        "position_value": 56,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 100585,
+        "content_offset": 469585860,
+        "position_value": 56,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 100690,
+        "content_offset": 469627290,
+        "position_value": 71,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 100690,
+        "content_offset": 469627290,
+        "position_value": 8,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 107487,
+        "content_offset": 471421995,
+        "position_value": 60,
+        "content_marker": 74
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 70,
+    "lexical_offset": 354377819,
+    "posting_offset": 320071962,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 41985,
+        "content_offset": 443553586,
+        "position_value": 183,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 70,
+    "lexical_offset": 354377842,
+    "posting_offset": 320071967,
+    "posting_count_field": -565,
+    "postings": null
+  },
+  {
+    "query": "librone",
+    "bucket": 70,
+    "lexical_offset": 354377857,
+    "posting_offset": 320073545,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 66996,
+        "content_offset": 454647874,
+        "position_value": 396,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 71,
+    "lexical_offset": 355595828,
+    "posting_offset": 323255121,
+    "posting_count_field": 13,
+    "postings": [
+      {
+        "content_ordinal": 3198,
+        "content_offset": 426521236,
+        "position_value": 118,
+        "content_marker": 36
+      },
+      {
+        "content_ordinal": 5975,
+        "content_offset": 427712419,
+        "position_value": 302,
+        "content_marker": 37
+      },
+      {
+        "content_ordinal": 19808,
+        "content_offset": 433716367,
+        "position_value": 404,
+        "content_marker": 31
+      },
+      {
+        "content_ordinal": 22527,
+        "content_offset": 434994836,
+        "position_value": 792,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 26577,
+        "content_offset": 436771391,
+        "position_value": 502,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 31637,
+        "content_offset": 438938131,
+        "position_value": 226,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 35314,
+        "content_offset": 440554452,
+        "position_value": 193,
+        "content_marker": 34
+      },
+      {
+        "content_ordinal": 42419,
+        "content_offset": 443729795,
+        "position_value": 238,
+        "content_marker": 23
+      },
+      {
+        "content_ordinal": 50148,
+        "content_offset": 447199631,
+        "position_value": 175,
+        "content_marker": 21
+      },
+      {
+        "content_ordinal": 50966,
+        "content_offset": 447576216,
+        "position_value": 169,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 53371,
+        "content_offset": 448613514,
+        "position_value": 426,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 81551,
+        "content_offset": 461088998,
+        "position_value": 199,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 92174,
+        "content_offset": 465723308,
+        "position_value": 833,
+        "content_marker": 30
+      }
+    ]
+  },
+  {
+    "query": "librone",
+    "bucket": 71,
+    "lexical_offset": 355595843,
+    "posting_offset": 323255173,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 66996,
+        "content_offset": 454647874,
+        "position_value": 396,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 74,
+    "lexical_offset": 355926133,
+    "posting_offset": 323529009,
+    "posting_count_field": 8,
+    "postings": [
+      {
+        "content_ordinal": 35810,
+        "content_offset": 440780739,
+        "position_value": 47,
+        "content_marker": 47
+      },
+      {
+        "content_ordinal": 50663,
+        "content_offset": 447440360,
+        "position_value": 5,
+        "content_marker": 44
+      },
+      {
+        "content_ordinal": 50663,
+        "content_offset": 447440360,
+        "position_value": 114,
+        "content_marker": 44
+      },
+      {
+        "content_ordinal": 68882,
+        "content_offset": 455453584,
+        "position_value": 17,
+        "content_marker": 44
+      },
+      {
+        "content_ordinal": 74724,
+        "content_offset": 458118530,
+        "position_value": 95,
+        "content_marker": 48
+      },
+      {
+        "content_ordinal": 83252,
+        "content_offset": 461804880,
+        "position_value": 514,
+        "content_marker": 45
+      },
+      {
+        "content_ordinal": 90042,
+        "content_offset": 464785139,
+        "position_value": 47,
+        "content_marker": 45
+      },
+      {
+        "content_ordinal": 96000,
+        "content_offset": 467446629,
+        "position_value": 287,
+        "content_marker": 47
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 75,
+    "lexical_offset": 356224161,
+    "posting_offset": 323793012,
+    "posting_count_field": 69,
+    "postings": [
+      {
+        "content_ordinal": 1170,
+        "content_offset": 425665079,
+        "position_value": 175,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 10671,
+        "content_offset": 429748440,
+        "position_value": 398,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 11561,
+        "content_offset": 430102554,
+        "position_value": 416,
+        "content_marker": 34
+      },
+      {
+        "content_ordinal": 15807,
+        "content_offset": 431949418,
+        "position_value": 728,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 15833,
+        "content_offset": 431963364,
+        "position_value": 229,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 26027,
+        "content_offset": 436527489,
+        "position_value": 326,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 27128,
+        "content_offset": 437003959,
+        "position_value": 1192,
+        "content_marker": 45
+      },
+      {
+        "content_ordinal": 32562,
+        "content_offset": 439323770,
+        "position_value": 160,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 34537,
+        "content_offset": 440181991,
+        "position_value": 614,
+        "content_marker": 45
+      },
+      {
+        "content_ordinal": 35824,
+        "content_offset": 440788753,
+        "position_value": 186,
+        "content_marker": 47
+      },
+      {
+        "content_ordinal": 36943,
+        "content_offset": 441295378,
+        "position_value": 345,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 39779,
+        "content_offset": 442549051,
+        "position_value": 653,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 39975,
+        "content_offset": 442648985,
+        "position_value": 755,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 45761,
+        "content_offset": 445262205,
+        "position_value": 198,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 47382,
+        "content_offset": 446010571,
+        "position_value": 308,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 50127,
+        "content_offset": 447188175,
+        "position_value": 228,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 50127,
+        "content_offset": 447188175,
+        "position_value": 117,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 50136,
+        "content_offset": 447195285,
+        "position_value": 171,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 50452,
+        "content_offset": 447334113,
+        "position_value": 114,
+        "content_marker": 33
+      },
+      {
+        "content_ordinal": 50458,
+        "content_offset": 447339379,
+        "position_value": 258,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 220,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 33,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 6,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 26,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 14,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 12,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 8,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 16,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 24,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 14,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 5,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 16,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 33,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 50,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 6,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 8,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 24,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 207,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 89,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 14,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 26,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 70,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 52119,
+        "content_offset": 448069517,
+        "position_value": 215,
+        "content_marker": 48
+      },
+      {
+        "content_ordinal": 54235,
+        "content_offset": 448997533,
+        "position_value": 439,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 54902,
+        "content_offset": 449287853,
+        "position_value": 169,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 54928,
+        "content_offset": 449299537,
+        "position_value": 284,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 57168,
+        "content_offset": 450284085,
+        "position_value": 296,
+        "content_marker": 13
+      },
+      {
+        "content_ordinal": 57791,
+        "content_offset": 450549784,
+        "position_value": 788,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 58789,
+        "content_offset": 450981798,
+        "position_value": 252,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 59323,
+        "content_offset": 451212547,
+        "position_value": 833,
+        "content_marker": 25
+      },
+      {
+        "content_ordinal": 60395,
+        "content_offset": 451676686,
+        "position_value": 1709,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 61835,
+        "content_offset": 452308721,
+        "position_value": 931,
+        "content_marker": 44
+      },
+      {
+        "content_ordinal": 62183,
+        "content_offset": 452476661,
+        "position_value": 389,
+        "content_marker": 24
+      },
+      {
+        "content_ordinal": 63110,
+        "content_offset": 452874079,
+        "position_value": 602,
+        "content_marker": 25
+      },
+      {
+        "content_ordinal": 68312,
+        "content_offset": 455203816,
+        "position_value": 192,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 77545,
+        "content_offset": 459333178,
+        "position_value": 253,
+        "content_marker": 30
+      },
+      {
+        "content_ordinal": 79470,
+        "content_offset": 460192434,
+        "position_value": 217,
+        "content_marker": 20
+      },
+      {
+        "content_ordinal": 81769,
+        "content_offset": 461187581,
+        "position_value": 178,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 83145,
+        "content_offset": 461755250,
+        "position_value": 897,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 84252,
+        "content_offset": 462267906,
+        "position_value": 206,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 86915,
+        "content_offset": 463441693,
+        "position_value": 226,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 89267,
+        "content_offset": 464446149,
+        "position_value": 323,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 90050,
+        "content_offset": 464790599,
+        "position_value": 238,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 92680,
+        "content_offset": 465936993,
+        "position_value": 188,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 92929,
+        "content_offset": 466038382,
+        "position_value": 341,
+        "content_marker": 49
+      },
+      {
+        "content_ordinal": 95200,
+        "content_offset": 467087307,
+        "position_value": 585,
+        "content_marker": 28
+      },
+      {
+        "content_ordinal": 96463,
+        "content_offset": 467639624,
+        "position_value": 247,
+        "content_marker": 32
+      },
+      {
+        "content_ordinal": 100377,
+        "content_offset": 469486341,
+        "position_value": 220,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 101084,
+        "content_offset": 469813839,
+        "position_value": 1152,
+        "content_marker": 45
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 76,
+    "lexical_offset": 362559977,
+    "posting_offset": 325481717,
+    "posting_count_field": 2,
+    "postings": [
+      {
+        "content_ordinal": 734245,
+        "content_offset": 524584426,
+        "position_value": 2,
+        "content_marker": -68,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734245,
+        "content_offset": 524584426,
+        "position_value": 1,
+        "content_marker": -68,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 76,
+    "lexical_offset": 362560074,
+    "posting_offset": 325481741,
+    "posting_count_field": 4,
+    "postings": [
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 32,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 17,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734248,
+        "content_offset": 524584613,
+        "position_value": 2,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734248,
+        "content_offset": 524584613,
+        "position_value": 1,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 76,
+    "lexical_offset": 362560107,
+    "posting_offset": 325481759,
+    "posting_count_field": 7,
+    "postings": [
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 3,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 8,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734237,
+        "content_offset": 524583951,
+        "position_value": 2,
+        "content_marker": -26,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734237,
+        "content_offset": 524583951,
+        "position_value": 1,
+        "content_marker": -26,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734254,
+        "content_offset": 524584921,
+        "position_value": 2,
+        "content_marker": -18,
+        "referenced_ordinal": 50664
+      },
+      {
+        "content_ordinal": 734254,
+        "content_offset": 524584921,
+        "position_value": 2,
+        "content_marker": -18,
+        "referenced_ordinal": 50664
+      },
+      {
+        "content_ordinal": 734254,
+        "content_offset": 524584921,
+        "position_value": 2,
+        "content_marker": -18,
+        "referenced_ordinal": 50664
+      }
+    ]
+  },
+  {
+    "query": "librone",
+    "bucket": 76,
+    "lexical_offset": 362560122,
+    "posting_offset": 325481775,
+    "posting_count_field": 2,
+    "postings": [
+      {
+        "content_ordinal": 734249,
+        "content_offset": 524584673,
+        "position_value": 2,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734249,
+        "content_offset": 524584673,
+        "position_value": 1,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 76,
+    "lexical_offset": 362560214,
+    "posting_offset": 325481799,
+    "posting_count_field": 2,
+    "postings": [
+      {
+        "content_ordinal": 734251,
+        "content_offset": 524584794,
+        "position_value": 2,
+        "content_marker": -64,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734251,
+        "content_offset": 524584794,
+        "position_value": 1,
+        "content_marker": -64,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 77,
+    "lexical_offset": 386000716,
+    "posting_offset": 330323158,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 502569,
+        "content_offset": 509798795,
+        "position_value": 2,
+        "content_marker": 43
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 77,
+    "lexical_offset": 386000813,
+    "posting_offset": 330323178,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 139606,
+        "content_offset": 474429464,
+        "position_value": 2,
+        "content_marker": 37
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 77,
+    "lexical_offset": 386000846,
+    "posting_offset": 330323186,
+    "posting_count_field": 3,
+    "postings": [
+      {
+        "content_ordinal": 112269,
+        "content_offset": 471873223,
+        "position_value": 3,
+        "content_marker": 35
+      },
+      {
+        "content_ordinal": 112269,
+        "content_offset": 471873223,
+        "position_value": 1,
+        "content_marker": 35
+      },
+      {
+        "content_ordinal": 207223,
+        "content_offset": 480865801,
+        "position_value": 2,
+        "content_marker": 39
+      }
+    ]
+  },
+  {
+    "query": "librone",
+    "bucket": 77,
+    "lexical_offset": 386000861,
+    "posting_offset": 330323196,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 139353,
+        "content_offset": 474406161,
+        "position_value": 2,
+        "content_marker": 37
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 77,
+    "lexical_offset": 386000953,
+    "posting_offset": 330323216,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 230648,
+        "content_offset": 483140165,
+        "position_value": 2,
+        "content_marker": 39
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 79,
+    "lexical_offset": 399343584,
+    "posting_offset": 338276691,
+    "posting_count_field": 4,
+    "postings": [
+      {
+        "content_ordinal": 41985,
+        "content_offset": 443553586,
+        "position_value": 183,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1091,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 734245,
+        "content_offset": 524584426,
+        "position_value": 2,
+        "content_marker": -68,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734245,
+        "content_offset": 524584426,
+        "position_value": 1,
+        "content_marker": -68,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 79,
+    "lexical_offset": 399343681,
+    "posting_offset": 338276734,
+    "posting_count_field": 5,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1096,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 32,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734204,
+        "content_offset": 524582814,
+        "position_value": 17,
+        "content_marker": -15,
+        "referenced_ordinal": 50650
+      },
+      {
+        "content_ordinal": 734248,
+        "content_offset": 524584613,
+        "position_value": 2,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734248,
+        "content_offset": 524584613,
+        "position_value": 1,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 79,
+    "lexical_offset": 399343714,
+    "posting_offset": 338276763,
+    "posting_count_field": -703,
+    "postings": null
+  },
+  {
+    "query": "librone",
+    "bucket": 79,
+    "lexical_offset": 399343729,
+    "posting_offset": 338278610,
+    "posting_count_field": 4,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1098,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 66996,
+        "content_offset": 454647874,
+        "position_value": 396,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 734249,
+        "content_offset": 524584673,
+        "position_value": 2,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734249,
+        "content_offset": 524584673,
+        "position_value": 1,
+        "content_marker": -62,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 79,
+    "lexical_offset": 399343821,
+    "posting_offset": 338278648,
+    "posting_count_field": 3,
+    "postings": [
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1100,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 734251,
+        "content_offset": 524584794,
+        "position_value": 2,
+        "content_marker": -64,
+        "referenced_ordinal": 50662
+      },
+      {
+        "content_ordinal": 734251,
+        "content_offset": 524584794,
+        "position_value": 1,
+        "content_marker": -64,
+        "referenced_ordinal": 50662
+      }
+    ]
+  },
+  {
+    "query": "libriciattolo",
+    "bucket": 82,
+    "lexical_offset": 407686762,
+    "posting_offset": 344338542,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 1365565,
+        "content_offset": 590587499,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "query": "librino",
+    "bucket": 82,
+    "lexical_offset": 407686804,
+    "posting_offset": 344338550,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 1365568,
+        "content_offset": 590588374,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 82,
+    "lexical_offset": 407686821,
+    "posting_offset": 344338554,
+    "posting_count_field": 7,
+    "postings": [
+      {
+        "content_ordinal": 1303918,
+        "content_offset": 555230900,
+        "position_value": 2,
+        "content_marker": 21
+      },
+      {
+        "content_ordinal": 1313128,
+        "content_offset": 560304459,
+        "position_value": 6,
+        "content_marker": 39
+      },
+      {
+        "content_ordinal": 1365569,
+        "content_offset": 590588633,
+        "position_value": 1,
+        "content_marker": 12
+      },
+      {
+        "content_ordinal": 1365570,
+        "content_offset": 590597179,
+        "position_value": 1,
+        "content_marker": 30
+      },
+      {
+        "content_ordinal": 1370451,
+        "content_offset": 593677763,
+        "position_value": 3,
+        "content_marker": 22
+      },
+      {
+        "content_ordinal": 1370462,
+        "content_offset": 593681403,
+        "position_value": 3,
+        "content_marker": 23
+      },
+      {
+        "content_ordinal": 1411499,
+        "content_offset": 619240707,
+        "position_value": 2,
+        "content_marker": 37
+      }
+    ]
+  },
+  {
+    "query": "librone",
+    "bucket": 82,
+    "lexical_offset": 407686836,
+    "posting_offset": 344338576,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 1365571,
+        "content_offset": 590597495,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "query": "libruccio",
+    "bucket": 82,
+    "lexical_offset": 407686896,
+    "posting_offset": 344338588,
+    "posting_count_field": 1,
+    "postings": [
+      {
+        "content_ordinal": 1365574,
+        "content_offset": 590598621,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "query": "libro",
+    "bucket": 83,
+    "lexical_offset": 408814718,
+    "posting_offset": 344699415,
+    "posting_count_field": 11,
+    "postings": [
+      {
+        "content_ordinal": 16945,
+        "content_offset": 432453684,
+        "position_value": 504,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 20064,
+        "content_offset": 433838470,
+        "position_value": 491,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 41575,
+        "content_offset": 443371719,
+        "position_value": 1489,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 1157,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 3,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 33,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 17,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 50662,
+        "content_offset": 447437121,
+        "position_value": 26,
+        "content_marker": 26
+      },
+      {
+        "content_ordinal": 53539,
+        "content_offset": 448698342,
+        "position_value": 372,
+        "content_marker": 35
+      },
+      {
+        "content_ordinal": 61829,
+        "content_offset": 452305422,
+        "position_value": 294,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 86010,
+        "content_offset": 463041903,
+        "position_value": 672,
+        "content_marker": 15
+      }
+    ]
+  }
+]

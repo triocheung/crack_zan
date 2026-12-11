@@ -1,0 +1,35 @@
+# Source data, captured data files, and binary dumps
+*.dat
+*.DAT
+*.bin
+*.BIN
+*.csv
+*.CSV
+*.pml
+*.PML
+*.gz
+*.GZ
+
+# Executable and compiled artifacts
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.com
+*.COM
+*.sys
+*.SYS
+*.pyd
+*.PYD
+*.so
+*.dylib
+*.obj
+*.o
+*.class
+
+# Generated full-corpus exports and local analysis tooling
+exports/articles/
+.step*/
+step30_project/
+__pycache__/
+*.py[cod]

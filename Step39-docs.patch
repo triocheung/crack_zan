@@ -1,0 +1,41 @@
+--- a/FINDINGS.md
++++ b/FINDINGS.md
+@@ -180,3 +180,9 @@
+ ## Step 38 Slot 7 lexical encoding
+ 
+ The complete Slot 7 walk found 31,951 three-byte prefixes. Exactly 16 occur in the 122,567 supplemental-target records, a contiguous ordinal block. Independent anchor training and held-out spelling checks recovered reusable XOR bytes for all 16 families. The decoder yields 101,674 complete spellings and 20,893 partial records. The earlier two-byte-surplus controls remain valid for their candidate set. Each captured query has one exact indexed supplemental spelling and reaches the expected primary, with the full Slot 7 envelope inside its first read. Three direct supplemental candidates lack a Slot 7 reference. Decision A within the validated supplemental byte coverage. [Step 38 report](STEP38_SLOT7_LEXICAL_ENCODING.md)
++
++## Step 39 primary Slot 7 records
++
++The 16 Step 38 mask families account for 139,891 primary records at Slot 7 ordinals 403,396 through 543,286. Toggling bit `0x08` of the second prefix byte selects the corresponding family. The decoded prefixes start with `FE` in 136,068 records and `53 5F FE` in 3,822. The remaining record starts with `15` and contains `000Fronte`. The [Step 39 report](STEP39_PRIMARY_LEXICAL_FORMAT.md) assigns decision B. The [regression log](results/step39_regression.log) records 23 passing tests.
++
++The [comparison](results/step39_cross_validation.json) reports 60,732 matches among 71,374 rows. Treat that figure as provisional. The probe skips four bytes for a three-byte marker and counts missing comparison targets as mismatches. It saves 100 mismatch examples. Recheck the field boundaries and eligibility rules before using this count to assess accuracy.
+--- a/HYPOTHESES.md
++++ b/HYPOTHESES.md
+@@ -100,3 +100,7 @@
+ ## Step 38 Slot 7 encoding revision
+ 
+ The supplemental bodies support a three-byte prefix followed by CP1252 text XORed with a family-specific pad. Held-out anchors independently confirm every exposed mask position, with greater uncertainty where only one held-out lemma confirms a byte. A same-parent join can yield alternate spellings, and ten held-out labels disagree with the decoded spelling. No observed Slot 2 mask contains a complete recovered Slot 7 mask. Mask cycling, the primary-target body layouts, and selection of the actual runtime record remain open. The earlier two-byte-surplus and Slot 6 pairwise-XOR experiments remain bounded controls. [Step 38 evidence](STEP38_SLOT7_LEXICAL_ENCODING.md)
++
++## Step 39 primary lexical fields
++
++The paired prefixes support reuse of the validated supplemental masks on the related primary block. The roles of `FE`, `F4` and the embedded non-ASCII bytes remain open. Preserve those bytes when testing the first-field projection. Test the three-byte marker with the first letter intact and separate records lacking an eligible target from spelling disagreements. Require independent evidence for any mask extension. See [field analysis](results/step39_field_analysis.json) and [mask extension](results/step39_mask_extension.json).
+--- a/README.md
++++ b/README.md
+@@ -204,3 +204,16 @@
+ ```
+ 
+ `slot7-lexical` prints JSON Lines by default. Use `--output` with a new `.json` or `.json.gz` path for a JSON array. Each result preserves the raw envelope and frame relationships, with complete text or validated prefix bytes where available. The older two-byte-surplus probe can still run separately as `step38_slot7_encoding.py`. [Step 38 report](STEP38_SLOT7_LEXICAL_ENCODING.md) · [Mask validation](results/step38_mask_validation.json) · [Candidate resolution](results/step38_candidate_resolution.json) · [Regression log](results/step38_regression.log)
++
++## Step 39 primary Slot 7 records
++
++From the analysis directory, inspect the primary record for *casa* with the first command. The second command regenerates the four analysis JSON files in a fresh directory. Choose another unused directory if it already contains results.
++
++```powershell
++python -B .\scripts\zing_dat.py slot7-primary --first 532412 --count 1
++python -B .\scripts\step39_primary_lexical_format.py --output-directory .\results\step39_recheck
++```
++
++[Step 39 report](STEP39_PRIMARY_LEXICAL_FORMAT.md) | [Primary encoding](results/step39_primary_encoding.json) | [Cross-validation](results/step39_cross_validation.json) | [Field analysis](results/step39_field_analysis.json) | [Mask extension](results/step39_mask_extension.json) | [Regression log](results/step39_regression.log)
++
++The report establishes the prefix relationship. The comparison count remains provisional. See the Step 39 entry in [FINDINGS.md](FINDINGS.md) for the outstanding checks.

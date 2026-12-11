@@ -1,0 +1,40 @@
+{
+  "step": "40",
+  "baseline_family": "5074e6",
+  "baseline_mask_hex": "8e7250792f22e235deadbaae8e8bb5be5d",
+  "candidate_positions": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "candidate_mask_bytes_hex": "bf2d81808c6f8a",
+  "candidate_full_mask_hex": "8e7250792f22e235deadbaae8e8bb5be5dbf2d81808c6f8a",
+  "candidate_payload_xor_target_hex": "8e7250792f22e235deadbaae8e8bb5be5dbf2d81808c6f8a",
+  "evidence_level": "Candidate bytes supported by one plaintext source",
+  "independent_confirmation_count": 0,
+  "existing_validated_mask_bytes": "preserved without modification",
+  "production_decoder_modified": false,
+  "classifications": [
+    {
+      "block": "supplemental",
+      "family": "5074e6",
+      "baseline_completely_masked": 7799,
+      "candidate_completely_masked": 7861,
+      "candidate_printable_outputs": 7861,
+      "hypothetical_coverage_improvement": 62
+    },
+    {
+      "block": "primary",
+      "family": "507ce6",
+      "baseline_completely_masked": 883,
+      "candidate_completely_masked": 4514,
+      "candidate_printable_outputs": 4498,
+      "hypothetical_coverage_improvement": 3631
+    }
+  ],
+  "partition_method": "Normalized spelling and primary parent; not used for promotion because there is no second plaintext source."
+}

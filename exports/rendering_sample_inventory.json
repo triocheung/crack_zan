@@ -1,0 +1,88 @@
+{
+  "libro": {
+    "search_term": "libro",
+    "lemma_field_candidate_frames": [
+      {
+        "ordinal": 50662,
+        "file_offset": 447437121,
+        "frame_size": 3239,
+        "marker": 26
+      },
+      {
+        "ordinal": 50663,
+        "file_offset": 447440360,
+        "frame_size": 1546,
+        "marker": 44
+      },
+      {
+        "ordinal": 50664,
+        "file_offset": 447441906,
+        "frame_size": 464,
+        "marker": 18
+      }
+    ],
+    "displayed_headword": "libro",
+    "rendering_reference": "libro_runtime_rendering.json",
+    "rendering_byte_length": 9818,
+    "rendering_sha256": "29a4c3ae0c60f1be6c65970bae31865a06f925fbfba47331294d698a248db48e",
+    "numbered_senses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "validation": "Visually verified against the running application and two matching rendering buffers",
+    "frame_to_rendering_cardinality": "unverified"
+  },
+  "casa": {
+    "search_term": "casa",
+    "lemma_field_candidate_frames": [
+      {
+        "ordinal": 15690,
+        "file_offset": 431893828,
+        "frame_size": 3665,
+        "marker": 25
+      },
+      {
+        "ordinal": 15691,
+        "file_offset": 431897493,
+        "frame_size": 1990,
+        "marker": 43
+      }
+    ]
+  },
+  "stracciare": {
+    "search_term": "stracciare",
+    "lemma_field_candidate_frames": [
+      {
+        "ordinal": 90934,
+        "file_offset": 465184577,
+        "frame_size": 1002,
+        "marker": 18
+      }
+    ]
+  },
+  "zampillare": {
+    "search_term": "zampillare",
+    "lemma_field_candidate_frames": [
+      {
+        "ordinal": 101992,
+        "file_offset": 470247094,
+        "frame_size": 540,
+        "marker": 18
+      }
+    ],
+    "displayed_headword": "zampill\u00e0re",
+    "rendering_reference": "zampillare_runtime_rendering.json",
+    "rendering_byte_length": 1216,
+    "rendering_sha256": "1fffd5a0d920f59ce5f400fabfdc265617268c26f051c16578db65255cd10595",
+    "lettered_sections": [
+      "A",
+      "B"
+    ],
+    "validation": "Visually verified against the running application and two matching rendering buffers",
+    "frame_to_rendering_cardinality": "unverified"
+  }
+}

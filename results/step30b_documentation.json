@@ -1,0 +1,209 @@
+{
+  "normalisation": {
+    "example": "OO.PP. -> oopp",
+    "comma": "discard at word end",
+    "split": [
+      "space",
+      "apostrophe",
+      "slash",
+      "hyphen",
+      "paragraph end"
+    ],
+    "retain": "letters, digits, comma",
+    "fold": "lowercase and remove accent/diacritic"
+  },
+  "positions": "stored posting values verified, unit and evaluation strategy unresolved",
+  "sources": [
+    {
+      "Path": "E:\\Users\\jkerchek\\Desktop\\zing2008\\Manuale.DOC",
+      "Hash": "1E5C1CB024AEE09DCEC893FA987A4A2D71E111DF6909C2309340C35B10389E4C"
+    },
+    {
+      "Path": "E:\\Users\\jkerchek\\Desktop\\zing2008\\NOMOUSE.TXT",
+      "Hash": "D81C20777F872ABFE14AD621CAAB87ED8BE4C9A4E5FC5295FA6A0017CC45FA18"
+    }
+  ],
+  "verified_search_area_ids": [],
+  "zones_zampillare": [
+    {
+      "id": 0,
+      "offset": 42,
+      "literal_text": "FLESSIONE"
+    },
+    {
+      "id": 1,
+      "offset": 125,
+      "literal_text": "zampillare "
+    },
+    {
+      "id": 12,
+      "offset": 190,
+      "literal_text": "(o "
+    },
+    {
+      "id": 1,
+      "offset": 222,
+      "literal_text": "z-"
+    },
+    {
+      "id": 12,
+      "offset": 270,
+      "literal_text": ")"
+    },
+    {
+      "id": 4,
+      "offset": 342,
+      "literal_text": "vc. onomat.; "
+    },
+    {
+      "id": 15,
+      "offset": 413,
+      "literal_text": "av. 1400"
+    },
+    {
+      "id": 4,
+      "offset": 440,
+      "literal_text": ""
+    },
+    {
+      "id": 0,
+      "offset": 549,
+      "literal_text": "A"
+    },
+    {
+      "id": 2,
+      "offset": 572,
+      "literal_text": " v. intr. (aus. essere o avere)"
+    },
+    {
+      "id": 6,
+      "offset": 724,
+      "literal_text": " Sgorgare con impeto formando uno zampillo: "
+    },
+    {
+      "id": 7,
+      "offset": 822,
+      "literal_text": "l'acqua da viva pomice zampilla "
+    },
+    {
+      "id": 8,
+      "offset": 872,
+      "literal_text": "(POLIZIANO)"
+    },
+    {
+      "id": 6,
+      "offset": 937,
+      "literal_text": "; un getto di sangue zampilla dalla ferita. "
+    },
+    {
+      "id": 12,
+      "offset": 1017,
+      "literal_text": "SIN."
+    },
+    {
+      "id": 6,
+      "offset": 1046,
+      "literal_text": " Sprizzare."
+    },
+    {
+      "id": 0,
+      "offset": 1148,
+      "literal_text": "B"
+    },
+    {
+      "id": 2,
+      "offset": 1171,
+      "literal_text": " v. tr."
+    },
+    {
+      "id": 6,
+      "offset": 1239,
+      "literal_text": " "
+    },
+    {
+      "id": 5,
+      "offset": 1285,
+      "literal_text": "(raro"
+    },
+    {
+      "id": 12,
+      "offset": 1318,
+      "literal_text": ", "
+    },
+    {
+      "id": 5,
+      "offset": 1339,
+      "literal_text": "lett.)"
+    },
+    {
+      "id": 6,
+      "offset": 1381,
+      "literal_text": " Fare zampillare: "
+    },
+    {
+      "id": 7,
+      "offset": 1418,
+      "literal_text": "La ferita zampillava sangue "
+    },
+    {
+      "id": 8,
+      "offset": 1464,
+      "literal_text": "(NIEVO)"
+    },
+    {
+      "id": 6,
+      "offset": 1525,
+      "literal_text": "."
+    }
+  ],
+  "dataset_locations": {
+    "Tommaseo_Bellini": "unlocated",
+    "main": "sampled DAT lemma frames",
+    "anagrams": "unlocated",
+    "inflections": "sampled DAT supplemental links",
+    "support": "browse-only, storage unlocated",
+    "bitmap": "DAT slot 9",
+    "games": "unlocated",
+    "nomenclature": "sampled DAT companions",
+    "audio": "unlocated"
+  },
+  "cross_article_context": {
+    "15": "date",
+    "4": "etymology context resumes"
+  },
+  "manual_sections": [
+    "1. In breve",
+    "2. Installazione e lancio",
+    "2.1 Lancio del programma direttamente dal lettore di cd-rom",
+    "2.2 Installazione del programma e dei dati su disco rigido",
+    "2.3 Installazione in rete e consultazione multiutente",
+    "3. Modalità di interrogazione",
+    "3.1 Ricerca immediata",
+    "3.2 Ricerca semplice",
+    "3.3 Ricerca avanzata",
+    "3.4 Tommaseo-Bellini",
+    "4. Navigazione all’interno della ricerca",
+    "5. Impostazione delle preferenze",
+    "6. Documenti accessori",
+    "6.1 Indice generale",
+    "6.2 Ricerca anagrammi",
+    "6.3 Giochi",
+    "7. Ricerche predefinite e indici",
+    "7.1 Ricerche predefinite",
+    "7.2 Indici",
+    "8. Navigatore ipertestuale",
+    "9. Ricerca di parole nella voce",
+    "10. Generalità sull’interfaccia",
+    "10.1 Barra degli strumenti e menu",
+    "10.2 Editing del testo",
+    "10.3 La finestra di lavoro",
+    "10.4 Utilizzo senza mouse: le scorciatoie da tastiera",
+    "10.5 Stampa di un documento",
+    "11. Linguaggio di ricerca e metodi di indicizzazione",
+    "11.1 Caratteristiche dei dati e del motore di ricerca",
+    "11.2 Linguaggio di ricerca",
+    "12. Requisiti tecnici",
+    "13. Installazione in rete",
+    "14. In caso di problemi"
+  ]
+}

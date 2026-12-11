@@ -1,0 +1,11 @@
+test_display_spelling_lemma_and_inflection_targets (test_zing_dat.StructuralCLI.test_display_spelling_lemma_and_inflection_targets) ... ok
+test_frames_resolve_and_reject_invalid_ordinals (test_zing_dat.StructuralCLI.test_frames_resolve_and_reject_invalid_ordinals) ... ok
+test_inspection_and_resource (test_zing_dat.StructuralCLI.test_inspection_and_resource) ... ok
+test_positive_postings_are_machine_readable (test_zing_dat.StructuralCLI.test_positive_postings_are_machine_readable) ... ok
+test_second_index_export (test_zing_dat.StructuralCLI.test_second_index_export) ... ok
+test_source_output_rejected (test_zing_dat.StructuralCLI.test_source_output_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.618s
+
+OK

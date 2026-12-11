@@ -1,0 +1,3974 @@
+[
+  {
+    "lemma_key": "007",
+    "lemma_key_hex": "303037",
+    "sparse_text_offset": 351582865,
+    "lexical_offset": 349170479,
+    "posting_offset": 314063071,
+    "postings": [
+      {
+        "content_ordinal": 102163,
+        "content_offset": 470324378,
+        "position_value": 5,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "abituro",
+    "lemma_key_hex": "6162697475726f",
+    "sparse_text_offset": 351582875,
+    "lexical_offset": 349179561,
+    "posting_offset": 314074192,
+    "postings": [
+      {
+        "content_ordinal": 489,
+        "content_offset": 425368490,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "accione",
+    "lemma_key_hex": "616363696f6e65",
+    "sparse_text_offset": 351582889,
+    "lexical_offset": 349189402,
+    "posting_offset": 314075840,
+    "postings": [
+      {
+        "content_ordinal": 911,
+        "content_offset": 425552445,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "acosmismo",
+    "lemma_key_hex": "61636f736d69736d6f",
+    "sparse_text_offset": 351582903,
+    "lexical_offset": 349199044,
+    "posting_offset": 314077472,
+    "postings": [
+      {
+        "content_ordinal": 1320,
+        "content_offset": 425723740,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "adipe",
+    "lemma_key_hex": "6164697065",
+    "sparse_text_offset": 351582919,
+    "lexical_offset": 349208505,
+    "posting_offset": 314079207,
+    "postings": [
+      {
+        "content_ordinal": 1731,
+        "content_offset": 425902594,
+        "position_value": 1,
+        "content_marker": 13
+      }
+    ]
+  },
+  {
+    "lemma_key": "affievolito",
+    "lemma_key_hex": "6166666965766f6c69746f",
+    "sparse_text_offset": 351582931,
+    "lexical_offset": 349218000,
+    "posting_offset": 314080837,
+    "postings": [
+      {
+        "content_ordinal": 2144,
+        "content_offset": 426073658,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "agguato",
+    "lemma_key_hex": "6167677561746f",
+    "sparse_text_offset": 351582949,
+    "lexical_offset": 349227626,
+    "posting_offset": 314082507,
+    "postings": [
+      {
+        "content_ordinal": 2530,
+        "content_offset": 426241016,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "alcedine",
+    "lemma_key_hex": "616c636564696e65",
+    "sparse_text_offset": 351582963,
+    "lexical_offset": 349236296,
+    "posting_offset": 314084346,
+    "postings": [
+      {
+        "content_ordinal": 2926,
+        "content_offset": 426408241,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "alloppiamento",
+    "lemma_key_hex": "616c6c6f707069616d656e746f",
+    "sparse_text_offset": 351582977,
+    "lexical_offset": 349245610,
+    "posting_offset": 314086018,
+    "postings": [
+      {
+        "content_ordinal": 3358,
+        "content_offset": 426591202,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "amelia",
+    "lemma_key_hex": "616d656c6961",
+    "sparse_text_offset": 351582997,
+    "lexical_offset": 349254701,
+    "posting_offset": 314087805,
+    "postings": [
+      {
+        "content_ordinal": 3778,
+        "content_offset": 426780647,
+        "position_value": 1,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 106328,
+        "content_offset": 471173039,
+        "position_value": 1,
+        "content_marker": 39
+      }
+    ]
+  },
+  {
+    "lemma_key": "ampolla",
+    "lemma_key_hex": "616d706f6c6c61",
+    "sparse_text_offset": 351583009,
+    "lexical_offset": 349264333,
+    "posting_offset": 314089463,
+    "postings": [
+      {
+        "content_ordinal": 4167,
+        "content_offset": 426945347,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "anglicizzare",
+    "lemma_key_hex": "616e676c6963697a7a617265",
+    "sparse_text_offset": 351583023,
+    "lexical_offset": 349273559,
+    "posting_offset": 314091191,
+    "postings": [
+      {
+        "content_ordinal": 4567,
+        "content_offset": 427123192,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "antiacido",
+    "lemma_key_hex": "616e7469616369646f",
+    "sparse_text_offset": 351583041,
+    "lexical_offset": 349282880,
+    "posting_offset": 314092885,
+    "postings": [
+      {
+        "content_ordinal": 4939,
+        "content_offset": 427288474,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "antiuomo",
+    "lemma_key_hex": "616e7469756f6d6f",
+    "sparse_text_offset": 351583057,
+    "lexical_offset": 349293616,
+    "posting_offset": 314094427,
+    "postings": [
+      {
+        "content_ordinal": 5399,
+        "content_offset": 427464490,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "appiattamento",
+    "lemma_key_hex": "61707069617474616d656e746f",
+    "sparse_text_offset": 351583071,
+    "lexical_offset": 349303085,
+    "posting_offset": 314096048,
+    "postings": [
+      {
+        "content_ordinal": 5812,
+        "content_offset": 427636412,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "architettare",
+    "lemma_key_hex": "617263686974657474617265",
+    "sparse_text_offset": 351583091,
+    "lexical_offset": 349312687,
+    "posting_offset": 314097732,
+    "postings": [
+      {
+        "content_ordinal": 6222,
+        "content_offset": 427814908,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "arrendevolezza",
+    "lemma_key_hex": "617272656e6465766f6c657a7a61",
+    "sparse_text_offset": 351583109,
+    "lexical_offset": 349321931,
+    "posting_offset": 314099480,
+    "postings": [
+      {
+        "content_ordinal": 6644,
+        "content_offset": 428003044,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "asigc",
+    "lemma_key_hex": "6173696763",
+    "sparse_text_offset": 351583129,
+    "lexical_offset": 349331466,
+    "posting_offset": 314101216,
+    "postings": [
+      {
+        "content_ordinal": 102902,
+        "content_offset": 470547762,
+        "position_value": 1,
+        "content_marker": 28
+      }
+    ]
+  },
+  {
+    "lemma_key": "assurgere",
+    "lemma_key_hex": "617373757267657265",
+    "sparse_text_offset": 351583141,
+    "lexical_offset": 349341116,
+    "posting_offset": 314102896,
+    "postings": [
+      {
+        "content_ordinal": 7411,
+        "content_offset": 428347231,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "attralciatura",
+    "lemma_key_hex": "61747472616c63696174757261",
+    "sparse_text_offset": 351583157,
+    "lexical_offset": 349350534,
+    "posting_offset": 314104571,
+    "postings": [
+      {
+        "content_ordinal": 7810,
+        "content_offset": 428527030,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "automa",
+    "lemma_key_hex": "6175746f6d61",
+    "sparse_text_offset": 351583177,
+    "lexical_offset": 349360580,
+    "posting_offset": 314106243,
+    "postings": [
+      {
+        "content_ordinal": 8231,
+        "content_offset": 428701677,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "avviluppamento",
+    "lemma_key_hex": "617676696c757070616d656e746f",
+    "sparse_text_offset": 351583189,
+    "lexical_offset": 349370416,
+    "posting_offset": 314107905,
+    "postings": [
+      {
+        "content_ordinal": 8645,
+        "content_offset": 428881866,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "baghetta",
+    "lemma_key_hex": "6261676865747461",
+    "sparse_text_offset": 351583209,
+    "lexical_offset": 349379659,
+    "posting_offset": 314109702,
+    "postings": [
+      {
+        "content_ordinal": 9046,
+        "content_offset": 429053471,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "baobab",
+    "lemma_key_hex": "62616f626162",
+    "sparse_text_offset": 351583223,
+    "lexical_offset": 349388733,
+    "posting_offset": 314111485,
+    "postings": [
+      {
+        "content_ordinal": 9444,
+        "content_offset": 429229226,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "bastarduccio",
+    "lemma_key_hex": "62617374617264756363696f",
+    "sparse_text_offset": 351583235,
+    "lexical_offset": 349397826,
+    "posting_offset": 314113357,
+    "postings": [
+      {
+        "content_ordinal": 9866,
+        "content_offset": 429405419,
+        "position_value": 626,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "belluccio",
+    "lemma_key_hex": "62656c6c756363696f",
+    "sparse_text_offset": 351583253,
+    "lexical_offset": 349406952,
+    "posting_offset": 314115101,
+    "postings": [
+      {
+        "content_ordinal": 10260,
+        "content_offset": 429574338,
+        "position_value": 1869,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "biancicare",
+    "lemma_key_hex": "6269616e636963617265",
+    "sparse_text_offset": 351583269,
+    "lexical_offset": 349416111,
+    "posting_offset": 314116953,
+    "postings": [
+      {
+        "content_ordinal": 10669,
+        "content_offset": 429747708,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "bioenergia",
+    "lemma_key_hex": "62696f656e6572676961",
+    "sparse_text_offset": 351583285,
+    "lexical_offset": 349425399,
+    "posting_offset": 314118616,
+    "postings": [
+      {
+        "content_ordinal": 11075,
+        "content_offset": 429913005,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "blastoporo",
+    "lemma_key_hex": "626c6173746f706f726f",
+    "sparse_text_offset": 351583301,
+    "lexical_offset": 349434698,
+    "posting_offset": 314120269,
+    "postings": [
+      {
+        "content_ordinal": 11503,
+        "content_offset": 430078594,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "borchiona",
+    "lemma_key_hex": "626f726368696f6e61",
+    "sparse_text_offset": 351583317,
+    "lexical_offset": 349443352,
+    "posting_offset": 314122163,
+    "postings": [
+      {
+        "content_ordinal": 11937,
+        "content_offset": 430265575,
+        "position_value": 435,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "braminico",
+    "lemma_key_hex": "6272616d696e69636f",
+    "sparse_text_offset": 351583333,
+    "lexical_offset": 349452360,
+    "posting_offset": 314123964,
+    "postings": [
+      {
+        "content_ordinal": 12327,
+        "content_offset": 430433012,
+        "position_value": 4,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "bruciaprofumi",
+    "lemma_key_hex": "62727563696170726f66756d69",
+    "sparse_text_offset": 351583349,
+    "lexical_offset": 349461548,
+    "posting_offset": 314125718,
+    "postings": [
+      {
+        "content_ordinal": 12759,
+        "content_offset": 430612142,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "burgravio",
+    "lemma_key_hex": "62757267726176696f",
+    "sparse_text_offset": 351583369,
+    "lexical_offset": 349470352,
+    "posting_offset": 314127553,
+    "postings": [
+      {
+        "content_ordinal": 13163,
+        "content_offset": 430790280,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "caieput",
+    "lemma_key_hex": "63616965707574",
+    "sparse_text_offset": 351583385,
+    "lexical_offset": 349479163,
+    "posting_offset": 314129429,
+    "postings": [
+      {
+        "content_ordinal": 13591,
+        "content_offset": 430967325,
+        "position_value": 1,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 13598,
+        "content_offset": 430970178,
+        "position_value": 4,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "calzoncini",
+    "lemma_key_hex": "63616c7a6f6e63696e69",
+    "sparse_text_offset": 351583399,
+    "lexical_offset": 349488461,
+    "posting_offset": 314131166,
+    "postings": [
+      {
+        "content_ordinal": 14019,
+        "content_offset": 431150710,
+        "position_value": 2,
+        "content_marker": 31
+      },
+      {
+        "content_ordinal": 14020,
+        "content_offset": 431151108,
+        "position_value": 427,
+        "content_marker": 28
+      }
+    ]
+  },
+  {
+    "lemma_key": "cangia",
+    "lemma_key_hex": "63616e676961",
+    "sparse_text_offset": 351583415,
+    "lexical_offset": 349497895,
+    "posting_offset": 314133025,
+    "postings": [
+      {
+        "content_ordinal": 14392,
+        "content_offset": 431323471,
+        "position_value": 4,
+        "content_marker": 33
+      }
+    ]
+  },
+  {
+    "lemma_key": "capofosso",
+    "lemma_key_hex": "6361706f666f73736f",
+    "sparse_text_offset": 351583427,
+    "lexical_offset": 349507400,
+    "posting_offset": 314134820,
+    "postings": [
+      {
+        "content_ordinal": 14796,
+        "content_offset": 431508801,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "cardiidi",
+    "lemma_key_hex": "6361726469696469",
+    "sparse_text_offset": 351583443,
+    "lexical_offset": 349516977,
+    "posting_offset": 314136605,
+    "postings": [
+      {
+        "content_ordinal": 15228,
+        "content_offset": 431688659,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "cartesiano",
+    "lemma_key_hex": "63617274657369616e6f",
+    "sparse_text_offset": 351583457,
+    "lexical_offset": 349526455,
+    "posting_offset": 314138321,
+    "postings": [
+      {
+        "content_ordinal": 15624,
+        "content_offset": 431867785,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "catarsi",
+    "lemma_key_hex": "63617461727369",
+    "sparse_text_offset": 351583473,
+    "lexical_offset": 349535797,
+    "posting_offset": 314140129,
+    "postings": [
+      {
+        "content_ordinal": 16031,
+        "content_offset": 432049292,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "cecchinaggio",
+    "lemma_key_hex": "6365636368696e616767696f",
+    "sparse_text_offset": 351583487,
+    "lexical_offset": 349544956,
+    "posting_offset": 314141964,
+    "postings": [
+      {
+        "content_ordinal": 16377,
+        "content_offset": 432214430,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "centrosinistra",
+    "lemma_key_hex": "63656e74726f73696e6973747261",
+    "sparse_text_offset": 351583505,
+    "lexical_offset": 349554117,
+    "posting_offset": 314144146,
+    "postings": [
+      {
+        "content_ordinal": 16790,
+        "content_offset": 432388853,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "chedive",
+    "lemma_key_hex": "63686564697665",
+    "sparse_text_offset": 351583525,
+    "lexical_offset": 349563088,
+    "posting_offset": 314146585,
+    "postings": [
+      {
+        "content_ordinal": 17189,
+        "content_offset": 432569827,
+        "position_value": 1,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 48895,
+        "content_offset": 446650918,
+        "position_value": 4,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "chiostretto",
+    "lemma_key_hex": "6368696f7374726574746f",
+    "sparse_text_offset": 351583539,
+    "lexical_offset": 349572551,
+    "posting_offset": 314148937,
+    "postings": [
+      {
+        "content_ordinal": 17589,
+        "content_offset": 432739187,
+        "position_value": 358,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "ciesa",
+    "lemma_key_hex": "6369657361",
+    "sparse_text_offset": 351583557,
+    "lexical_offset": 349581857,
+    "posting_offset": 314151118,
+    "postings": [
+      {
+        "content_ordinal": 17991,
+        "content_offset": 432909663,
+        "position_value": 3,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "circadiano",
+    "lemma_key_hex": "63697263616469616e6f",
+    "sparse_text_offset": 351583569,
+    "lexical_offset": 349590993,
+    "posting_offset": 314153367,
+    "postings": [
+      {
+        "content_ordinal": 18371,
+        "content_offset": 433071397,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "classicita",
+    "lemma_key_hex": "636c6173736963697461",
+    "sparse_text_offset": 351583585,
+    "lexical_offset": 349600334,
+    "posting_offset": 314155541,
+    "postings": [
+      {
+        "content_ordinal": 18747,
+        "content_offset": 433231063,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "codifica",
+    "lemma_key_hex": "636f646966696361",
+    "sparse_text_offset": 351583601,
+    "lexical_offset": 349609363,
+    "posting_offset": 314157717,
+    "postings": [
+      {
+        "content_ordinal": 19142,
+        "content_offset": 433406257,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "colombiformi",
+    "lemma_key_hex": "636f6c6f6d6269666f726d69",
+    "sparse_text_offset": 351583615,
+    "lexical_offset": 349618797,
+    "posting_offset": 314159905,
+    "postings": [
+      {
+        "content_ordinal": 19569,
+        "content_offset": 433593194,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "comodone",
+    "lemma_key_hex": "636f6d6f646f6e65",
+    "sparse_text_offset": 351583633,
+    "lexical_offset": 349628448,
+    "posting_offset": 314162174,
+    "postings": [
+      {
+        "content_ordinal": 19978,
+        "content_offset": 433797000,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "concelebrare",
+    "lemma_key_hex": "636f6e63656c656272617265",
+    "sparse_text_offset": 351583647,
+    "lexical_offset": 349638765,
+    "posting_offset": 314164364,
+    "postings": [
+      {
+        "content_ordinal": 20359,
+        "content_offset": 433990224,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "confezionare",
+    "lemma_key_hex": "636f6e66657a696f6e617265",
+    "sparse_text_offset": 351583665,
+    "lexical_offset": 349649097,
+    "posting_offset": 314166470,
+    "postings": [
+      {
+        "content_ordinal": 20734,
+        "content_offset": 434170572,
+        "position_value": 2,
+        "content_marker": 33
+      }
+    ]
+  },
+  {
+    "lemma_key": "conservatorio",
+    "lemma_key_hex": "636f6e7365727661746f72696f",
+    "sparse_text_offset": 351583683,
+    "lexical_offset": 349659319,
+    "posting_offset": 314168597,
+    "postings": [
+      {
+        "content_ordinal": 21109,
+        "content_offset": 434350257,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "contraddistinguere",
+    "lemma_key_hex": "636f6e7472616464697374696e6775657265",
+    "sparse_text_offset": 351583703,
+    "lexical_offset": 349669702,
+    "posting_offset": 314170785,
+    "postings": [
+      {
+        "content_ordinal": 21495,
+        "content_offset": 434536287,
+        "position_value": 1,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "conveniente",
+    "lemma_key_hex": "636f6e76656e69656e7465",
+    "sparse_text_offset": 351583727,
+    "lexical_offset": 349680618,
+    "posting_offset": 314172897,
+    "postings": [
+      {
+        "content_ordinal": 21924,
+        "content_offset": 434709296,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "coricamento",
+    "lemma_key_hex": "636f726963616d656e746f",
+    "sparse_text_offset": 351583745,
+    "lexical_offset": 349690165,
+    "posting_offset": 314175151,
+    "postings": [
+      {
+        "content_ordinal": 22344,
+        "content_offset": 434904098,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "cosecante",
+    "lemma_key_hex": "636f736563616e7465",
+    "sparse_text_offset": 351583763,
+    "lexical_offset": 349699851,
+    "posting_offset": 314177400,
+    "postings": [
+      {
+        "content_ordinal": 22720,
+        "content_offset": 435096150,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "creatinuria",
+    "lemma_key_hex": "6372656174696e75726961",
+    "sparse_text_offset": 351583779,
+    "lexical_offset": 349708985,
+    "posting_offset": 314179570,
+    "postings": [
+      {
+        "content_ordinal": 23107,
+        "content_offset": 435271967,
+        "position_value": 1,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 23107,
+        "content_offset": 435271967,
+        "position_value": 2,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "crollarsi",
+    "lemma_key_hex": "63726f6c6c61727369",
+    "sparse_text_offset": 351583797,
+    "lexical_offset": 349718441,
+    "posting_offset": 314181754,
+    "postings": [
+      {
+        "content_ordinal": 23536,
+        "content_offset": 435460510,
+        "position_value": 531,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "lemma_key": "cumulabile",
+    "lemma_key_hex": "63756d756c6162696c65",
+    "sparse_text_offset": 351583813,
+    "lexical_offset": 349727350,
+    "posting_offset": 314183996,
+    "postings": [
+      {
+        "content_ordinal": 23920,
+        "content_offset": 435621532,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "databile",
+    "lemma_key_hex": "6461746162696c65",
+    "sparse_text_offset": 351583829,
+    "lexical_offset": 349735989,
+    "posting_offset": 314186376,
+    "postings": [
+      {
+        "content_ordinal": 24329,
+        "content_offset": 435804664,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "decretale",
+    "lemma_key_hex": "646563726574616c65",
+    "sparse_text_offset": 351583843,
+    "lexical_offset": 349745678,
+    "posting_offset": 314188595,
+    "postings": [
+      {
+        "content_ordinal": 24752,
+        "content_offset": 435982040,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "demembrare",
+    "lemma_key_hex": "64656d656d6272617265",
+    "sparse_text_offset": 351583859,
+    "lexical_offset": 349755429,
+    "posting_offset": 314190787,
+    "postings": [
+      {
+        "content_ordinal": 25173,
+        "content_offset": 436163366,
+        "position_value": 3,
+        "content_marker": 31
+      },
+      {
+        "content_ordinal": 26842,
+        "content_offset": 436881252,
+        "position_value": 6,
+        "content_marker": 31
+      }
+    ]
+  },
+  {
+    "lemma_key": "derivato",
+    "lemma_key_hex": "646572697661746f",
+    "sparse_text_offset": 351583875,
+    "lexical_offset": 349765575,
+    "posting_offset": 314192896,
+    "postings": [
+      {
+        "content_ordinal": 25580,
+        "content_offset": 436339795,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "devastare",
+    "lemma_key_hex": "646576617374617265",
+    "sparse_text_offset": 351583889,
+    "lexical_offset": 349775573,
+    "posting_offset": 314195106,
+    "postings": [
+      {
+        "content_ordinal": 25981,
+        "content_offset": 436509423,
+        "position_value": 2,
+        "content_marker": 30
+      }
+    ]
+  },
+  {
+    "lemma_key": "didascalia",
+    "lemma_key_hex": "646964617363616c6961",
+    "sparse_text_offset": 351583905,
+    "lexical_offset": 349785049,
+    "posting_offset": 314197476,
+    "postings": [
+      {
+        "content_ordinal": 26403,
+        "content_offset": 436689295,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "diliveramento",
+    "lemma_key_hex": "64696c69766572616d656e746f",
+    "sparse_text_offset": 351583921,
+    "lexical_offset": 349794765,
+    "posting_offset": 314199663,
+    "postings": [
+      {
+        "content_ordinal": 25063,
+        "content_offset": 436113268,
+        "position_value": 9,
+        "content_marker": 54
+      }
+    ]
+  },
+  {
+    "lemma_key": "diro",
+    "lemma_key_hex": "6469726f",
+    "sparse_text_offset": 351583941,
+    "lexical_offset": 349804209,
+    "posting_offset": 314201978,
+    "postings": [
+      {
+        "content_ordinal": 27202,
+        "content_offset": 437043531,
+        "position_value": 1,
+        "content_marker": 12
+      }
+    ]
+  },
+  {
+    "lemma_key": "discografia",
+    "lemma_key_hex": "646973636f677261666961",
+    "sparse_text_offset": 351583951,
+    "lexical_offset": 349814556,
+    "posting_offset": 314204067,
+    "postings": [
+      {
+        "content_ordinal": 27609,
+        "content_offset": 437208239,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "disgrevare",
+    "lemma_key_hex": "64697367726576617265",
+    "sparse_text_offset": 351583969,
+    "lexical_offset": 349824840,
+    "posting_offset": 314206190,
+    "postings": [
+      {
+        "content_ordinal": 27993,
+        "content_offset": 437363656,
+        "position_value": 3,
+        "content_marker": 31
+      }
+    ]
+  },
+  {
+    "lemma_key": "disperdente",
+    "lemma_key_hex": "64697370657264656e7465",
+    "sparse_text_offset": 351583985,
+    "lexical_offset": 349835205,
+    "posting_offset": 314208309,
+    "postings": [
+      {
+        "content_ordinal": 28387,
+        "content_offset": 437523267,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "distorcere",
+    "lemma_key_hex": "646973746f7263657265",
+    "sparse_text_offset": 351584003,
+    "lexical_offset": 349845481,
+    "posting_offset": 314210415,
+    "postings": [
+      {
+        "content_ordinal": 28793,
+        "content_offset": 437699144,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "doble",
+    "lemma_key_hex": "646f626c65",
+    "sparse_text_offset": 351584019,
+    "lexical_offset": 349855099,
+    "posting_offset": 314212632,
+    "postings": [
+      {
+        "content_ordinal": 64625,
+        "content_offset": 453548592,
+        "position_value": 2,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "dormi",
+    "lemma_key_hex": "646f726d69",
+    "sparse_text_offset": 351584031,
+    "lexical_offset": 349864237,
+    "posting_offset": 314214871,
+    "postings": [
+      {
+        "content_ordinal": 29582,
+        "content_offset": 438062507,
+        "position_value": 3,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "duna",
+    "lemma_key_hex": "64756e61",
+    "sparse_text_offset": 351584043,
+    "lexical_offset": 349873119,
+    "posting_offset": 314217180,
+    "postings": [
+      {
+        "content_ordinal": 29982,
+        "content_offset": 438239654,
+        "position_value": 1,
+        "content_marker": 12
+      }
+    ]
+  },
+  {
+    "lemma_key": "ederifero",
+    "lemma_key_hex": "65646572696665726f",
+    "sparse_text_offset": 351584053,
+    "lexical_offset": 349882091,
+    "posting_offset": 314220186,
+    "postings": [
+      {
+        "content_ordinal": 30401,
+        "content_offset": 438419093,
+        "position_value": 3,
+        "content_marker": 30
+      }
+    ]
+  },
+  {
+    "lemma_key": "elettore",
+    "lemma_key_hex": "656c6574746f7265",
+    "sparse_text_offset": 351584069,
+    "lexical_offset": 349891184,
+    "posting_offset": 314222313,
+    "postings": [
+      {
+        "content_ordinal": 30780,
+        "content_offset": 438590087,
+        "position_value": 2,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "lemma_key": "emendazione",
+    "lemma_key_hex": "656d656e64617a696f6e65",
+    "sparse_text_offset": 351584083,
+    "lexical_offset": 349901146,
+    "posting_offset": 314224379,
+    "postings": [
+      {
+        "content_ordinal": 31227,
+        "content_offset": 438771237,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "engannare",
+    "lemma_key_hex": "656e67616e6e617265",
+    "sparse_text_offset": 351584101,
+    "lexical_offset": 349910521,
+    "posting_offset": 314226493,
+    "postings": [
+      {
+        "content_ordinal": 31659,
+        "content_offset": 438947217,
+        "position_value": 3,
+        "content_marker": 30
+      },
+      {
+        "content_ordinal": 45641,
+        "content_offset": 445204808,
+        "position_value": 4,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "epitassia",
+    "lemma_key_hex": "657069746173736961",
+    "sparse_text_offset": 351584117,
+    "lexical_offset": 349919840,
+    "posting_offset": 314228565,
+    "postings": [
+      {
+        "content_ordinal": 32089,
+        "content_offset": 439123772,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "erotizzazione",
+    "lemma_key_hex": "65726f74697a7a617a696f6e65",
+    "sparse_text_offset": 351584133,
+    "lexical_offset": 349929011,
+    "posting_offset": 314230688,
+    "postings": [
+      {
+        "content_ordinal": 32510,
+        "content_offset": 439300604,
+        "position_value": 213,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "esiliare",
+    "lemma_key_hex": "6573696c69617265",
+    "sparse_text_offset": 351584153,
+    "lexical_offset": 349938441,
+    "posting_offset": 314232860,
+    "postings": [
+      {
+        "content_ordinal": 32914,
+        "content_offset": 439477318,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "esternarsi",
+    "lemma_key_hex": "65737465726e61727369",
+    "sparse_text_offset": 351584167,
+    "lexical_offset": 349948072,
+    "posting_offset": 314235060,
+    "postings": [
+      {
+        "content_ordinal": 33314,
+        "content_offset": 439659627,
+        "position_value": 329,
+        "content_marker": 17
+      },
+      {
+        "content_ordinal": 33314,
+        "content_offset": 439659627,
+        "position_value": 117,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "eufemismo",
+    "lemma_key_hex": "657566656d69736d6f",
+    "sparse_text_offset": 351584183,
+    "lexical_offset": 349957589,
+    "posting_offset": 314237216,
+    "postings": [
+      {
+        "content_ordinal": 33733,
+        "content_offset": 439829953,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "facies",
+    "lemma_key_hex": "666163696573",
+    "sparse_text_offset": 351584199,
+    "lexical_offset": 349967060,
+    "posting_offset": 314239399,
+    "postings": [
+      {
+        "content_ordinal": 34152,
+        "content_offset": 440002435,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "fardo",
+    "lemma_key_hex": "666172646f",
+    "sparse_text_offset": 351584211,
+    "lexical_offset": 349976347,
+    "posting_offset": 314241626,
+    "postings": [
+      {
+        "content_ordinal": 34535,
+        "content_offset": 440181189,
+        "position_value": 3,
+        "content_marker": 46
+      },
+      {
+        "content_ordinal": 34536,
+        "content_offset": 440181671,
+        "position_value": 3,
+        "content_marker": 46
+      }
+    ]
+  },
+  {
+    "lemma_key": "fecundo",
+    "lemma_key_hex": "666563756e646f",
+    "sparse_text_offset": 351584223,
+    "lexical_offset": 349985581,
+    "posting_offset": 314243850,
+    "postings": [
+      {
+        "content_ordinal": 34868,
+        "content_offset": 440347756,
+        "position_value": 4,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "festa",
+    "lemma_key_hex": "6665737461",
+    "sparse_text_offset": 351584237,
+    "lexical_offset": 349994816,
+    "posting_offset": 314246061,
+    "postings": [
+      {
+        "content_ordinal": 35232,
+        "content_offset": 440516947,
+        "position_value": 2,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "filacterio",
+    "lemma_key_hex": "66696c6163746572696f",
+    "sparse_text_offset": 351584249,
+    "lexical_offset": 350003675,
+    "posting_offset": 314248330,
+    "postings": [
+      {
+        "content_ordinal": 35560,
+        "content_offset": 440668570,
+        "position_value": 1,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 35598,
+        "content_offset": 440684772,
+        "position_value": 3,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "fiscalizzare",
+    "lemma_key_hex": "66697363616c697a7a617265",
+    "sparse_text_offset": 351584265,
+    "lexical_offset": 350012875,
+    "posting_offset": 314250584,
+    "postings": [
+      {
+        "content_ordinal": 35970,
+        "content_offset": 440859655,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "fluorurazione",
+    "lemma_key_hex": "666c756f727572617a696f6e65",
+    "sparse_text_offset": 351584283,
+    "lexical_offset": 350022136,
+    "posting_offset": 314252680,
+    "postings": [
+      {
+        "content_ordinal": 36373,
+        "content_offset": 441031309,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "foretto",
+    "lemma_key_hex": "666f726574746f",
+    "sparse_text_offset": 351584303,
+    "lexical_offset": 350031143,
+    "posting_offset": 314254917,
+    "postings": [
+      {
+        "content_ordinal": 36905,
+        "content_offset": 441273501,
+        "position_value": 413,
+        "content_marker": 45
+      }
+    ]
+  },
+  {
+    "lemma_key": "fototerapia",
+    "lemma_key_hex": "666f746f74657261706961",
+    "sparse_text_offset": 351584317,
+    "lexical_offset": 350040952,
+    "posting_offset": 314257098,
+    "postings": [
+      {
+        "content_ordinal": 37167,
+        "content_offset": 441389241,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "freniatra",
+    "lemma_key_hex": "6672656e6961747261",
+    "sparse_text_offset": 351584335,
+    "lexical_offset": 350050447,
+    "posting_offset": 314259336,
+    "postings": [
+      {
+        "content_ordinal": 37540,
+        "content_offset": 441560062,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "fulminazione",
+    "lemma_key_hex": "66756c6d696e617a696f6e65",
+    "sparse_text_offset": 351584351,
+    "lexical_offset": 350059502,
+    "posting_offset": 314261516,
+    "postings": [
+      {
+        "content_ordinal": 37932,
+        "content_offset": 441735970,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "galantuomo",
+    "lemma_key_hex": "67616c616e74756f6d6f",
+    "sparse_text_offset": 351584369,
+    "lexical_offset": 350068506,
+    "posting_offset": 314263744,
+    "postings": [
+      {
+        "content_ordinal": 38314,
+        "content_offset": 441914211,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "gastroresezione",
+    "lemma_key_hex": "67617374726f726573657a696f6e65",
+    "sparse_text_offset": 351584385,
+    "lexical_offset": 350077874,
+    "posting_offset": 314265970,
+    "postings": [
+      {
+        "content_ordinal": 38742,
+        "content_offset": 442092717,
+        "position_value": 1,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "geometrico",
+    "lemma_key_hex": "67656f6d65747269636f",
+    "sparse_text_offset": 351584407,
+    "lexical_offset": 350086964,
+    "posting_offset": 314268145,
+    "postings": [
+      {
+        "content_ordinal": 39152,
+        "content_offset": 442271407,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "giavellottista",
+    "lemma_key_hex": "67696176656c6c6f747469737461",
+    "sparse_text_offset": 351584423,
+    "lexical_offset": 350096216,
+    "posting_offset": 314270350,
+    "postings": [
+      {
+        "content_ordinal": 39575,
+        "content_offset": 442456538,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "giubbilazione",
+    "lemma_key_hex": "6769756262696c617a696f6e65",
+    "sparse_text_offset": 351584443,
+    "lexical_offset": 350105441,
+    "posting_offset": 314272633,
+    "postings": [
+      {
+        "content_ordinal": 39952,
+        "content_offset": 442636402,
+        "position_value": 5,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "glutammina",
+    "lemma_key_hex": "676c7574616d6d696e61",
+    "sparse_text_offset": 351584463,
+    "lexical_offset": 350114955,
+    "posting_offset": 314274843,
+    "postings": [
+      {
+        "content_ordinal": 40336,
+        "content_offset": 442805821,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "gradualistico",
+    "lemma_key_hex": "6772616475616c69737469636f",
+    "sparse_text_offset": 351584479,
+    "lexical_offset": 350123748,
+    "posting_offset": 314277101,
+    "postings": [
+      {
+        "content_ordinal": 40716,
+        "content_offset": 442975412,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "gremire",
+    "lemma_key_hex": "6772656d697265",
+    "sparse_text_offset": 351584499,
+    "lexical_offset": 350133243,
+    "posting_offset": 314279367,
+    "postings": [
+      {
+        "content_ordinal": 41115,
+        "content_offset": 443158985,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "guascone",
+    "lemma_key_hex": "67756173636f6e65",
+    "sparse_text_offset": 351584513,
+    "lexical_offset": 350142238,
+    "posting_offset": 314281541,
+    "postings": [
+      {
+        "content_ordinal": 41505,
+        "content_offset": 443337396,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "ialografia",
+    "lemma_key_hex": "69616c6f677261666961",
+    "sparse_text_offset": 351584527,
+    "lexical_offset": 350150411,
+    "posting_offset": 314283920,
+    "postings": [
+      {
+        "content_ordinal": 41909,
+        "content_offset": 443524081,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "iere",
+    "lemma_key_hex": "69657265",
+    "sparse_text_offset": 351584543,
+    "lexical_offset": 350159632,
+    "posting_offset": 314286013,
+    "postings": [
+      {
+        "content_ordinal": 42320,
+        "content_offset": 443689502,
+        "position_value": 1,
+        "content_marker": 13
+      }
+    ]
+  },
+  {
+    "lemma_key": "imbiadare",
+    "lemma_key_hex": "696d62696164617265",
+    "sparse_text_offset": 351584553,
+    "lexical_offset": 350168980,
+    "posting_offset": 314288157,
+    "postings": [
+      {
+        "content_ordinal": 42677,
+        "content_offset": 443841850,
+        "position_value": 3,
+        "content_marker": 30
+      }
+    ]
+  },
+  {
+    "lemma_key": "immunizzante",
+    "lemma_key_hex": "696d6d756e697a7a616e7465",
+    "sparse_text_offset": 351584569,
+    "lexical_offset": 350179168,
+    "posting_offset": 314290244,
+    "postings": [
+      {
+        "content_ordinal": 43037,
+        "content_offset": 444002361,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "impiccione",
+    "lemma_key_hex": "696d70696363696f6e65",
+    "sparse_text_offset": 351584587,
+    "lexical_offset": 350189707,
+    "posting_offset": 314292369,
+    "postings": [
+      {
+        "content_ordinal": 43424,
+        "content_offset": 444177917,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "inacidire",
+    "lemma_key_hex": "696e61636964697265",
+    "sparse_text_offset": 351584603,
+    "lexical_offset": 350200089,
+    "posting_offset": 314294749,
+    "postings": [
+      {
+        "content_ordinal": 43788,
+        "content_offset": 444353998,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "incatorzolire",
+    "lemma_key_hex": "696e6361746f727a6f6c697265",
+    "sparse_text_offset": 351584619,
+    "lexical_offset": 350210424,
+    "posting_offset": 314296833,
+    "postings": [
+      {
+        "content_ordinal": 44153,
+        "content_offset": 444510217,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "inconsistenza",
+    "lemma_key_hex": "696e636f6e73697374656e7a61",
+    "sparse_text_offset": 351584639,
+    "lexical_offset": 350220902,
+    "posting_offset": 314298977,
+    "postings": [
+      {
+        "content_ordinal": 44517,
+        "content_offset": 444676395,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "indigestione",
+    "lemma_key_hex": "696e646967657374696f6e65",
+    "sparse_text_offset": 351584659,
+    "lexical_offset": 350231498,
+    "posting_offset": 314301104,
+    "postings": [
+      {
+        "content_ordinal": 44864,
+        "content_offset": 444841027,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "infaldatore",
+    "lemma_key_hex": "696e66616c6461746f7265",
+    "sparse_text_offset": 351584677,
+    "lexical_offset": 350241996,
+    "posting_offset": 314303239,
+    "postings": [
+      {
+        "content_ordinal": 45195,
+        "content_offset": 445001558,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "infreddarsi",
+    "lemma_key_hex": "696e667265646461727369",
+    "sparse_text_offset": 351584695,
+    "lexical_offset": 350252169,
+    "posting_offset": 314305353,
+    "postings": [
+      {
+        "content_ordinal": 45565,
+        "content_offset": 445172145,
+        "position_value": 325,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "inn",
+    "lemma_key_hex": "696e6e",
+    "sparse_text_offset": 351584713,
+    "lexical_offset": 350262270,
+    "posting_offset": 314307469,
+    "postings": [
+      {
+        "content_ordinal": 104388,
+        "content_offset": 470818120,
+        "position_value": 1,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "insignemente",
+    "lemma_key_hex": "696e7369676e656d656e7465",
+    "sparse_text_offset": 351584723,
+    "lexical_offset": 350272297,
+    "posting_offset": 314309596,
+    "postings": [
+      {
+        "content_ordinal": 46289,
+        "content_offset": 445508967,
+        "position_value": 374,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "intercambiabilita",
+    "lemma_key_hex": "696e74657263616d62696162696c697461",
+    "sparse_text_offset": 351584741,
+    "lexical_offset": 350282759,
+    "posting_offset": 314311764,
+    "postings": [
+      {
+        "content_ordinal": 46640,
+        "content_offset": 445674493,
+        "position_value": 279,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "intorbidamento",
+    "lemma_key_hex": "696e746f72626964616d656e746f",
+    "sparse_text_offset": 351584765,
+    "lexical_offset": 350293579,
+    "posting_offset": 314313829,
+    "postings": [
+      {
+        "content_ordinal": 47054,
+        "content_offset": 445864813,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "inversore",
+    "lemma_key_hex": "696e766572736f7265",
+    "sparse_text_offset": 351584785,
+    "lexical_offset": 350303878,
+    "posting_offset": 314315933,
+    "postings": [
+      {
+        "content_ordinal": 47426,
+        "content_offset": 446032803,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "ipocrito",
+    "lemma_key_hex": "69706f637269746f",
+    "sparse_text_offset": 351584801,
+    "lexical_offset": 350313757,
+    "posting_offset": 314318027,
+    "postings": [
+      {
+        "content_ordinal": 47839,
+        "content_offset": 446209256,
+        "position_value": 3,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "lemma_key": "irrisoluzione",
+    "lemma_key_hex": "69727269736f6c757a696f6e65",
+    "sparse_text_offset": 351584815,
+    "lexical_offset": 350323779,
+    "posting_offset": 314320149,
+    "postings": [
+      {
+        "content_ordinal": 48146,
+        "content_offset": 446339880,
+        "position_value": 4,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "istruttivamente",
+    "lemma_key_hex": "697374727574746976616d656e7465",
+    "sparse_text_offset": 351584835,
+    "lexical_offset": 350333090,
+    "posting_offset": 314322379,
+    "postings": [
+      {
+        "content_ordinal": 48577,
+        "content_offset": 446521028,
+        "position_value": 217,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "klimax",
+    "lemma_key_hex": "6b6c696d6178",
+    "sparse_text_offset": 351584857,
+    "lexical_offset": 350341207,
+    "posting_offset": 314324699,
+    "postings": [
+      {
+        "content_ordinal": 18849,
+        "content_offset": 433277227,
+        "position_value": 3,
+        "content_marker": 14
+      },
+      {
+        "content_ordinal": 48955,
+        "content_offset": 446676547,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "lanca",
+    "lemma_key_hex": "6c616e6361",
+    "sparse_text_offset": 351584869,
+    "lexical_offset": 350350106,
+    "posting_offset": 314327082,
+    "postings": [
+      {
+        "content_ordinal": 49355,
+        "content_offset": 446852539,
+        "position_value": 1,
+        "content_marker": 13
+      }
+    ]
+  },
+  {
+    "lemma_key": "lattescente",
+    "lemma_key_hex": "6c617474657363656e7465",
+    "sparse_text_offset": 351584881,
+    "lexical_offset": 350359378,
+    "posting_offset": 314329276,
+    "postings": [
+      {
+        "content_ordinal": 49787,
+        "content_offset": 447036425,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "leguleio",
+    "lemma_key_hex": "6c6567756c65696f",
+    "sparse_text_offset": 351584899,
+    "lexical_offset": 350368522,
+    "posting_offset": 314331559,
+    "postings": [
+      {
+        "content_ordinal": 50194,
+        "content_offset": 447221358,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "liberalesco",
+    "lemma_key_hex": "6c69626572616c6573636f",
+    "sparse_text_offset": 351584913,
+    "lexical_offset": 350377480,
+    "posting_offset": 314333796,
+    "postings": [
+      {
+        "content_ordinal": 50594,
+        "content_offset": 447400222,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "lingula",
+    "lemma_key_hex": "6c696e67756c61",
+    "sparse_text_offset": 351584931,
+    "lexical_offset": 350386644,
+    "posting_offset": 314335988,
+    "postings": [
+      {
+        "content_ordinal": 50984,
+        "content_offset": 447583543,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "locco",
+    "lemma_key_hex": "6c6f63636f",
+    "sparse_text_offset": 351584945,
+    "lexical_offset": 350395617,
+    "posting_offset": 314338187,
+    "postings": [
+      {
+        "content_ordinal": 3322,
+        "content_offset": 426574963,
+        "position_value": 4,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 51411,
+        "content_offset": 447759620,
+        "position_value": 3,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "luganega",
+    "lemma_key_hex": "6c7567616e656761",
+    "sparse_text_offset": 351584957,
+    "lexical_offset": 350404465,
+    "posting_offset": 314340374,
+    "postings": [
+      {
+        "content_ordinal": 51820,
+        "content_offset": 447938199,
+        "position_value": 4,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "macinio",
+    "lemma_key_hex": "6d6163696e696f",
+    "sparse_text_offset": 351584971,
+    "lexical_offset": 350413625,
+    "posting_offset": 314342646,
+    "postings": [
+      {
+        "content_ordinal": 52226,
+        "content_offset": 448116125,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "maieutico",
+    "lemma_key_hex": "6d616965757469636f",
+    "sparse_text_offset": 351584985,
+    "lexical_offset": 350423299,
+    "posting_offset": 314344843,
+    "postings": [
+      {
+        "content_ordinal": 52640,
+        "content_offset": 448296537,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "malversatore",
+    "lemma_key_hex": "6d616c7665727361746f7265",
+    "sparse_text_offset": 351585001,
+    "lexical_offset": 350432911,
+    "posting_offset": 314347103,
+    "postings": [
+      {
+        "content_ordinal": 53056,
+        "content_offset": 448478391,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "mansueto",
+    "lemma_key_hex": "6d616e737565746f",
+    "sparse_text_offset": 351585019,
+    "lexical_offset": 350442326,
+    "posting_offset": 314349394,
+    "postings": [
+      {
+        "content_ordinal": 53489,
+        "content_offset": 448675503,
+        "position_value": 1,
+        "content_marker": 16
+      },
+      {
+        "content_ordinal": 106531,
+        "content_offset": 471236199,
+        "position_value": 1,
+        "content_marker": 41
+      }
+    ]
+  },
+  {
+    "lemma_key": "marrubina",
+    "lemma_key_hex": "6d6172727562696e61",
+    "sparse_text_offset": 351585033,
+    "lexical_offset": 350451556,
+    "posting_offset": 314351670,
+    "postings": [
+      {
+        "content_ordinal": 53930,
+        "content_offset": 448864750,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "matrilocale",
+    "lemma_key_hex": "6d617472696c6f63616c65",
+    "sparse_text_offset": 351585049,
+    "lexical_offset": 350461218,
+    "posting_offset": 314353866,
+    "postings": [
+      {
+        "content_ordinal": 54327,
+        "content_offset": 449041466,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "megatone",
+    "lemma_key_hex": "6d656761746f6e65",
+    "sparse_text_offset": 351585067,
+    "lexical_offset": 350470641,
+    "posting_offset": 314356052,
+    "postings": [
+      {
+        "content_ordinal": 54722,
+        "content_offset": 449216456,
+        "position_value": 3,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "merciaiuolo",
+    "lemma_key_hex": "6d657263696169756f6c6f",
+    "sparse_text_offset": 351585081,
+    "lexical_offset": 350479878,
+    "posting_offset": 314358238,
+    "postings": [
+      {
+        "content_ordinal": 55140,
+        "content_offset": 449399650,
+        "position_value": 3,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "metasemia",
+    "lemma_key_hex": "6d65746173656d6961",
+    "sparse_text_offset": 351585099,
+    "lexical_offset": 350489506,
+    "posting_offset": 314360383,
+    "postings": [
+      {
+        "content_ordinal": 55565,
+        "content_offset": 449580999,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "microsmatico",
+    "lemma_key_hex": "6d6963726f736d617469636f",
+    "sparse_text_offset": 351585115,
+    "lexical_offset": 350499342,
+    "posting_offset": 314362529,
+    "postings": [
+      {
+        "content_ordinal": 56013,
+        "content_offset": 449768341,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "miocardiopatia",
+    "lemma_key_hex": "6d696f63617264696f7061746961",
+    "sparse_text_offset": 351585133,
+    "lexical_offset": 350508791,
+    "posting_offset": 314364642,
+    "postings": [
+      {
+        "content_ordinal": 56443,
+        "content_offset": 449957366,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "moccobello",
+    "lemma_key_hex": "6d6f63636f62656c6c6f",
+    "sparse_text_offset": 351585153,
+    "lexical_offset": 350517984,
+    "posting_offset": 314366761,
+    "postings": [
+      {
+        "content_ordinal": 56846,
+        "content_offset": 450134211,
+        "position_value": 3,
+        "content_marker": 31
+      }
+    ]
+  },
+  {
+    "lemma_key": "monismo",
+    "lemma_key_hex": "6d6f6e69736d6f",
+    "sparse_text_offset": 351585169,
+    "lexical_offset": 350527240,
+    "posting_offset": 314369045,
+    "postings": [
+      {
+        "content_ordinal": 57244,
+        "content_offset": 450318416,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "morfo",
+    "lemma_key_hex": "6d6f72666f",
+    "sparse_text_offset": 351585183,
+    "lexical_offset": 350536919,
+    "posting_offset": 314371153,
+    "postings": [
+      {
+        "content_ordinal": 57682,
+        "content_offset": 450499141,
+        "position_value": 1,
+        "content_marker": 22
+      },
+      {
+        "content_ordinal": 57682,
+        "content_offset": 450499141,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "mucilaggine",
+    "lemma_key_hex": "6d7563696c616767696e65",
+    "sparse_text_offset": 351585195,
+    "lexical_offset": 350546154,
+    "posting_offset": 314373374,
+    "postings": [
+      {
+        "content_ordinal": 58081,
+        "content_offset": 450678805,
+        "position_value": 4,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "mutandoni",
+    "lemma_key_hex": "6d7574616e646f6e69",
+    "sparse_text_offset": 351585213,
+    "lexical_offset": 350555519,
+    "posting_offset": 314375535,
+    "postings": [
+      {
+        "content_ordinal": 58498,
+        "content_offset": 450854964,
+        "position_value": 267,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 58500,
+        "content_offset": 450856068,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "nazismo",
+    "lemma_key_hex": "6e617a69736d6f",
+    "sparse_text_offset": 351585229,
+    "lexical_offset": 350564552,
+    "posting_offset": 314377769,
+    "postings": [
+      {
+        "content_ordinal": 58898,
+        "content_offset": 451036680,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "neretino",
+    "lemma_key_hex": "6e65726574696e6f",
+    "sparse_text_offset": 351585243,
+    "lexical_offset": 350574058,
+    "posting_offset": 314379900,
+    "postings": [
+      {
+        "content_ordinal": 59315,
+        "content_offset": 451209418,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "nisba",
+    "lemma_key_hex": "6e69736261",
+    "sparse_text_offset": 351585257,
+    "lexical_offset": 350583262,
+    "posting_offset": 314382088,
+    "postings": [
+      {
+        "content_ordinal": 59743,
+        "content_offset": 451383377,
+        "position_value": 1,
+        "content_marker": 13
+      }
+    ]
+  },
+  {
+    "lemma_key": "notomistico",
+    "lemma_key_hex": "6e6f746f6d69737469636f",
+    "sparse_text_offset": 351585269,
+    "lexical_offset": 350592173,
+    "posting_offset": 314384397,
+    "postings": [
+      {
+        "content_ordinal": 60189,
+        "content_offset": 451583042,
+        "position_value": 3,
+        "content_marker": 32
+      }
+    ]
+  },
+  {
+    "lemma_key": "obliosamente",
+    "lemma_key_hex": "6f626c696f73616d656e7465",
+    "sparse_text_offset": 351585287,
+    "lexical_offset": 350601137,
+    "posting_offset": 314386986,
+    "postings": [
+      {
+        "content_ordinal": 60572,
+        "content_offset": 451766619,
+        "position_value": 266,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "ognora",
+    "lemma_key_hex": "6f676e6f7261",
+    "sparse_text_offset": 351585305,
+    "lexical_offset": 350610326,
+    "posting_offset": 314389249,
+    "postings": [
+      {
+        "content_ordinal": 60973,
+        "content_offset": 451943617,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "omografico",
+    "lemma_key_hex": "6f6d6f6772616669636f",
+    "sparse_text_offset": 351585317,
+    "lexical_offset": 350619385,
+    "posting_offset": 314391467,
+    "postings": [
+      {
+        "content_ordinal": 61404,
+        "content_offset": 452114435,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "optoelettronico",
+    "lemma_key_hex": "6f70746f656c657474726f6e69636f",
+    "sparse_text_offset": 351585333,
+    "lexical_offset": 350628358,
+    "posting_offset": 314393684,
+    "postings": [
+      {
+        "content_ordinal": 61816,
+        "content_offset": 452300106,
+        "position_value": 1,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "orre",
+    "lemma_key_hex": "6f727265",
+    "sparse_text_offset": 351585355,
+    "lexical_offset": 350637624,
+    "posting_offset": 314395941,
+    "postings": [
+      {
+        "content_ordinal": 48130,
+        "content_offset": 446332269,
+        "position_value": 2,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "osteriuccia",
+    "lemma_key_hex": "6f73746572697563636961",
+    "sparse_text_offset": 351585365,
+    "lexical_offset": 350647088,
+    "posting_offset": 314398087,
+    "postings": [
+      {
+        "content_ordinal": 62626,
+        "content_offset": 452663917,
+        "position_value": 303,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "package",
+    "lemma_key_hex": "7061636b616765",
+    "sparse_text_offset": 351585383,
+    "lexical_offset": 350656123,
+    "posting_offset": 314400323,
+    "postings": [
+      {
+        "content_ordinal": 63051,
+        "content_offset": 452844644,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "pallonata",
+    "lemma_key_hex": "70616c6c6f6e617461",
+    "sparse_text_offset": 351585397,
+    "lexical_offset": 350665605,
+    "posting_offset": 314402596,
+    "postings": [
+      {
+        "content_ordinal": 63442,
+        "content_offset": 453014796,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "papello",
+    "lemma_key_hex": "706170656c6c6f",
+    "sparse_text_offset": 351585413,
+    "lexical_offset": 350674893,
+    "posting_offset": 314404837,
+    "postings": [
+      {
+        "content_ordinal": 63861,
+        "content_offset": 453191591,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "parentevolmente",
+    "lemma_key_hex": "706172656e7465766f6c6d656e7465",
+    "sparse_text_offset": 351585427,
+    "lexical_offset": 350684701,
+    "posting_offset": 314406942,
+    "postings": [
+      {
+        "content_ordinal": 64301,
+        "content_offset": 453384465,
+        "position_value": 264,
+        "content_marker": 32
+      }
+    ]
+  },
+  {
+    "lemma_key": "passibilita",
+    "lemma_key_hex": "706173736962696c697461",
+    "sparse_text_offset": 351585449,
+    "lexical_offset": 350694391,
+    "posting_offset": 314409223,
+    "postings": [
+      {
+        "content_ordinal": 64718,
+        "content_offset": 453598575,
+        "position_value": 355,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "peccia",
+    "lemma_key_hex": "706563636961",
+    "sparse_text_offset": 351585467,
+    "lexical_offset": 350703624,
+    "posting_offset": 314411452,
+    "postings": [
+      {
+        "content_ordinal": 65126,
+        "content_offset": 453788192,
+        "position_value": 3,
+        "content_marker": 47
+      },
+      {
+        "content_ordinal": 65127,
+        "content_offset": 453788501,
+        "position_value": 1,
+        "content_marker": 34
+      }
+    ]
+  },
+  {
+    "lemma_key": "pennellessa",
+    "lemma_key_hex": "70656e6e656c6c65737361",
+    "sparse_text_offset": 351585479,
+    "lexical_offset": 350712844,
+    "posting_offset": 314413613,
+    "postings": [
+      {
+        "content_ordinal": 65529,
+        "content_offset": 453968825,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "periferico",
+    "lemma_key_hex": "7065726966657269636f",
+    "sparse_text_offset": 351585497,
+    "lexical_offset": 350722378,
+    "posting_offset": 314415817,
+    "postings": [
+      {
+        "content_ordinal": 65943,
+        "content_offset": 454160492,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "pescheto",
+    "lemma_key_hex": "706573636865746f",
+    "sparse_text_offset": 351585513,
+    "lexical_offset": 350732128,
+    "posting_offset": 314417941,
+    "postings": [
+      {
+        "content_ordinal": 66336,
+        "content_offset": 454343047,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "piasentiere",
+    "lemma_key_hex": "70696173656e7469657265",
+    "sparse_text_offset": 351585527,
+    "lexical_offset": 350741397,
+    "posting_offset": 314420234,
+    "postings": [
+      {
+        "content_ordinal": 66562,
+        "content_offset": 454440396,
+        "position_value": 8,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 66699,
+        "content_offset": 454505802,
+        "position_value": 3,
+        "content_marker": 32
+      }
+    ]
+  },
+  {
+    "lemma_key": "pillola",
+    "lemma_key_hex": "70696c6c6f6c61",
+    "sparse_text_offset": 351585545,
+    "lexical_offset": 350750673,
+    "posting_offset": 314422509,
+    "postings": [
+      {
+        "content_ordinal": 67076,
+        "content_offset": 454682114,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "pitagoricamente",
+    "lemma_key_hex": "70697461676f726963616d656e7465",
+    "sparse_text_offset": 351585559,
+    "lexical_offset": 350759738,
+    "posting_offset": 314424755,
+    "postings": [
+      {
+        "content_ordinal": 67529,
+        "content_offset": 454868028,
+        "position_value": 303,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "pluripartitismo",
+    "lemma_key_hex": "706c75726970617274697469736d6f",
+    "sparse_text_offset": 351585581,
+    "lexical_offset": 350769169,
+    "posting_offset": 314426902,
+    "postings": [
+      {
+        "content_ordinal": 67953,
+        "content_offset": 455050891,
+        "position_value": 1,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "polipolio",
+    "lemma_key_hex": "706f6c69706f6c696f",
+    "sparse_text_offset": 351585603,
+    "lexical_offset": 350778576,
+    "posting_offset": 314429092,
+    "postings": [
+      {
+        "content_ordinal": 68380,
+        "content_offset": 455230662,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "porcacchione",
+    "lemma_key_hex": "706f726361636368696f6e65",
+    "sparse_text_offset": 351585619,
+    "lexical_offset": 350787911,
+    "posting_offset": 314431311,
+    "postings": [
+      {
+        "content_ordinal": 68821,
+        "content_offset": 455423934,
+        "position_value": 651,
+        "content_marker": 13
+      }
+    ]
+  },
+  {
+    "lemma_key": "postconsonantico",
+    "lemma_key_hex": "706f7374636f6e736f6e616e7469636f",
+    "sparse_text_offset": 351585637,
+    "lexical_offset": 350797634,
+    "posting_offset": 314433552,
+    "postings": [
+      {
+        "content_ordinal": 69222,
+        "content_offset": 455610374,
+        "position_value": 1,
+        "content_marker": 24
+      }
+    ]
+  },
+  {
+    "lemma_key": "preconfezionare",
+    "lemma_key_hex": "707265636f6e66657a696f6e617265",
+    "sparse_text_offset": 351585659,
+    "lexical_offset": 350807413,
+    "posting_offset": 314435732,
+    "postings": [
+      {
+        "content_ordinal": 69622,
+        "content_offset": 455792654,
+        "position_value": 1,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "presbiterio",
+    "lemma_key_hex": "707265736269746572696f",
+    "sparse_text_offset": 351585681,
+    "lexical_offset": 350817495,
+    "posting_offset": 314437795,
+    "postings": [
+      {
+        "content_ordinal": 70046,
+        "content_offset": 455991691,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "principessina",
+    "lemma_key_hex": "7072696e636970657373696e61",
+    "sparse_text_offset": 351585699,
+    "lexical_offset": 350827422,
+    "posting_offset": 314439944,
+    "postings": [
+      {
+        "content_ordinal": 70454,
+        "content_offset": 456191135,
+        "position_value": 362,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 70455,
+        "content_offset": 456191768,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "progressisticamente",
+    "lemma_key_hex": "70726f67726573736973746963616d656e7465",
+    "sparse_text_offset": 351585719,
+    "lexical_offset": 350837346,
+    "posting_offset": 314442132,
+    "postings": [
+      {
+        "content_ordinal": 70849,
+        "content_offset": 456383760,
+        "position_value": 218,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "protallo",
+    "lemma_key_hex": "70726f74616c6c6f",
+    "sparse_text_offset": 351585745,
+    "lexical_offset": 350847473,
+    "posting_offset": 314444226,
+    "postings": [
+      {
+        "content_ordinal": 71253,
+        "content_offset": 456578630,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "psiconeurotico",
+    "lemma_key_hex": "707369636f6e6575726f7469636f",
+    "sparse_text_offset": 351585759,
+    "lexical_offset": 350857595,
+    "posting_offset": 314446325,
+    "postings": [
+      {
+        "content_ordinal": 71674,
+        "content_offset": 456756466,
+        "position_value": 3,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "pupario",
+    "lemma_key_hex": "7075706172696f",
+    "sparse_text_offset": 351585779,
+    "lexical_offset": 350866802,
+    "posting_offset": 314448536,
+    "postings": [
+      {
+        "content_ordinal": 72078,
+        "content_offset": 456935071,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "quartare",
+    "lemma_key_hex": "7175617274617265",
+    "sparse_text_offset": 351585793,
+    "lexical_offset": 350876216,
+    "posting_offset": 314450794,
+    "postings": [
+      {
+        "content_ordinal": 72477,
+        "content_offset": 457131867,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "raccoltona",
+    "lemma_key_hex": "726163636f6c746f6e61",
+    "sparse_text_offset": 351585807,
+    "lexical_offset": 350885824,
+    "posting_offset": 314453053,
+    "postings": [
+      {
+        "content_ordinal": 72881,
+        "content_offset": 457320696,
+        "position_value": 680,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "lemma_key": "raffibbiare",
+    "lemma_key_hex": "7261666669626269617265",
+    "sparse_text_offset": 351585823,
+    "lexical_offset": 350896382,
+    "posting_offset": 314455183,
+    "postings": [
+      {
+        "content_ordinal": 73317,
+        "content_offset": 457490373,
+        "position_value": 1,
+        "content_marker": 19
+      },
+      {
+        "content_ordinal": 75446,
+        "content_offset": 458433271,
+        "position_value": 4,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "rangola",
+    "lemma_key_hex": "72616e676f6c61",
+    "sparse_text_offset": 351585841,
+    "lexical_offset": 350905903,
+    "posting_offset": 314457340,
+    "postings": [
+      {
+        "content_ordinal": 73708,
+        "content_offset": 457661205,
+        "position_value": 3,
+        "content_marker": 28
+      }
+    ]
+  },
+  {
+    "lemma_key": "ravvivamento",
+    "lemma_key_hex": "726176766976616d656e746f",
+    "sparse_text_offset": 351585855,
+    "lexical_offset": 350915505,
+    "posting_offset": 314459519,
+    "postings": [
+      {
+        "content_ordinal": 74100,
+        "content_offset": 457826570,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "regalia",
+    "lemma_key_hex": "726567616c6961",
+    "sparse_text_offset": 351585873,
+    "lexical_offset": 350924841,
+    "posting_offset": 314461782,
+    "postings": [
+      {
+        "content_ordinal": 74516,
+        "content_offset": 458014910,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "reprint",
+    "lemma_key_hex": "72657072696e74",
+    "sparse_text_offset": 351585887,
+    "lexical_offset": 350934307,
+    "posting_offset": 314464019,
+    "postings": [
+      {
+        "content_ordinal": 74923,
+        "content_offset": 458204464,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "rewind",
+    "lemma_key_hex": "726577696e64",
+    "sparse_text_offset": 351585901,
+    "lexical_offset": 350944054,
+    "posting_offset": 314466220,
+    "postings": [
+      {
+        "content_ordinal": 75350,
+        "content_offset": 458395135,
+        "position_value": 1,
+        "content_marker": 14
+      }
+    ]
+  },
+  {
+    "lemma_key": "ribottone",
+    "lemma_key_hex": "7269626f74746f6e65",
+    "sparse_text_offset": 351585913,
+    "lexical_offset": 350954088,
+    "posting_offset": 314468339,
+    "postings": [
+      {
+        "content_ordinal": 75722,
+        "content_offset": 458546559,
+        "position_value": 234,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "ricorso",
+    "lemma_key_hex": "7269636f72736f",
+    "sparse_text_offset": 351585929,
+    "lexical_offset": 350964219,
+    "posting_offset": 314470469,
+    "postings": [
+      {
+        "content_ordinal": 76106,
+        "content_offset": 458716949,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "riformatore",
+    "lemma_key_hex": "7269666f726d61746f7265",
+    "sparse_text_offset": 351585943,
+    "lexical_offset": 350974053,
+    "posting_offset": 314472574,
+    "postings": [
+      {
+        "content_ordinal": 76495,
+        "content_offset": 458890053,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "rimestato",
+    "lemma_key_hex": "72696d65737461746f",
+    "sparse_text_offset": 351585961,
+    "lexical_offset": 350983765,
+    "posting_offset": 314474682,
+    "postings": [
+      {
+        "content_ordinal": 76887,
+        "content_offset": 459063179,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "ringratiare",
+    "lemma_key_hex": "72696e6772617469617265",
+    "sparse_text_offset": 351585977,
+    "lexical_offset": 350993979,
+    "posting_offset": 314476757,
+    "postings": [
+      {
+        "content_ordinal": 77265,
+        "content_offset": 459217005,
+        "position_value": 3,
+        "content_marker": 32
+      },
+      {
+        "content_ordinal": 77268,
+        "content_offset": 459218137,
+        "position_value": 5,
+        "content_marker": 32
+      }
+    ]
+  },
+  {
+    "lemma_key": "riportabile",
+    "lemma_key_hex": "7269706f72746162696c65",
+    "sparse_text_offset": 351585995,
+    "lexical_offset": 351003887,
+    "posting_offset": 314478896,
+    "postings": [
+      {
+        "content_ordinal": 77659,
+        "content_offset": 459380758,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "risparmiatore",
+    "lemma_key_hex": "7269737061726d6961746f7265",
+    "sparse_text_offset": 351586013,
+    "lexical_offset": 351013724,
+    "posting_offset": 314481061,
+    "postings": [
+      {
+        "content_ordinal": 78061,
+        "content_offset": 459563530,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "rivelante",
+    "lemma_key_hex": "726976656c616e7465",
+    "sparse_text_offset": 351586033,
+    "lexical_offset": 351023490,
+    "posting_offset": 314483207,
+    "postings": [
+      {
+        "content_ordinal": 78455,
+        "content_offset": 459744224,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "rugiada",
+    "lemma_key_hex": "72756769616461",
+    "sparse_text_offset": 351586061,
+    "lexical_offset": 351041368,
+    "posting_offset": 314487660,
+    "postings": [
+      {
+        "content_ordinal": 79248,
+        "content_offset": 460095707,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "sagu",
+    "lemma_key_hex": "73616775",
+    "sparse_text_offset": 351586075,
+    "lexical_offset": 351050358,
+    "posting_offset": 314490154,
+    "postings": [
+      {
+        "content_ordinal": 79657,
+        "content_offset": 460275330,
+        "position_value": 1,
+        "content_marker": 12
+      }
+    ]
+  },
+  {
+    "lemma_key": "sanculottidi",
+    "lemma_key_hex": "73616e63756c6f7474696469",
+    "sparse_text_offset": 351586085,
+    "lexical_offset": 351059481,
+    "posting_offset": 314492386,
+    "postings": [
+      {
+        "content_ordinal": 80067,
+        "content_offset": 460457129,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "satrapo",
+    "lemma_key_hex": "7361747261706f",
+    "sparse_text_offset": 351586103,
+    "lexical_offset": 351068743,
+    "posting_offset": 314494646,
+    "postings": [
+      {
+        "content_ordinal": 80484,
+        "content_offset": 460635756,
+        "position_value": 1,
+        "content_marker": 15
+      }
+    ]
+  },
+  {
+    "lemma_key": "sbracciarsi",
+    "lemma_key_hex": "7362726163636961727369",
+    "sparse_text_offset": 351586117,
+    "lexical_offset": 351078243,
+    "posting_offset": 314496792,
+    "postings": [
+      {
+        "content_ordinal": 80880,
+        "content_offset": 460807503,
+        "position_value": 222,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "scandalosetto",
+    "lemma_key_hex": "7363616e64616c6f736574746f",
+    "sparse_text_offset": 351586135,
+    "lexical_offset": 351087936,
+    "posting_offset": 314498955,
+    "postings": [
+      {
+        "content_ordinal": 81299,
+        "content_offset": 460985386,
+        "position_value": 285,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "scemunito",
+    "lemma_key_hex": "7363656d756e69746f",
+    "sparse_text_offset": 351586155,
+    "lexical_offset": 351097694,
+    "posting_offset": 314501180,
+    "postings": [
+      {
+        "content_ordinal": 81710,
+        "content_offset": 461157877,
+        "position_value": 3,
+        "content_marker": 30
+      },
+      {
+        "content_ordinal": 82237,
+        "content_offset": 461382431,
+        "position_value": 4,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "sciamanistico",
+    "lemma_key_hex": "736369616d616e69737469636f",
+    "sparse_text_offset": 351586171,
+    "lexical_offset": 351107521,
+    "posting_offset": 314503370,
+    "postings": [
+      {
+        "content_ordinal": 82115,
+        "content_offset": 461335033,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "scolorirsi",
+    "lemma_key_hex": "73636f6c6f7269727369",
+    "sparse_text_offset": 351586191,
+    "lexical_offset": 351117146,
+    "posting_offset": 314505567,
+    "postings": [
+      {
+        "content_ordinal": 82514,
+        "content_offset": 461495682,
+        "position_value": 240,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "scorritoio",
+    "lemma_key_hex": "73636f727269746f696f",
+    "sparse_text_offset": 351586207,
+    "lexical_offset": 351127281,
+    "posting_offset": 314507718,
+    "postings": [
+      {
+        "content_ordinal": 82926,
+        "content_offset": 461665649,
+        "position_value": 3,
+        "content_marker": 31
+      }
+    ]
+  },
+  {
+    "lemma_key": "sdemanializzazione",
+    "lemma_key_hex": "7364656d616e69616c697a7a617a696f6e65",
+    "sparse_text_offset": 351586223,
+    "lexical_offset": 351136686,
+    "posting_offset": 314509926,
+    "postings": [
+      {
+        "content_ordinal": 83312,
+        "content_offset": 461835345,
+        "position_value": 217,
+        "content_marker": 23
+      }
+    ]
+  },
+  {
+    "lemma_key": "selciaiolo",
+    "lemma_key_hex": "73656c636961696f6c6f",
+    "sparse_text_offset": 351586247,
+    "lexical_offset": 351145939,
+    "posting_offset": 314512193,
+    "postings": [
+      {
+        "content_ordinal": 83685,
+        "content_offset": 462023934,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "sensitometrico",
+    "lemma_key_hex": "73656e7369746f6d65747269636f",
+    "sparse_text_offset": 351586263,
+    "lexical_offset": 351155663,
+    "posting_offset": 314514355,
+    "postings": [
+      {
+        "content_ordinal": 84137,
+        "content_offset": 462205430,
+        "position_value": 1,
+        "content_marker": 22
+      }
+    ]
+  },
+  {
+    "lemma_key": "sestante",
+    "lemma_key_hex": "73657374616e7465",
+    "sparse_text_offset": 351586283,
+    "lexical_offset": 351165092,
+    "posting_offset": 314516569,
+    "postings": [
+      {
+        "content_ordinal": 84527,
+        "content_offset": 462395454,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "sfollagente",
+    "lemma_key_hex": "73666f6c6c6167656e7465",
+    "sparse_text_offset": 351586297,
+    "lexical_offset": 351174531,
+    "posting_offset": 314518716,
+    "postings": [
+      {
+        "content_ordinal": 84960,
+        "content_offset": 462578991,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "sgualdrinella",
+    "lemma_key_hex": "736775616c6472696e656c6c61",
+    "sparse_text_offset": 351586315,
+    "lexical_offset": 351184139,
+    "posting_offset": 314520859,
+    "postings": [
+      {
+        "content_ordinal": 85347,
+        "content_offset": 462738193,
+        "position_value": 228,
+        "content_marker": 18
+      },
+      {
+        "content_ordinal": 85348,
+        "content_offset": 462738704,
+        "position_value": 1,
+        "content_marker": 21
+      }
+    ]
+  },
+  {
+    "lemma_key": "simbolicamente",
+    "lemma_key_hex": "73696d626f6c6963616d656e7465",
+    "sparse_text_offset": 351586335,
+    "lexical_offset": 351193068,
+    "posting_offset": 314523227,
+    "postings": [
+      {
+        "content_ordinal": 85747,
+        "content_offset": 462917477,
+        "position_value": 376,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "sitire",
+    "lemma_key_hex": "736974697265",
+    "sparse_text_offset": 351586355,
+    "lexical_offset": 351202539,
+    "posting_offset": 314525388,
+    "postings": [
+      {
+        "content_ordinal": 86137,
+        "content_offset": 463098620,
+        "position_value": 3,
+        "content_marker": 27
+      }
+    ]
+  },
+  {
+    "lemma_key": "smorsare",
+    "lemma_key_hex": "736d6f7273617265",
+    "sparse_text_offset": 351586367,
+    "lexical_offset": 351211735,
+    "posting_offset": 314527512,
+    "postings": [
+      {
+        "content_ordinal": 86535,
+        "content_offset": 463269535,
+        "position_value": 3,
+        "content_marker": 29
+      }
+    ]
+  },
+  {
+    "lemma_key": "solanacee",
+    "lemma_key_hex": "736f6c616e61636565",
+    "sparse_text_offset": 351586381,
+    "lexical_offset": 351221158,
+    "posting_offset": 314529692,
+    "postings": [
+      {
+        "content_ordinal": 86926,
+        "content_offset": 463448028,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "sopitore",
+    "lemma_key_hex": "736f7069746f7265",
+    "sparse_text_offset": 351586397,
+    "lexical_offset": 351230615,
+    "posting_offset": 314531914,
+    "postings": [
+      {
+        "content_ordinal": 87312,
+        "content_offset": 463620577,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "sorpresina",
+    "lemma_key_hex": "736f7270726573696e61",
+    "sparse_text_offset": 351586411,
+    "lexical_offset": 351240888,
+    "posting_offset": 314534210,
+    "postings": [
+      {
+        "content_ordinal": 87744,
+        "content_offset": 463778925,
+        "position_value": 413,
+        "content_marker": 29
+      },
+      {
+        "content_ordinal": 87745,
+        "content_offset": 463779758,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "sovradimensionare",
+    "lemma_key_hex": "736f76726164696d656e73696f6e617265",
+    "sparse_text_offset": 351586427,
+    "lexical_offset": 351251060,
+    "posting_offset": 314536388,
+    "postings": [
+      {
+        "content_ordinal": 88166,
+        "content_offset": 463969102,
+        "position_value": 1,
+        "content_marker": 25
+      }
+    ]
+  },
+  {
+    "lemma_key": "spassionato",
+    "lemma_key_hex": "7370617373696f6e61746f",
+    "sparse_text_offset": 351586451,
+    "lexical_offset": 351261003,
+    "posting_offset": 314538619,
+    "postings": [
+      {
+        "content_ordinal": 88591,
+        "content_offset": 464138175,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "spettrometro",
+    "lemma_key_hex": "7370657474726f6d6574726f",
+    "sparse_text_offset": 351586469,
+    "lexical_offset": 351270922,
+    "posting_offset": 314540793,
+    "postings": [
+      {
+        "content_ordinal": 88970,
+        "content_offset": 464308912,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "spoltrire",
+    "lemma_key_hex": "73706f6c7472697265",
+    "sparse_text_offset": 351586487,
+    "lexical_offset": 351280520,
+    "posting_offset": 314542991,
+    "postings": [
+      {
+        "content_ordinal": 89379,
+        "content_offset": 464494257,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "squaliformi",
+    "lemma_key_hex": "737175616c69666f726d69",
+    "sparse_text_offset": 351586503,
+    "lexical_offset": 351290138,
+    "posting_offset": 314545181,
+    "postings": [
+      {
+        "content_ordinal": 89766,
+        "content_offset": 464661407,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "starsi",
+    "lemma_key_hex": "737461727369",
+    "sparse_text_offset": 351586521,
+    "lexical_offset": 351299429,
+    "posting_offset": 314547367,
+    "postings": [
+      {
+        "content_ordinal": 90129,
+        "content_offset": 464830289,
+        "position_value": 3821,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "stillare",
+    "lemma_key_hex": "7374696c6c617265",
+    "sparse_text_offset": 351586533,
+    "lexical_offset": 351308853,
+    "posting_offset": 314549578,
+    "postings": [
+      {
+        "content_ordinal": 90585,
+        "content_offset": 465033838,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "strafigurato",
+    "lemma_key_hex": "73747261666967757261746f",
+    "sparse_text_offset": 351586547,
+    "lexical_offset": 351318304,
+    "posting_offset": 314551846,
+    "postings": [
+      {
+        "content_ordinal": 96504,
+        "content_offset": 467660501,
+        "position_value": 5,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "stroboscopia",
+    "lemma_key_hex": "7374726f626f73636f706961",
+    "sparse_text_offset": 351586565,
+    "lexical_offset": 351328118,
+    "posting_offset": 314554032,
+    "postings": [
+      {
+        "content_ordinal": 91383,
+        "content_offset": 465378155,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "subordinatamente",
+    "lemma_key_hex": "7375626f7264696e6174616d656e7465",
+    "sparse_text_offset": 351586583,
+    "lexical_offset": 351337808,
+    "posting_offset": 314556251,
+    "postings": [
+      {
+        "content_ordinal": 91776,
+        "content_offset": 465548310,
+        "position_value": 441,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "supernale",
+    "lemma_key_hex": "73757065726e616c65",
+    "sparse_text_offset": 351586605,
+    "lexical_offset": 351347384,
+    "posting_offset": 314558399,
+    "postings": [
+      {
+        "content_ordinal": 92188,
+        "content_offset": 465731192,
+        "position_value": 3,
+        "content_marker": 30
+      }
+    ]
+  },
+  {
+    "lemma_key": "svestito",
+    "lemma_key_hex": "737665737469746f",
+    "sparse_text_offset": 351586621,
+    "lexical_offset": 351357067,
+    "posting_offset": 314560550,
+    "postings": [
+      {
+        "content_ordinal": 92603,
+        "content_offset": 465904008,
+        "position_value": 1,
+        "content_marker": 16
+      }
+    ]
+  },
+  {
+    "lemma_key": "taleaggio",
+    "lemma_key_hex": "74616c65616767696f",
+    "sparse_text_offset": 351586635,
+    "lexical_offset": 351366262,
+    "posting_offset": 314562751,
+    "postings": [
+      {
+        "content_ordinal": 93022,
+        "content_offset": 466082560,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "tastavino",
+    "lemma_key_hex": "746173746176696e6f",
+    "sparse_text_offset": 351586651,
+    "lexical_offset": 351375215,
+    "posting_offset": 314564997,
+    "postings": [
+      {
+        "content_ordinal": 93451,
+        "content_offset": 466271534,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "teletrasmettitore",
+    "lemma_key_hex": "74656c65747261736d65747469746f7265",
+    "sparse_text_offset": 351586667,
+    "lexical_offset": 351384657,
+    "posting_offset": 314567179,
+    "postings": [
+      {
+        "content_ordinal": 93861,
+        "content_offset": 466446785,
+        "position_value": 1,
+        "content_marker": 25
+      }
+    ]
+  },
+  {
+    "lemma_key": "terital",
+    "lemma_key_hex": "7465726974616c",
+    "sparse_text_offset": 351586691,
+    "lexical_offset": 351393934,
+    "posting_offset": 314569375,
+    "postings": [
+      {
+        "content_ordinal": 94261,
+        "content_offset": 466650007,
+        "position_value": 1,
+        "content_marker": 28
+      }
+    ]
+  },
+  {
+    "lemma_key": "tetraciclina",
+    "lemma_key_hex": "74657472616369636c696e61",
+    "sparse_text_offset": 351586705,
+    "lexical_offset": 351403747,
+    "posting_offset": 314571585,
+    "postings": [
+      {
+        "content_ordinal": 94695,
+        "content_offset": 466858516,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "tireotropina",
+    "lemma_key_hex": "746972656f74726f70696e61",
+    "sparse_text_offset": 351586723,
+    "lexical_offset": 351412622,
+    "posting_offset": 314573767,
+    "postings": [
+      {
+        "content_ordinal": 95092,
+        "content_offset": 467038193,
+        "position_value": 1,
+        "content_marker": 20
+      }
+    ]
+  },
+  {
+    "lemma_key": "torcitore",
+    "lemma_key_hex": "746f726369746f7265",
+    "sparse_text_offset": 351586741,
+    "lexical_offset": 351421349,
+    "posting_offset": 314576055,
+    "postings": [
+      {
+        "content_ordinal": 95525,
+        "content_offset": 467232285,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "tradizione",
+    "lemma_key_hex": "74726164697a696f6e65",
+    "sparse_text_offset": 351586757,
+    "lexical_offset": 351430578,
+    "posting_offset": 314578335,
+    "postings": [
+      {
+        "content_ordinal": 95964,
+        "content_offset": 467429543,
+        "position_value": 2,
+        "content_marker": 31
+      }
+    ]
+  },
+  {
+    "lemma_key": "trapezista",
+    "lemma_key_hex": "74726170657a69737461",
+    "sparse_text_offset": 351586773,
+    "lexical_offset": 351440582,
+    "posting_offset": 314580466,
+    "postings": [
+      {
+        "content_ordinal": 96379,
+        "content_offset": 467603758,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "trebisonda",
+    "lemma_key_hex": "7472656269736f6e6461",
+    "sparse_text_offset": 351586789,
+    "lexical_offset": 351450800,
+    "posting_offset": 314582588,
+    "postings": [
+      {
+        "content_ordinal": 96786,
+        "content_offset": 467803939,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "trinundino",
+    "lemma_key_hex": "7472696e756e64696e6f",
+    "sparse_text_offset": 351586805,
+    "lexical_offset": 351460163,
+    "posting_offset": 314584730,
+    "postings": [
+      {
+        "content_ordinal": 97211,
+        "content_offset": 467993476,
+        "position_value": 1,
+        "content_marker": 18
+      }
+    ]
+  },
+  {
+    "lemma_key": "tsh",
+    "lemma_key_hex": "747368",
+    "sparse_text_offset": 351586821,
+    "lexical_offset": 351469380,
+    "posting_offset": 314586903,
+    "postings": [
+      {
+        "content_ordinal": 97630,
+        "content_offset": 468186650,
+        "position_value": 1,
+        "content_marker": 11
+      },
+      {
+        "content_ordinal": 105930,
+        "content_offset": 471098051,
+        "position_value": 1,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "ubriacare",
+    "lemma_key_hex": "756272696163617265",
+    "sparse_text_offset": 351586831,
+    "lexical_offset": 351478193,
+    "posting_offset": 314589196,
+    "postings": [
+      {
+        "content_ordinal": 98031,
+        "content_offset": 468369436,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "umorazzo",
+    "lemma_key_hex": "756d6f72617a7a6f",
+    "sparse_text_offset": 351586847,
+    "lexical_offset": 351487028,
+    "posting_offset": 314591455,
+    "postings": [
+      {
+        "content_ordinal": 98368,
+        "content_offset": 468520826,
+        "position_value": 729,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "urtacchiare",
+    "lemma_key_hex": "7572746163636869617265",
+    "sparse_text_offset": 351586861,
+    "lexical_offset": 351495825,
+    "posting_offset": 314593734,
+    "postings": [
+      {
+        "content_ordinal": 98760,
+        "content_offset": 468712907,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "valerio",
+    "lemma_key_hex": "76616c6572696f",
+    "sparse_text_offset": 351586879,
+    "lexical_offset": 351504475,
+    "posting_offset": 314595988,
+    "postings": [
+      {
+        "content_ordinal": 106630,
+        "content_offset": 471266278,
+        "position_value": 1,
+        "content_marker": 40
+      }
+    ]
+  },
+  {
+    "lemma_key": "vece",
+    "lemma_key_hex": "76656365",
+    "sparse_text_offset": 351586893,
+    "lexical_offset": 351513577,
+    "posting_offset": 314598211,
+    "postings": [
+      {
+        "content_ordinal": 47363,
+        "content_offset": 446001535,
+        "position_value": 6,
+        "content_marker": 27
+      },
+      {
+        "content_ordinal": 99516,
+        "content_offset": 469063954,
+        "position_value": 1,
+        "content_marker": 12
+      }
+    ]
+  },
+  {
+    "lemma_key": "verbaccio",
+    "lemma_key_hex": "76657262616363696f",
+    "sparse_text_offset": 351586903,
+    "lexical_offset": 351522816,
+    "posting_offset": 314600439,
+    "postings": [
+      {
+        "content_ordinal": 99933,
+        "content_offset": 469277788,
+        "position_value": 536,
+        "content_marker": 26
+      }
+    ]
+  },
+  {
+    "lemma_key": "vestita",
+    "lemma_key_hex": "76657374697461",
+    "sparse_text_offset": 351586919,
+    "lexical_offset": 351532218,
+    "posting_offset": 314602727,
+    "postings": [
+      {
+        "content_ordinal": 100313,
+        "content_offset": 469457437,
+        "position_value": 3,
+        "content_marker": 28
+      }
+    ]
+  },
+  {
+    "lemma_key": "vilipensione",
+    "lemma_key_hex": "76696c6970656e73696f6e65",
+    "sparse_text_offset": 351586933,
+    "lexical_offset": 351541655,
+    "posting_offset": 314604946,
+    "postings": [
+      {
+        "content_ordinal": 100717,
+        "content_offset": 469639399,
+        "position_value": 3,
+        "content_marker": 33
+      }
+    ]
+  },
+  {
+    "lemma_key": "vitellina",
+    "lemma_key_hex": "766974656c6c696e61",
+    "sparse_text_offset": 351586951,
+    "lexical_offset": 351550798,
+    "posting_offset": 314607199,
+    "postings": [
+      {
+        "content_ordinal": 101114,
+        "content_offset": 469833164,
+        "position_value": 275,
+        "content_marker": 15
+      },
+      {
+        "content_ordinal": 101116,
+        "content_offset": 469833916,
+        "position_value": 1,
+        "content_marker": 17
+      }
+    ]
+  },
+  {
+    "lemma_key": "volticciuola",
+    "lemma_key_hex": "766f6c7469636369756f6c61",
+    "sparse_text_offset": 351586967,
+    "lexical_offset": 351560041,
+    "posting_offset": 314609577,
+    "postings": [
+      {
+        "content_ordinal": 101441,
+        "content_offset": 470008206,
+        "position_value": 621,
+        "content_marker": 46
+      }
+    ]
+  },
+  {
+    "lemma_key": "xilofonista",
+    "lemma_key_hex": "78696c6f666f6e69737461",
+    "sparse_text_offset": 351586985,
+    "lexical_offset": 351568491,
+    "posting_offset": 314611817,
+    "postings": [
+      {
+        "content_ordinal": 101859,
+        "content_offset": 470191557,
+        "position_value": 1,
+        "content_marker": 19
+      }
+    ]
+  },
+  {
+    "lemma_key": "zinia",
+    "lemma_key_hex": "7a696e6961",
+    "sparse_text_offset": 351587003,
+    "lexical_offset": 351576960,
+    "posting_offset": 314614543,
+    "postings": [
+      {
+        "content_ordinal": 102261,
+        "content_offset": 470365181,
+        "position_value": 1,
+        "content_marker": 13
+      },
+      {
+        "content_ordinal": 102265,
+        "content_offset": 470366260,
+        "position_value": 3,
+        "content_marker": 14
+      }
+    ]
+  }
+]

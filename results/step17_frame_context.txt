@@ -1,0 +1,10 @@
+Zero-word predecessor/successor classes: [(('negative', 'negative'), 252182), (('negative', 'nonnegative'), 2), (('nonnegative', 'end'), 1), (('nonnegative', 'nonnegative'), 8), (('nonnegative', 'zero'), 2), (('zero', 'negative'), 2)]
+Literal DAT signature b'{f|4|11}FLESSIONE' first offset -1
+Literal DAT signature b'L_1649_A02000000' first offset -1
+Literal DAT signature b'Vedi nomenclatura{lh-}{ql}' first offset -1
+libro [{'ordinal': 50662, 'file_offset': 447437121, 'frame_size': 3239, 'marker': 26}, {'ordinal': 50663, 'file_offset': 447440360, 'frame_size': 1546, 'marker': 44}, {'ordinal': 50664, 'file_offset': 447441906, 'frame_size': 464, 'marker': 18}]
+casa [{'ordinal': 15690, 'file_offset': 431893828, 'frame_size': 3665, 'marker': 25}, {'ordinal': 15691, 'file_offset': 431897493, 'frame_size': 1990, 'marker': 43}]
+stracciare [{'ordinal': 90934, 'file_offset': 465184577, 'frame_size': 1002, 'marker': 18}]
+zampillare [{'ordinal': 101992, 'file_offset': 470247094, 'frame_size': 540, 'marker': 18}]
+BMP argument @BMP:@001e787c BMP signature matches at section-base translations: []
+BMP argument @BMP:@00094112 BMP signature matches at section-base translations: []

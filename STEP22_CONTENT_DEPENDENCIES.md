@@ -1,0 +1,29 @@
+# Step 22 content dependencies
+
+## Slot 8 has an exact word constraint
+
+The full interval `[20,010, 250,000,000)` contains **124,989,995 aligned two-byte words**. Every first byte has its high bit clear; 62,494,510 second bytes have the high bit set, almost exactly half. The section is therefore structurally consistent with big-endian unsigned 15-bit values stored in 16-bit words. It contains no run of four zero bytes. The same first-byte constraint fails immediately in both the slot 9 and indexed-content control windows.
+
+Three separated 65,536-word samples yielded 28,275–28,380 distinct values from the 32,768-value range. That is compatible with an approximately uniform word population and helps explain the lower mixed-byte entropy measured earlier. Four common 15-bit linear congruential output models failed the 32-word signature check at all three sample offsets. This bounded result neither identifies a generator nor establishes padding, encryption, compression, or purpose.
+
+Three sampled 48-byte signatures were absent from the other declared sections. None of the seven lemma-linked article payload prefixes tested appeared verbatim in slot 8. Those checks test direct reuse of bytes only, and the lane restriction makes a verbatim match unlikely for some prefixes. The bitmap references previously tested also fail to resolve relative to slot 8. There is no verified structural link from slot 8 to article decoding, linguistic tables, or multimedia. The word layout describes its physical representation; it does not define logical records or identifiers.
+
+## Verified article dependencies
+
+| Article | Stored frame evidence | Other records or resources | Runtime evidence |
+|---|---|---|---|
+| `zampillare` | Frame 101,992, 534 unidentified payload bytes | Supplemental links exist in the frame/posting analysis. The sampled complete rendering has no bitmap commands. | Filtering three command classes from the aligned annotated span reproduces the 1,216-byte rendering exactly. |
+| `libro` | 50,662, 50,663, 50,664 with 3,233, 1,540, 458 unidentified payload bytes | Twelve observed supplemental links point to the main candidate. Bucket J supports 50,663 as a nomenclature companion. One bitmap address resolves exactly in slot 9, and the other lands on a plausible envelope there. | The saved rendering is 9,818 bytes and contains the bitmap arguments, formatting commands, and a nomenclature link. |
+| `casa` | 15,690 and 15,691 with 3,659 and 1,984 unidentified payload bytes | Three observed supplemental links point to these two frames. Bucket J supports 15,691 as the nomenclature companion. | The partial capture supports the main noun article. The annotated etymology filters to the rendered etymology. The partial capture cannot establish bitmap absence. |
+
+The image arguments are verified **in downstream markup**. No corresponding stored pointer has been identified inside a raw article frame. The container contains embedded fonts and interface resources, but no command-to-font mapping or text-decoder dependency has been demonstrated. Nomenclature and supplemental records are linked entities; their presence in read windows does not establish that they are concatenated to produce the main article. [Machine-readable findings](results/step22_content_dependencies.json)
+
+## Authorized decoding route
+
+The public sources reviewed did not identify a cdBook 213jZ format specification, SDK, supported legacy DAT exporter, or compatible third-party reader. Current Zanichelli documentation describes app and online consultation. That is a legitimate product route, but it does not establish compatibility with this DAT or machine-readable export. Zanichelli's material credits I.CO.GE. for another historical dictionary search engine; that credit does not establish shared binary layouts. [Zanichelli digital dictionary documentation](https://assistenza.zanichelli.it/support/solutions/articles/4000176448-quali-contenuti-comprendono-i-dizionari-digitali-zanichelli-) · [Historical I.CO.GE. credit](https://www.zanichelli.it/fileadmin/catalogo/assets/a05.9788808090898.pdf#page=2)
+
+**Step 23 priority:** Contact Zanichelli's digital dictionary support through its official contact page. Ask them to route an interoperability request for the licensed Zingarelli 2008 CD-ROM to the dictionary technical team, the legacy cdBook maintainer, or the rights holder if separate permission is needed. No request was submitted. [Zanichelli contacts](https://www.zanichelli.it/footer/contatti/contatti-e-recapiti/) · [Dictionary support contact guidance](https://assistenza.zanichelli.it/support/solutions/articles/4000176460-non-riesco-pi%C3%B9-a-consultare-il-mio-dizionario-cosa-posso-fare-)
+
+Ask for the authorized specification or supported diagnostic export for **`zampillare`, ordinal 101,992, file offset 470,247,094, 540 bytes including the frame header, 534 payload bytes**, from cdBook `213jZ - 2007-05-04`. Request exact input offsets and lengths, a lossless first-stage output, the decoded record immediately before markup, and identifiers and roles of any external resource or table the decoder consumes. In particular, ask whether slot 8 is required at that boundary. Offer the DAT SHA-256 and the short frame metadata first. A supported machine-readable text export is an alternative if the lower-level material cannot be shared.
+
+The smallest useful success criterion is an identified first-stage representation that reproduces the available aligned `zampillare` annotation and its verified rendering. The same documented route must subsequently pass on `libro`, so a single hand-prepared export does not establish a DAT decoder. If the publisher identifies a protected transform, use their authorized export route. The present evidence does not identify such a transform.

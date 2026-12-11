@@ -1,0 +1,7 @@
+Child PID: 23568
+WaitForInputIdle: 0x0
+Status: None
+Status: None
+Status: None
+Status: None
+Stopped isolated child after the observation window.

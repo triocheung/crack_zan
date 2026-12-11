@@ -1,0 +1,611 @@
+{
+  "primary_record_count": 139891,
+  "counts": {
+    "records_beginning_15": 1,
+    "records_beginning_53_5F_FE": 3822,
+    "records_with_multiple_FE_boundaries": 56212,
+    "records_with_second_FE_field": 44297,
+    "exact_first_second_field_repetition": 5289,
+    "partial_covered_second_fields": 56212,
+    "raw_decoded_marker_53_5F_FE": 3822,
+    "records_F4_followed_by_digits": 15785
+  },
+  "multiple_FE_position_frequency": {
+    "0": 136068,
+    "10": 10458,
+    "11": 9350,
+    "12": 8752,
+    "13": 3389,
+    "14": 1976,
+    "15": 448,
+    "16": 305,
+    "2": 3845,
+    "3": 54,
+    "4": 342,
+    "5": 1173,
+    "6": 2708,
+    "7": 3786,
+    "8": 5625,
+    "9": 7823
+  },
+  "examples": {
+    "multiple_fe": [
+      {
+        "record_ordinal": 403397,
+        "source_offset": 416495837,
+        "primary_ordinal": 103634,
+        "fe_positions": [
+          2,
+          4
+        ],
+        "decoded_prefix_hex": "535ffe26fe26"
+      },
+      {
+        "record_ordinal": 403399,
+        "source_offset": 416495891,
+        "primary_ordinal": 104877,
+        "fe_positions": [
+          2,
+          7
+        ],
+        "decoded_prefix_hex": "535ffe286e2e29fe286e2e29"
+      },
+      {
+        "record_ordinal": 403400,
+        "source_offset": 416495913,
+        "primary_ordinal": 104698,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe334dfe334d"
+      },
+      {
+        "record_ordinal": 403401,
+        "source_offset": 416495931,
+        "primary_ordinal": 104046,
+        "fe_positions": [
+          2,
+          6
+        ],
+        "decoded_prefix_hex": "535ffe345744fe345744"
+      },
+      {
+        "record_ordinal": 403402,
+        "source_offset": 416495951,
+        "primary_ordinal": 105340,
+        "fe_positions": [
+          2,
+          6
+        ],
+        "decoded_prefix_hex": "535ffe347834fe347834"
+      },
+      {
+        "record_ordinal": 403403,
+        "source_offset": 416495971,
+        "primary_ordinal": 105469,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c44fe3c44"
+      },
+      {
+        "record_ordinal": 403404,
+        "source_offset": 416495989,
+        "primary_ordinal": 103635,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c45fe3c45"
+      },
+      {
+        "record_ordinal": 403405,
+        "source_offset": 416496007,
+        "primary_ordinal": 104585,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c4cfe3c4c"
+      },
+      {
+        "record_ordinal": 403406,
+        "source_offset": 416496025,
+        "primary_ordinal": 105343,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c52fe3c52"
+      },
+      {
+        "record_ordinal": 403407,
+        "source_offset": 416496043,
+        "primary_ordinal": 106280,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c59fe3c59"
+      },
+      {
+        "record_ordinal": 403408,
+        "source_offset": 416496061,
+        "primary_ordinal": 102533,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c61fe3c61"
+      },
+      {
+        "record_ordinal": 403409,
+        "source_offset": 416496079,
+        "primary_ordinal": 104700,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c67fe3c67"
+      },
+      {
+        "record_ordinal": 403410,
+        "source_offset": 416496097,
+        "primary_ordinal": 104586,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c6afe3c6a"
+      },
+      {
+        "record_ordinal": 403411,
+        "source_offset": 416496115,
+        "primary_ordinal": 104988,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c6ffe3c6f"
+      },
+      {
+        "record_ordinal": 403412,
+        "source_offset": 416496133,
+        "primary_ordinal": 105347,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c72fe3c72"
+      },
+      {
+        "record_ordinal": 403413,
+        "source_offset": 416496151,
+        "primary_ordinal": 104876,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c76fe3c76"
+      },
+      {
+        "record_ordinal": 403414,
+        "source_offset": 416496169,
+        "primary_ordinal": 104989,
+        "fe_positions": [
+          2,
+          5
+        ],
+        "decoded_prefix_hex": "535ffe3c77fe3c77"
+      },
+      {
+        "record_ordinal": 403415,
+        "source_offset": 416496187,
+        "primary_ordinal": 102639,
+        "fe_positions": [
+          2,
+          10
+        ],
+        "decoded_prefix_hex": "535ffe412e2d452e462efe412e"
+      },
+      {
+        "record_ordinal": 403419,
+        "source_offset": 416496319,
+        "primary_ordinal": 102670,
+        "fe_positions": [
+          2,
+          8
+        ],
+        "decoded_prefix_hex": "535ffe412e47652efe412e47652e"
+      },
+      {
+        "record_ordinal": 403420,
+        "source_offset": 416496343,
+        "primary_ordinal": 102579,
+        "fe_positions": [
+          2,
+          6
+        ],
+        "decoded_prefix_hex": "535ffe412f42fe412f42"
+      }
+    ],
+    "complete_second": [],
+    "partial_second": [
+      {
+        "record_ordinal": 403397,
+        "first_field_hex": "26",
+        "second_field_hex": "26",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403399,
+        "first_field_hex": "286e2e29",
+        "second_field_hex": "286e2e29",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403400,
+        "first_field_hex": "334d",
+        "second_field_hex": "334d",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403401,
+        "first_field_hex": "345744",
+        "second_field_hex": "345744",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403402,
+        "first_field_hex": "347834",
+        "second_field_hex": "347834",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403403,
+        "first_field_hex": "3c44",
+        "second_field_hex": "3c44",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403404,
+        "first_field_hex": "3c45",
+        "second_field_hex": "3c45",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403405,
+        "first_field_hex": "3c4c",
+        "second_field_hex": "3c4c",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403406,
+        "first_field_hex": "3c52",
+        "second_field_hex": "3c52",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403407,
+        "first_field_hex": "3c59",
+        "second_field_hex": "3c59",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403408,
+        "first_field_hex": "3c61",
+        "second_field_hex": "3c61",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403409,
+        "first_field_hex": "3c67",
+        "second_field_hex": "3c67",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403410,
+        "first_field_hex": "3c6a",
+        "second_field_hex": "3c6a",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403411,
+        "first_field_hex": "3c6f",
+        "second_field_hex": "3c6f",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403412,
+        "first_field_hex": "3c72",
+        "second_field_hex": "3c72",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403413,
+        "first_field_hex": "3c76",
+        "second_field_hex": "3c76",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403414,
+        "first_field_hex": "3c77",
+        "second_field_hex": "3c77",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403415,
+        "first_field_hex": "412e2d452e462e",
+        "second_field_hex": "412e",
+        "second_field_exact_equal": false
+      },
+      {
+        "record_ordinal": 403419,
+        "first_field_hex": "412e47652e",
+        "second_field_hex": "412e47652e",
+        "second_field_exact_equal": true
+      },
+      {
+        "record_ordinal": 403420,
+        "first_field_hex": "412f42",
+        "second_field_hex": "412f42",
+        "second_field_exact_equal": true
+      }
+    ],
+    "f4_digits": [
+      {
+        "record_ordinal": 403421,
+        "source_offset": 416496363,
+        "position": 6,
+        "following_hex": "30303030"
+      },
+      {
+        "record_ordinal": 403718,
+        "source_offset": 416502823,
+        "position": 6,
+        "following_hex": "3030303034"
+      },
+      {
+        "record_ordinal": 403896,
+        "source_offset": 416506739,
+        "position": 6,
+        "following_hex": "3030303037626f"
+      },
+      {
+        "record_ordinal": 403921,
+        "source_offset": 416507239,
+        "position": 6,
+        "following_hex": "3030"
+      },
+      {
+        "record_ordinal": 403931,
+        "source_offset": 416507455,
+        "position": 6,
+        "following_hex": "30303030"
+      },
+      {
+        "record_ordinal": 404255,
+        "source_offset": 416514753,
+        "position": 6,
+        "following_hex": "3030303039432646"
+      },
+      {
+        "record_ordinal": 404257,
+        "source_offset": 416514797,
+        "position": 7,
+        "following_hex": "30303031304361"
+      },
+      {
+        "record_ordinal": 404628,
+        "source_offset": 416522993,
+        "position": 6,
+        "following_hex": "3030"
+      },
+      {
+        "record_ordinal": 404807,
+        "source_offset": 416527003,
+        "position": 7,
+        "following_hex": "3030303136"
+      },
+      {
+        "record_ordinal": 404933,
+        "source_offset": 416529619,
+        "position": 7,
+        "following_hex": "30"
+      },
+      {
+        "record_ordinal": 404977,
+        "source_offset": 416530485,
+        "position": 9,
+        "following_hex": "30303031"
+      },
+      {
+        "record_ordinal": 404978,
+        "source_offset": 416530515,
+        "position": 9,
+        "following_hex": "30303031"
+      },
+      {
+        "record_ordinal": 405241,
+        "source_offset": 416536331,
+        "position": 6,
+        "following_hex": "3030"
+      },
+      {
+        "record_ordinal": 405246,
+        "source_offset": 416536443,
+        "position": 7,
+        "following_hex": "303030"
+      },
+      {
+        "record_ordinal": 405278,
+        "source_offset": 416537111,
+        "position": 5,
+        "following_hex": "30303032366b"
+      },
+      {
+        "record_ordinal": 405392,
+        "source_offset": 416539467,
+        "position": 6,
+        "following_hex": "30303033346d2f"
+      },
+      {
+        "record_ordinal": 405394,
+        "source_offset": 416539511,
+        "position": 6,
+        "following_hex": "30303033356d"
+      },
+      {
+        "record_ordinal": 405441,
+        "source_offset": 416540511,
+        "position": 6,
+        "following_hex": "30303033316d6963"
+      },
+      {
+        "record_ordinal": 405563,
+        "source_offset": 416543131,
+        "position": 5,
+        "following_hex": "30303033376e2e"
+      },
+      {
+        "record_ordinal": 405621,
+        "source_offset": 416544295,
+        "position": 7,
+        "following_hex": "3030303338"
+      }
+    ],
+    "fe_marker_fe": [],
+    "53_5f_fe": [
+      {
+        "record_ordinal": 403397,
+        "source_offset": 416495837,
+        "primary_ordinal": 103634
+      },
+      {
+        "record_ordinal": 403398,
+        "source_offset": 416495853,
+        "primary_ordinal": 106180
+      },
+      {
+        "record_ordinal": 403399,
+        "source_offset": 416495891,
+        "primary_ordinal": 104877
+      },
+      {
+        "record_ordinal": 403400,
+        "source_offset": 416495913,
+        "primary_ordinal": 104698
+      },
+      {
+        "record_ordinal": 403401,
+        "source_offset": 416495931,
+        "primary_ordinal": 104046
+      },
+      {
+        "record_ordinal": 403402,
+        "source_offset": 416495951,
+        "primary_ordinal": 105340
+      },
+      {
+        "record_ordinal": 403403,
+        "source_offset": 416495971,
+        "primary_ordinal": 105469
+      },
+      {
+        "record_ordinal": 403404,
+        "source_offset": 416495989,
+        "primary_ordinal": 103635
+      },
+      {
+        "record_ordinal": 403405,
+        "source_offset": 416496007,
+        "primary_ordinal": 104585
+      },
+      {
+        "record_ordinal": 403406,
+        "source_offset": 416496025,
+        "primary_ordinal": 105343
+      },
+      {
+        "record_ordinal": 403407,
+        "source_offset": 416496043,
+        "primary_ordinal": 106280
+      },
+      {
+        "record_ordinal": 403408,
+        "source_offset": 416496061,
+        "primary_ordinal": 102533
+      },
+      {
+        "record_ordinal": 403409,
+        "source_offset": 416496079,
+        "primary_ordinal": 104700
+      },
+      {
+        "record_ordinal": 403410,
+        "source_offset": 416496097,
+        "primary_ordinal": 104586
+      },
+      {
+        "record_ordinal": 403411,
+        "source_offset": 416496115,
+        "primary_ordinal": 104988
+      },
+      {
+        "record_ordinal": 403412,
+        "source_offset": 416496133,
+        "primary_ordinal": 105347
+      },
+      {
+        "record_ordinal": 403413,
+        "source_offset": 416496151,
+        "primary_ordinal": 104876
+      },
+      {
+        "record_ordinal": 403414,
+        "source_offset": 416496169,
+        "primary_ordinal": 104989
+      },
+      {
+        "record_ordinal": 403415,
+        "source_offset": 416496187,
+        "primary_ordinal": 102639
+      },
+      {
+        "record_ordinal": 403416,
+        "source_offset": 416496215,
+        "primary_ordinal": 102840
+      }
+    ],
+    "15_exception": [
+      {
+        "record_ordinal": 403396,
+        "source_offset": 416495807,
+        "primary_ordinal": 152,
+        "decoded_prefix_hex": "1530303046726f6e746515"
+      }
+    ]
+  },
+  "exact_first_second_field_repetition_count": 5289,
+  "interpretation_limit": "Control-byte roles remain unresolved; counts do not infer accent, stress or phonetic meaning.",
+  "control_byte_inventory": {
+    "AA": 99699,
+    "AB": 20045,
+    "BC": 15256,
+    "BD": 3951,
+    "BF": 2788,
+    "DC": 15184,
+    "D8": 15054,
+    "FE": 196102,
+    "F4": 19816
+  },
+  "zampillare_observation": {
+    "displayed_spelling": "zampillàre",
+    "record_decoded_known_hex": "fe7a616d70696c6c61aa7265fe7a616d70",
+    "AA_position": 10,
+    "AA_in_record_hex": "aa",
+    "accent_semantics": "Not assigned; AA is an encoded byte whose relation to a printed accent is unresolved."
+  }
+}

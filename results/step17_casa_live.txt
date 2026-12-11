@@ -1,0 +1,85 @@
+PID: 20440 
+Executable: E:\Users\jkerchek\Desktop\zing2008\zan.exe
+Working directory: E:\Users\jkerchek\Desktop\zing2008\
+Command line: "E:\Users\jkerchek\Desktop\zing2008\zan.exe" 
+Loaded module: E:\Users\jkerchek\Desktop\zing2008\zan.exe
+Loaded module: C:\Windows\SYSTEM32\ntdll.dll
+Loaded module: C:\Windows\System32\KERNEL32.DLL
+Loaded module: C:\Windows\System32\KERNELBASE.dll
+Loaded module: C:\Windows\SYSTEM32\apphelp.dll
+Loaded module: C:\Windows\System32\ADVAPI32.dll
+Loaded module: C:\Windows\System32\msvcrt.dll
+Loaded module: C:\Windows\System32\sechost.dll
+Loaded module: C:\Windows\System32\RPCRT4.dll
+Loaded module: C:\Windows\System32\bcrypt.dll
+Loaded module: C:\Windows\System32\comdlg32.dll
+Loaded module: C:\Windows\System32\combase.dll
+Loaded module: C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_c0dab36c38bfeda0\COMCTL32.dll
+Loaded module: C:\Windows\System32\GDI32.dll
+Loaded module: C:\Windows\System32\ucrtbase.dll
+Loaded module: C:\Windows\System32\win32u.dll
+Loaded module: C:\Windows\System32\gdi32full.dll
+Loaded module: C:\Windows\System32\shcore.dll
+Loaded module: C:\Windows\System32\msvcp_win.dll
+Loaded module: C:\Windows\System32\USER32.dll
+Loaded module: C:\Windows\System32\SHLWAPI.dll
+Loaded module: C:\Windows\System32\SHELL32.dll
+Loaded module: C:\Windows\System32\ole32.dll
+Loaded module: C:\Windows\SYSTEM32\WINMM.dll
+Loaded module: C:\Windows\SYSTEM32\WINSPOOL.DRV
+Loaded module: C:\Windows\System32\IMM32.DLL
+Loaded module: C:\Windows\system32\uxtheme.dll
+Loaded module: C:\Windows\SYSTEM32\windows.storage.dll
+Loaded module: C:\Windows\SYSTEM32\Wldp.dll
+Loaded module: C:\Windows\SYSTEM32\kernel.appcore.dll
+Loaded module: C:\Windows\System32\bcryptPrimitives.dll
+Loaded module: C:\Windows\System32\OLEAUT32.dll
+Loaded module: C:\Windows\System32\CFGMGR32.dll
+Loaded module: C:\Windows\System32\clbcatq.dll
+Loaded module: C:\Windows\System32\SspiCli.dll
+Loaded module: C:\Windows\System32\PROPSYS.dll
+Loaded module: C:\Windows\SYSTEM32\virtdisk.dll
+Loaded module: C:\Windows\SYSTEM32\FLTLIB.DLL
+Loaded module: C:\Windows\SYSTEM32\profapi.dll
+Loaded module: C:\Windows\System32\MSCTF.dll
+Loaded module: C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.7811_none_a8624fb886758446\comctl32.DLL
+Loaded module: C:\Windows\SYSTEM32\TextShaping.dll
+Loaded module: C:\Windows\SYSTEM32\textinputframework.dll
+Loaded module: C:\Windows\System32\CoreMessaging.dll
+Loaded module: C:\Windows\System32\CoreUIComponents.dll
+Loaded module: C:\Windows\System32\WS2_32.dll
+Loaded module: C:\Windows\SYSTEM32\ntmarta.dll
+Loaded module: C:\Windows\SYSTEM32\wintypes.dll
+Loaded module: C:\Windows\System32\uiautomationcore.dll
+Loaded module: C:\Windows\SYSTEM32\CRYPTBASE.DLL
+Loaded module: C:\Windows\System32\OLEACC.dll
+Loaded module: C:\Windows\SYSTEM32\wtsapi32.dll
+Loaded module: C:\Windows\SYSTEM32\WINSTA.dll
+Loaded module: C:\Windows\System32\dwmapi.dll
+Loaded module: C:\Windows\SYSTEM32\ntdll.dll
+Loaded module: C:\Windows\System32\wow64.dll
+Loaded module: C:\Windows\System32\wow64win.dll
+Loaded module: C:\Windows\System32\wow64cpu.dll
+Mapped DAT paths: ['\\Device\\HarddiskVolume3\\Windows\\Fonts\\StaticCache.dat']
+Cached 48-byte frame signatures (file, file offset, memory address): [('ZING2008.DAT', 431893828, 108195704), ('ZING2008.DAT', 431897493, 108199369)]
+Candidate memory bytes inspected: 36818944
+Displayed casa text signatures (field, encoding, address): [('definition', 'cp1252', 162634614), ('etymology', 'cp1252', 162245674), ('etymology', 'cp1252', 162702011), ('secondary', 'cp1252', 161733943)]
+Exported bounded casa fragments: [('definition', 127), ('etymology', 198), ('etymology', 211), ('grammar', 17)]
+casa window byte-for-byte match: True file offset: 431893504 memory address: 108195380 length: 32768
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0101.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0102.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0211.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0212.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0431.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\$t0432.tmp
+Open disk object: \\?\C:\Users\jkerchek\AppData\Local\Temp\Zanichelli\zing2008\Check.dat
+Open disk object: \\?\C:\Windows
+Open disk object: \\?\C:\Windows\Fonts\StaticCache.dat
+Open disk object: \\?\C:\Windows\SysWOW64\en-US\user32.dll.mui
+Open disk object: \\?\C:\Windows\System32\en-US\UIAutomationCore.dll.mui
+Open disk object: \\?\C:\Windows\System32\en-US\oleaccrc.dll.mui
+Open disk object: \\?\C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_c0dab36c38bfeda0
+Open disk object: \\?\C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.7811_none_a8624fb886758446
+Open disk object: \\?\E:\Users\jkerchek\Desktop\zing2008
+Open disk object: \\?\E:\Users\jkerchek\Desktop\zing2008\ZING2008.DAT
+Restart Manager resource E:\Users\jkerchek\Desktop\zing2008\ZING2008.DAT users: [(20440, 'cdBook - I.Co.Ge. Informatica S.r.l. - TRENTO')]

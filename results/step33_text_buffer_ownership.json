@@ -1,0 +1,152 @@
+{
+  "outcome": "B",
+  "decision": "B",
+  "sha256": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "ghidra": "step33_ghidra.json",
+  "ghidra_log": "step33_ghidra.log",
+  "new_decompression_trials": 0,
+  "classifications": {
+    "00421e90": {
+      "confirmed": [
+        "forwarding wrapper"
+      ],
+      "not_confirmed": [
+        "buffer allocation",
+        "buffer ownership",
+        "text copying",
+        "character conversion",
+        "markup processing",
+        "DAT decoding"
+      ],
+      "evidence": "MOV arguments; CALL 00421EB0; RET"
+    },
+    "00421eb0": {
+      "confirmed": [
+        "indirect application dispatch"
+      ],
+      "not_confirmed": [
+        "specific target implementation",
+        "buffer ownership"
+      ],
+      "evidence": "JMP [00D88FF8]",
+      "table_targets": [
+        "0041A15C",
+        "0041BF5E",
+        "00578718",
+        "004DFFD4"
+      ]
+    },
+    "0041c230": {
+      "confirmed": [
+        "nested named-field lookup",
+        "returned-text reference",
+        "optional fallback callback"
+      ],
+      "not_confirmed": [
+        "buffer allocation",
+        "text copying",
+        "character conversion",
+        "markup processing",
+        "stored-payload decoding"
+      ],
+      "evidence": "\r\nundefined4 FUN_0041c230(undefined4 *param_1,char *param_2,char *param_3)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  \r\n  if (param_3 == (char *)0x0) {\r\n    param_3 = (char *)0x4d5e50;\r\n  }\r\n  if (param_2 == (char *)0x0) {\r\n    param_2 = (char *)0x4d5e50;\r\n  }\r\n  if ((*param_2 == '\\0') && (*param_3 == '\\0')) {\r\n    func_0x0041d660(param_1,0x4bc834,0,0x4bc864);\r\n  }\r\n  iVar1 = func_0x0041ef80(*param_1,param_2,2);\r\n  if (-1 < iVar1) {\r\n    uVar2 = func_0x0041ef60(*param_1,iVar1);\r\n    iVar1 = func_0x0041ef80(uVar2,param_3,2);\r\n    if (-1 < iVar1) {\r\n      uVar2 = func_0x0041ef60(uVar2,iVar1);\r\n      return uVar2;\r\n    }\r\n  }\r\n  if ((code *)param_1[2] != (code *)0x0) {\r\n    (*(code *)param_1[2])(param_1,param_2,param_3);\r\n  }\r\n  return 0;\r\n}\r\n\r\n"
+    },
+    "0041c2d0": {
+      "confirmed": [
+        "named lookup wrapper",
+        "fallback argument return"
+      ],
+      "not_confirmed": [
+        "allocation",
+        "copying",
+        "markup processing",
+        "DAT decoding"
+      ],
+      "evidence": "\r\nundefined4 FUN_0041c2d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  \r\n  iVar1 = FUN_0041c230(param_1,param_2,param_3);\r\n  if (iVar1 == 0) {\r\n    return param_4;\r\n  }\r\n  uVar2 = func_0x0041df70(iVar1);\r\n  return uVar2;\r\n}\r\n\r\n"
+    },
+    "0041a15c": {
+      "confirmed": [
+        "object-text lookup",
+        "object fallback lookup"
+      ],
+      "not_confirmed": [
+        "article payload decoding",
+        "buffer ownership",
+        "character conversion",
+        "markup processing"
+      ],
+      "evidence": "\r\nundefined4 FUN_0041a15c(int param_1,undefined4 param_2)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  char *pcVar3;\r\n  undefined4 uStack_104;\r\n  undefined1 auStack_100 [256];\r\n  \r\n  iVar1 = func_0x0041ef80(*(undefined4 *)(param_1 + 0x38),param_2,2);\r\n  if (-1 < iVar1) {\r\n    uVar2 = func_0x0041ef60(*(undefined4 *)(param_1 + 0x38),iVar1);\r\n    return uVar2;\r\n  }\r\n  pcVar3 = (char *)func_0x0041d7c0(param_2,uRam004ded88,0x200);\r\n  if (*pcVar3 != '\\0') {\r\n    func_0x0041d850(auStack_100,param_2);\r\n    iVar1 = func_0x00422100(param_1,auStack_100,&uStack_104);\r\n    if (iVar1 != 0) {\r\n      uVar2 = FUN_00421eb0(iVar1,uStack_104);\r\n      return uVar2;\r\n    }\r\n  }\r\n  return 0;\r\n}\r\n\r\n"
+    }
+  },
+  "text_representation": {
+    "confirmed": [
+      "named field lookup",
+      "object-text lookup",
+      "ordinary markup dispatch compatible"
+    ],
+    "not_verified": [
+      "annotated versus rendered provenance",
+      "plain-text versus text-object storage",
+      "DAT article payload producer",
+      "exact producer/consumer boundary"
+    ],
+    "saved_samples": {
+      "zampillare_annotated_bytes": 1540,
+      "zampillare_rendered_bytes": 1216,
+      "libro_rendered_bytes": 9818,
+      "relation": "Downstream annotation-removal relationship is saved and verified; this component does not establish that relation."
+    }
+  },
+  "compression_relationship": {
+    "direct_verified": false,
+    "indirect_verified": false,
+    "ordinary_text_to_inflate_xrefs": [],
+    "inflate_wrapper": "0044D0E0",
+    "text_lookup": [
+      "00421E90",
+      "00421EB0",
+      "0041C230",
+      "0041C2D0",
+      "0041A15C"
+    ],
+    "zlib_note": "Absence of direct references does not establish an indirect relationship; no ordinary indirect edge was found in this bounded static pass."
+  },
+  "architecture": {
+    "stored_container": "ZING2008.DAT",
+    "navigation": "sparse/dense lexical structures",
+    "encoded_article_payload": "unidentified",
+    "ordinary_lookup": [
+      "0041C230",
+      "0041C2D0",
+      "00421E90",
+      "00421EB0",
+      "0041A15C"
+    ],
+    "downstream_markup_dispatch": [
+      "00404634",
+      "00404651",
+      "004179F0",
+      "00419E50"
+    ],
+    "inflate_capability": [
+      "0044D0E0",
+      "00457D40",
+      "00458170"
+    ],
+    "verified_edge_to_stored_payload": false
+  },
+  "decision_basis": [
+    "00421E90 is confirmed as a forwarding wrapper.",
+    "00421EB0 is confirmed as an indirect dispatch through 00D88FF8.",
+    "0041C230 is confirmed to perform nested named-field lookup and may invoke param1[2].",
+    "0041C2D0 returns a fallback on lookup failure.",
+    "0041A15C performs direct object-field lookup, then calls 00422100 and dispatches 00421EB0 on fallback.",
+    "No allocation, copy, character conversion or markup processing instruction was established in 00421E90/00421EB0.",
+    "No direct or bounded indirect ordinary xref connects this text lookup chain to 0044D0E0."
+  ],
+  "regression_log": "step33_regression.log"
+}

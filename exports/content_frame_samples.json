@@ -1,0 +1,238 @@
+[
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 15688,
+      "source_offset": 431892983,
+      "frame_size": 369,
+      "header_marker": 13,
+      "payload_offset": 431892989
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060764,
+        "source_offset": 545105948,
+        "frame_size": 40,
+        "header_marker": -13,
+        "referenced_record_id": 15688,
+        "payload_offset": 545105958
+      }
+    ]
+  },
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 15689,
+      "source_offset": 431893352,
+      "frame_size": 476,
+      "header_marker": 15,
+      "payload_offset": 431893358
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060766,
+        "source_offset": 545105992,
+        "frame_size": 42,
+        "header_marker": -15,
+        "referenced_record_id": 15689,
+        "payload_offset": 545106002
+      }
+    ]
+  },
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 15690,
+      "source_offset": 431893828,
+      "frame_size": 3665,
+      "header_marker": 25,
+      "payload_offset": 431893834
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060772,
+        "source_offset": 545106154,
+        "frame_size": 42,
+        "header_marker": -25,
+        "referenced_record_id": 15690,
+        "payload_offset": 545106164
+      },
+      {
+        "record_id": 1060784,
+        "source_offset": 545106546,
+        "frame_size": 72,
+        "header_marker": -45,
+        "referenced_record_id": 15690,
+        "payload_offset": 545106556
+      }
+    ]
+  },
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 15691,
+      "source_offset": 431897493,
+      "frame_size": 1990,
+      "header_marker": 43,
+      "payload_offset": 431897499
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060774,
+        "source_offset": 545106200,
+        "frame_size": 69,
+        "header_marker": -56,
+        "referenced_record_id": 15691,
+        "payload_offset": 545106210
+      }
+    ]
+  },
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 103152,
+      "source_offset": 470593938,
+      "frame_size": 223,
+      "header_marker": 26,
+      "payload_offset": 470593944
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060768,
+        "source_offset": 545106038,
+        "frame_size": 54,
+        "header_marker": -36,
+        "referenced_record_id": 103152,
+        "payload_offset": 545106048
+      }
+    ]
+  },
+  {
+    "lookup_context": "casa",
+    "content_frame": {
+      "record_id": 103153,
+      "source_offset": 470594161,
+      "frame_size": 165,
+      "header_marker": 26,
+      "payload_offset": 470594167
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1060770,
+        "source_offset": 545106096,
+        "frame_size": 54,
+        "header_marker": -36,
+        "referenced_record_id": 103153,
+        "payload_offset": 545106106
+      }
+    ]
+  },
+  {
+    "lookup_context": "libro",
+    "content_frame": {
+      "record_id": 50662,
+      "source_offset": 447437121,
+      "frame_size": 3239,
+      "header_marker": 26,
+      "payload_offset": 447437127
+    },
+    "supplemental_frames_in_observed_reads": [
+      {
+        "record_id": 1157974,
+        "source_offset": 547838497,
+        "frame_size": 72,
+        "header_marker": -49,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838507
+      },
+      {
+        "record_id": 1157976,
+        "source_offset": 547838573,
+        "frame_size": 73,
+        "header_marker": -50,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838583
+      },
+      {
+        "record_id": 1157978,
+        "source_offset": 547838650,
+        "frame_size": 73,
+        "header_marker": -51,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838660
+      },
+      {
+        "record_id": 1157980,
+        "source_offset": 547838727,
+        "frame_size": 69,
+        "header_marker": -47,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838737
+      },
+      {
+        "record_id": 1157982,
+        "source_offset": 547838800,
+        "frame_size": 76,
+        "header_marker": -60,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838810
+      },
+      {
+        "record_id": 1157984,
+        "source_offset": 547838880,
+        "frame_size": 68,
+        "header_marker": -45,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838890
+      },
+      {
+        "record_id": 1157986,
+        "source_offset": 547838952,
+        "frame_size": 42,
+        "header_marker": -26,
+        "referenced_record_id": 50662,
+        "payload_offset": 547838962
+      },
+      {
+        "record_id": 1157988,
+        "source_offset": 547838998,
+        "frame_size": 78,
+        "header_marker": -54,
+        "referenced_record_id": 50662,
+        "payload_offset": 547839008
+      },
+      {
+        "record_id": 1157994,
+        "source_offset": 547839200,
+        "frame_size": 67,
+        "header_marker": -45,
+        "referenced_record_id": 50662,
+        "payload_offset": 547839210
+      },
+      {
+        "record_id": 1157996,
+        "source_offset": 547839271,
+        "frame_size": 71,
+        "header_marker": -48,
+        "referenced_record_id": 50662,
+        "payload_offset": 547839281
+      },
+      {
+        "record_id": 1157998,
+        "source_offset": 547839346,
+        "frame_size": 70,
+        "header_marker": -47,
+        "referenced_record_id": 50662,
+        "payload_offset": 547839356
+      },
+      {
+        "record_id": 1158000,
+        "source_offset": 547839420,
+        "frame_size": 69,
+        "header_marker": -46,
+        "referenced_record_id": 50662,
+        "payload_offset": 547839430
+      }
+    ]
+  }
+]

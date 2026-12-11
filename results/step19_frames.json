@@ -1,0 +1,725 @@
+{
+  "indexed_boundaries": 1421240,
+  "largest_supplemental_target": 106304,
+  "frame_classes": {
+    "unreferenced within linked range": {
+      "count": 153,
+      "payload_bytes": 129649,
+      "payload_size": {
+        "min": 68,
+        "p10": 106,
+        "median": 318,
+        "p90": 2519,
+        "max": 5541
+      },
+      "marker_range": [
+        6,
+        53
+      ],
+      "common_markers": [
+        [
+          37,
+          47
+        ],
+        [
+          33,
+          25
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          21,
+          8
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          26,
+          3
+        ],
+        [
+          25,
+          3
+        ]
+      ],
+      "prefix_distinct": 16,
+      "common_prefixes": [
+        [
+          "5944931390d3",
+          13
+        ],
+        [
+          "6bc47558cf2c",
+          12
+        ],
+        [
+          "a4a167ec85c5",
+          12
+        ],
+        [
+          "04f370df2620",
+          12
+        ],
+        [
+          "c6270a101911",
+          11
+        ],
+        [
+          "8c1a20d72db2",
+          11
+        ],
+        [
+          "d18156e1e247",
+          10
+        ],
+        [
+          "3c485ad79efb",
+          10
+        ],
+        [
+          "f9ccada33f35",
+          9
+        ],
+        [
+          "698e89dde3c5",
+          9
+        ],
+        [
+          "1ace11d8f32a",
+          8
+        ],
+        [
+          "df9f1e2dec3b",
+          8
+        ],
+        [
+          "81b2fea36806",
+          8
+        ],
+        [
+          "f6792195de10",
+          7
+        ],
+        [
+          "7f89675daad9",
+          7
+        ],
+        [
+          "5af9c26cfae4",
+          6
+        ]
+      ]
+    },
+    "referenced primary": {
+      "count": 106148,
+      "payload_bytes": 45308793,
+      "payload_size": {
+        "min": 79,
+        "p10": 227,
+        "median": 369,
+        "p90": 640,
+        "max": 9299
+      },
+      "marker_range": [
+        9,
+        81
+      ],
+      "common_markers": [
+        [
+          17,
+          12721
+        ],
+        [
+          18,
+          12499
+        ],
+        [
+          19,
+          10864
+        ],
+        [
+          16,
+          10226
+        ],
+        [
+          15,
+          8027
+        ],
+        [
+          20,
+          7934
+        ],
+        [
+          21,
+          5148
+        ],
+        [
+          14,
+          4651
+        ],
+        [
+          22,
+          3078
+        ],
+        [
+          13,
+          2597
+        ],
+        [
+          26,
+          2418
+        ],
+        [
+          28,
+          2296
+        ]
+      ],
+      "prefix_distinct": 16,
+      "common_prefixes": [
+        [
+          "5944931390d3",
+          6759
+        ],
+        [
+          "6bc47558cf2c",
+          6737
+        ],
+        [
+          "698e89dde3c5",
+          6705
+        ],
+        [
+          "7f89675daad9",
+          6698
+        ],
+        [
+          "a4a167ec85c5",
+          6669
+        ],
+        [
+          "04f370df2620",
+          6636
+        ],
+        [
+          "81b2fea36806",
+          6632
+        ],
+        [
+          "f9ccada33f35",
+          6632
+        ],
+        [
+          "5af9c26cfae4",
+          6628
+        ],
+        [
+          "8c1a20d72db2",
+          6626
+        ],
+        [
+          "3c485ad79efb",
+          6610
+        ],
+        [
+          "d18156e1e247",
+          6583
+        ],
+        [
+          "c6270a101911",
+          6579
+        ],
+        [
+          "f6792195de10",
+          6575
+        ],
+        [
+          "df9f1e2dec3b",
+          6563
+        ],
+        [
+          "1ace11d8f32a",
+          6516
+        ]
+      ]
+    },
+    "nonnegative beyond linked range": {
+      "count": 796200,
+      "payload_bytes": 134760734,
+      "payload_size": {
+        "min": 19,
+        "p10": 81,
+        "median": 93,
+        "p90": 286,
+        "max": 89296
+      },
+      "marker_range": [
+        7,
+        126
+      ],
+      "common_markers": [
+        [
+          40,
+          89167
+        ],
+        [
+          41,
+          87187
+        ],
+        [
+          39,
+          77764
+        ],
+        [
+          42,
+          76938
+        ],
+        [
+          38,
+          63710
+        ],
+        [
+          43,
+          57939
+        ],
+        [
+          37,
+          50192
+        ],
+        [
+          44,
+          39110
+        ],
+        [
+          36,
+          39068
+        ],
+        [
+          35,
+          26972
+        ],
+        [
+          45,
+          23785
+        ],
+        [
+          34,
+          17435
+        ]
+      ],
+      "prefix_distinct": 16,
+      "common_prefixes": [
+        [
+          "698e89dde3c5",
+          50205
+        ],
+        [
+          "04f370df2620",
+          50047
+        ],
+        [
+          "6bc47558cf2c",
+          50009
+        ],
+        [
+          "a4a167ec85c5",
+          49999
+        ],
+        [
+          "f9ccada33f35",
+          49874
+        ],
+        [
+          "c6270a101911",
+          49825
+        ],
+        [
+          "1ace11d8f32a",
+          49815
+        ],
+        [
+          "df9f1e2dec3b",
+          49768
+        ],
+        [
+          "5af9c26cfae4",
+          49698
+        ],
+        [
+          "f6792195de10",
+          49674
+        ],
+        [
+          "8c1a20d72db2",
+          49673
+        ],
+        [
+          "3c485ad79efb",
+          49570
+        ],
+        [
+          "5944931390d3",
+          49560
+        ],
+        [
+          "d18156e1e247",
+          49503
+        ],
+        [
+          "81b2fea36806",
+          49492
+        ],
+        [
+          "7f89675daad9",
+          49488
+        ]
+      ]
+    },
+    "supplemental": {
+      "count": 266542,
+      "payload_bytes": 10599035,
+      "payload_size": {
+        "min": 20,
+        "p10": 30,
+        "median": 35,
+        "p90": 57,
+        "max": 95
+      },
+      "marker_range": [
+        -106,
+        -9
+      ],
+      "common_markers": [
+        [
+          -17,
+          26362
+        ],
+        [
+          -18,
+          26235
+        ],
+        [
+          -19,
+          23285
+        ],
+        [
+          -16,
+          20966
+        ],
+        [
+          -20,
+          17243
+        ],
+        [
+          -15,
+          16041
+        ],
+        [
+          -21,
+          11539
+        ],
+        [
+          -14,
+          9147
+        ],
+        [
+          -22,
+          6866
+        ],
+        [
+          -13,
+          4988
+        ],
+        [
+          -23,
+          3775
+        ],
+        [
+          -36,
+          3238
+        ]
+      ],
+      "prefix_distinct": 16,
+      "common_prefixes": [
+        [
+          "1ace11d8f32a",
+          16808
+        ],
+        [
+          "81b2fea36806",
+          16807
+        ],
+        [
+          "df9f1e2dec3b",
+          16793
+        ],
+        [
+          "7f89675daad9",
+          16734
+        ],
+        [
+          "d18156e1e247",
+          16727
+        ],
+        [
+          "f6792195de10",
+          16727
+        ],
+        [
+          "5944931390d3",
+          16717
+        ],
+        [
+          "5af9c26cfae4",
+          16702
+        ],
+        [
+          "c6270a101911",
+          16665
+        ],
+        [
+          "a4a167ec85c5",
+          16658
+        ],
+        [
+          "698e89dde3c5",
+          16627
+        ],
+        [
+          "8c1a20d72db2",
+          16548
+        ],
+        [
+          "6bc47558cf2c",
+          16547
+        ],
+        [
+          "3c485ad79efb",
+          16543
+        ],
+        [
+          "f9ccada33f35",
+          16478
+        ],
+        [
+          "04f370df2620",
+          16461
+        ]
+      ]
+    }
+  },
+  "ranges_of_100000_ordinals": {
+    "0": {
+      "unreferenced within linked range": 149,
+      "zero": 3,
+      "referenced primary": 99848
+    },
+    "1": {
+      "referenced primary": 6300,
+      "zero": 2,
+      "unreferenced within linked range": 4,
+      "nonnegative beyond linked range": 93694
+    },
+    "2": {
+      "nonnegative beyond linked range": 100000
+    },
+    "3": {
+      "nonnegative beyond linked range": 100000
+    },
+    "4": {
+      "nonnegative beyond linked range": 100000
+    },
+    "5": {
+      "nonnegative beyond linked range": 100000
+    },
+    "6": {
+      "nonnegative beyond linked range": 15396,
+      "zero": 39843,
+      "supplemental": 44761
+    },
+    "7": {
+      "supplemental": 53004,
+      "zero": 46996
+    },
+    "8": {
+      "supplemental": 28881,
+      "zero": 25451,
+      "nonnegative beyond linked range": 45668
+    },
+    "9": {
+      "nonnegative beyond linked range": 100000
+    },
+    "10": {
+      "nonnegative beyond linked range": 18666,
+      "zero": 40668,
+      "supplemental": 40666
+    },
+    "11": {
+      "supplemental": 50000,
+      "zero": 50000
+    },
+    "12": {
+      "supplemental": 49230,
+      "zero": 49232,
+      "nonnegative beyond linked range": 1538
+    },
+    "13": {
+      "nonnegative beyond linked range": 100000
+    },
+    "14": {
+      "nonnegative beyond linked range": 21238,
+      "zero": 2
+    }
+  },
+  "supplemental_fanout": {
+    "min": 1,
+    "p10": 1,
+    "median": 2,
+    "p90": 4,
+    "max": 44
+  },
+  "samples": {
+    "libro": [
+      {
+        "ordinal": 50662,
+        "offset": 447437121,
+        "size": 3239,
+        "marker": 26,
+        "supplemental_references": 33,
+        "observed_query_buckets": [
+          [
+            "libro",
+            65
+          ],
+          [
+            "libro",
+            83
+          ]
+        ]
+      },
+      {
+        "ordinal": 50663,
+        "offset": 447440360,
+        "size": 1546,
+        "marker": 44,
+        "supplemental_references": 1,
+        "observed_query_buckets": [
+          [
+            "libro",
+            65
+          ],
+          [
+            "libro",
+            74
+          ]
+        ]
+      },
+      {
+        "ordinal": 50664,
+        "offset": 447441906,
+        "size": 464,
+        "marker": 18,
+        "supplemental_references": 2,
+        "observed_query_buckets": [
+          [
+            "libro",
+            65
+          ]
+        ]
+      }
+    ],
+    "casa": [
+      {
+        "ordinal": 15690,
+        "offset": 431893828,
+        "size": 3665,
+        "marker": 25,
+        "supplemental_references": 26,
+        "observed_query_buckets": [
+          [
+            "casa",
+            65
+          ]
+        ]
+      },
+      {
+        "ordinal": 15691,
+        "offset": 431897493,
+        "size": 1990,
+        "marker": 43,
+        "supplemental_references": 1,
+        "observed_query_buckets": [
+          [
+            "casa",
+            65
+          ],
+          [
+            "casa",
+            74
+          ]
+        ]
+      }
+    ],
+    "stracciare": [
+      {
+        "ordinal": 90934,
+        "offset": 465184577,
+        "size": 1002,
+        "marker": 18,
+        "supplemental_references": 4,
+        "observed_query_buckets": [
+          [
+            "stracciare",
+            65
+          ],
+          [
+            "stracciare",
+            79
+          ]
+        ]
+      }
+    ],
+    "zampillare": [
+      {
+        "ordinal": 101992,
+        "offset": 470247094,
+        "size": 540,
+        "marker": 18,
+        "supplemental_references": 2,
+        "observed_query_buckets": [
+          [
+            "zampillare",
+            65
+          ],
+          [
+            "zampillare",
+            79
+          ]
+        ]
+      }
+    ]
+  }
+}

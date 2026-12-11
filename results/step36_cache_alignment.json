@@ -1,0 +1,1774 @@
+{
+  "step": 36,
+  "decision": "C",
+  "outcome": "Recorded offsets confirm a 512-byte round-down pattern, but ordinary alignment/cache implementation is not established.",
+  "sha256_before": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "sha256_after": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "regressions": {
+    "command": "python -B -m unittest discover -s tests -v",
+    "passed": 6,
+    "return_code": 0,
+    "log": "step36_regression.log"
+  },
+  "dat_structure": {
+    "index_descriptor_offset": 110,
+    "index_descriptor": {
+      "start": 298749824,
+      "end": 304434784,
+      "tag": 1,
+      "raw_hex": "11ce8f8012254e600001"
+    },
+    "content_descriptor_offset": 20,
+    "content_descriptor": {
+      "start": 425089977,
+      "end": 624977402,
+      "tag": 1,
+      "raw_hex": "19565bb9254065fa0001"
+    },
+    "index_entry_width": 4,
+    "index_byte_order": "big-endian uint32",
+    "index_count": 1421240,
+    "index_convention": "zero-based ordinal; verified against actual table entries and frame starts",
+    "index_table_base": 298749824,
+    "relative_offset_base": 425089977,
+    "index_alignment": "table base is 512-aligned; entries are 4 bytes, ordinal*4"
+  },
+  "saved_read_windows": {
+    "source": "results/step27_runtime_stacks.json",
+    "per_capture": {
+      "casa": [
+        {
+          "read_number": 1,
+          "pml_event_index": 1703,
+          "offset": 421681664,
+          "length": 524288,
+          "end_exclusive": 422205952,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 2560,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "read_number": 2,
+          "pml_event_index": 1704,
+          "offset": 302992896,
+          "length": 524288,
+          "end_exclusive": 303517184,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 3584,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 3,
+          "pml_event_index": 1705,
+          "offset": 545105920,
+          "length": 2048,
+          "end_exclusive": 545107968,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 2048,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "read_number": 4,
+          "pml_event_index": 1706,
+          "offset": 298812416,
+          "length": 524288,
+          "end_exclusive": 299336704,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 1024,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 5,
+          "pml_event_index": 1707,
+          "offset": 431893504,
+          "length": 32768,
+          "end_exclusive": 431926272,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 3072,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "libro": [
+        {
+          "read_number": 1,
+          "pml_event_index": 1040,
+          "offset": 422459904,
+          "length": 524288,
+          "end_exclusive": 422984192,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 2560,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "read_number": 2,
+          "pml_event_index": 1041,
+          "offset": 303381504,
+          "length": 524288,
+          "end_exclusive": 303905792,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 3072,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 3,
+          "pml_event_index": 1042,
+          "offset": 547838464,
+          "length": 2048,
+          "end_exclusive": 547840512,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 2560,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "read_number": 4,
+          "pml_event_index": 1043,
+          "offset": 298952192,
+          "length": 524288,
+          "end_exclusive": 299476480,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 1536,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 5,
+          "pml_event_index": 1044,
+          "offset": 447436800,
+          "length": 32768,
+          "end_exclusive": 447469568,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 2048,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "zampillare": [
+        {
+          "read_number": 1,
+          "pml_event_index": 10978,
+          "offset": 423643136,
+          "length": 524288,
+          "end_exclusive": 424167424,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 2048,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "read_number": 2,
+          "pml_event_index": 10979,
+          "offset": 303937536,
+          "length": 497248,
+          "end_exclusive": 304434784,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 2048,
+          "length_mod_512": 96,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 3,
+          "pml_event_index": 10980,
+          "offset": 551715328,
+          "length": 2048,
+          "end_exclusive": 551717376,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 512,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "read_number": 4,
+          "pml_event_index": 10981,
+          "offset": 299157504,
+          "length": 524288,
+          "end_exclusive": 299681792,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 0,
+          "offset_mod_4096": 2048,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "read_number": 5,
+          "pml_event_index": 10982,
+          "offset": 470246912,
+          "length": 32768,
+          "end_exclusive": 470279680,
+          "offset_mod_512": 0,
+          "offset_mod_1024": 512,
+          "offset_mod_4096": 1536,
+          "length_mod_512": 0,
+          "sections": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "total_read_offsets": 15,
+    "all_offsets_divisible_by_512": true,
+    "offset_gcd_bytes": 512,
+    "divisibility_counts": {
+      "512": 15,
+      "1024": 8,
+      "2048": 5,
+      "4096": 0,
+      "32768": 0,
+      "524288": 0
+    },
+    "all_three_final_reads_are_32768": true
+  },
+  "fourth_read_predictions": {
+    "casa:15690": {
+      "ordinal": 15690,
+      "entry_offset": 298812584,
+      "actual_fourth_read_offset": 298812416,
+      "round_down_predictions": {
+        "512": 298812416,
+        "1024": 298812416,
+        "2048": 298811392,
+        "4096": 298811392
+      },
+      "matches_512": true
+    },
+    "libro:50662": {
+      "ordinal": 50662,
+      "entry_offset": 298952472,
+      "actual_fourth_read_offset": 298952192,
+      "round_down_predictions": {
+        "512": 298952192,
+        "1024": 298951680,
+        "2048": 298950656,
+        "4096": 298950656
+      },
+      "matches_512": true
+    },
+    "libro:50663": {
+      "ordinal": 50663,
+      "entry_offset": 298952476,
+      "actual_fourth_read_offset": 298952192,
+      "round_down_predictions": {
+        "512": 298952192,
+        "1024": 298951680,
+        "2048": 298950656,
+        "4096": 298950656
+      },
+      "matches_512": true
+    },
+    "libro:50664": {
+      "ordinal": 50664,
+      "entry_offset": 298952480,
+      "actual_fourth_read_offset": 298952192,
+      "round_down_predictions": {
+        "512": 298952192,
+        "1024": 298951680,
+        "2048": 298950656,
+        "4096": 298950656
+      },
+      "matches_512": true
+    },
+    "zampillare:101992": {
+      "ordinal": 101992,
+      "entry_offset": 299157792,
+      "actual_fourth_read_offset": 299157504,
+      "round_down_predictions": {
+        "512": 299157504,
+        "1024": 299157504,
+        "2048": 299157504,
+        "4096": 299155456
+      },
+      "matches_512": true
+    }
+  },
+  "article_frame_correlations": {
+    "casa": [
+      {
+        "ordinal_zero_based": 15690,
+        "table_entry_offset": 298812584,
+        "table_entry_raw_be": "0067d18b",
+        "relative_content_offset_u32be": 6803851,
+        "content_base": 425089977,
+        "absolute_frame_offset": 431893828,
+        "absolute_frame_end_exclusive": 431897493,
+        "frame_header_bytes": "00000e510019",
+        "stored_frame_size_u32be": 3665,
+        "marker_i16be": 25,
+        "payload_start": 431893834,
+        "payload_bytes": 3659,
+        "article_read_start": 431893504,
+        "article_read_length": 32768,
+        "frame_displacement": 324,
+        "header_displacement": [
+          324,
+          330
+        ],
+        "payload_displacement": [
+          330,
+          3989
+        ],
+        "round_down_512_matches_article_read_start": true,
+        "article_read_moduli": {
+          "512": 0,
+          "1024": 0,
+          "2048": 1024,
+          "4096": 3072
+        },
+        "round_down_predictions": {
+          "512": 431893504,
+          "1024": 431893504,
+          "2048": 431892480,
+          "4096": 431890432
+        }
+      }
+    ],
+    "libro": [
+      {
+        "ordinal_zero_based": 50662,
+        "table_entry_offset": 298952472,
+        "table_entry_raw_be": "0154fd88",
+        "relative_content_offset_u32be": 22347144,
+        "content_base": 425089977,
+        "absolute_frame_offset": 447437121,
+        "absolute_frame_end_exclusive": 447440360,
+        "frame_header_bytes": "00000ca7001a",
+        "stored_frame_size_u32be": 3239,
+        "marker_i16be": 26,
+        "payload_start": 447437127,
+        "payload_bytes": 3233,
+        "article_read_start": 447436800,
+        "article_read_length": 32768,
+        "frame_displacement": 321,
+        "header_displacement": [
+          321,
+          327
+        ],
+        "payload_displacement": [
+          327,
+          3560
+        ],
+        "round_down_512_matches_article_read_start": true,
+        "article_read_moduli": {
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 2048
+        },
+        "round_down_predictions": {
+          "512": 447436800,
+          "1024": 447436800,
+          "2048": 447436800,
+          "4096": 447434752
+        }
+      },
+      {
+        "ordinal_zero_based": 50663,
+        "table_entry_offset": 298952476,
+        "table_entry_raw_be": "01550a2f",
+        "relative_content_offset_u32be": 22350383,
+        "content_base": 425089977,
+        "absolute_frame_offset": 447440360,
+        "absolute_frame_end_exclusive": 447441906,
+        "frame_header_bytes": "0000060a002c",
+        "stored_frame_size_u32be": 1546,
+        "marker_i16be": 44,
+        "payload_start": 447440366,
+        "payload_bytes": 1540,
+        "article_read_start": 447436800,
+        "article_read_length": 32768,
+        "frame_displacement": 3560,
+        "header_displacement": [
+          3560,
+          3566
+        ],
+        "payload_displacement": [
+          3566,
+          5106
+        ],
+        "round_down_512_matches_article_read_start": false,
+        "article_read_moduli": {
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 2048
+        },
+        "round_down_predictions": {
+          "512": 447439872,
+          "1024": 447439872,
+          "2048": 447438848,
+          "4096": 447438848
+        }
+      },
+      {
+        "ordinal_zero_based": 50664,
+        "table_entry_offset": 298952480,
+        "table_entry_raw_be": "01551039",
+        "relative_content_offset_u32be": 22351929,
+        "content_base": 425089977,
+        "absolute_frame_offset": 447441906,
+        "absolute_frame_end_exclusive": 447442370,
+        "frame_header_bytes": "000001d00012",
+        "stored_frame_size_u32be": 464,
+        "marker_i16be": 18,
+        "payload_start": 447441912,
+        "payload_bytes": 458,
+        "article_read_start": 447436800,
+        "article_read_length": 32768,
+        "frame_displacement": 5106,
+        "header_displacement": [
+          5106,
+          5112
+        ],
+        "payload_displacement": [
+          5112,
+          5570
+        ],
+        "round_down_512_matches_article_read_start": false,
+        "article_read_moduli": {
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 2048
+        },
+        "round_down_predictions": {
+          "512": 447441408,
+          "1024": 447440896,
+          "2048": 447440896,
+          "4096": 447438848
+        }
+      }
+    ],
+    "zampillare": [
+      {
+        "ordinal_zero_based": 101992,
+        "table_entry_offset": 299157792,
+        "table_entry_raw_be": "02b10afd",
+        "relative_content_offset_u32be": 45157117,
+        "content_base": 425089977,
+        "absolute_frame_offset": 470247094,
+        "absolute_frame_end_exclusive": 470247634,
+        "frame_header_bytes": "0000021c0012",
+        "stored_frame_size_u32be": 540,
+        "marker_i16be": 18,
+        "payload_start": 470247100,
+        "payload_bytes": 534,
+        "article_read_start": 470246912,
+        "article_read_length": 32768,
+        "frame_displacement": 182,
+        "header_displacement": [
+          182,
+          188
+        ],
+        "payload_displacement": [
+          188,
+          722
+        ],
+        "round_down_512_matches_article_read_start": true,
+        "article_read_moduli": {
+          "512": 0,
+          "1024": 512,
+          "2048": 1536,
+          "4096": 1536
+        },
+        "round_down_predictions": {
+          "512": 470246912,
+          "1024": 470246400,
+          "2048": 470245376,
+          "4096": 470245376
+        }
+      }
+    ]
+  },
+  "shortened_zampillare_second_read": {
+    "offset": 303937536,
+    "length": 497248,
+    "end_exclusive": 304434784,
+    "content_index_section_end": 304434784,
+    "ends_at_index_section_boundary": true,
+    "length_mod_512": 96
+  },
+  "alternative_alignment_tests": {
+    "tested_widths": [
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "largest_common_power_of_two_divisor": 512,
+    "interpretation": "512 is the largest tested power-of-two divisor shared by all captured read starts. Larger 1024/2048/4096 alignments fail for some reads. The observations do not distinguish application rounding from an already-aligned request or lower I/O/cache-layer policy.",
+    "rounding_direction": "round down; round up does not match the captured article starts"
+  },
+  "ghidra": {
+    "export": "step36_ghidra.json",
+    "log": "step36_ghidra.log",
+    "image_base": "00400000",
+    "scope": "existing instruction/function listing in ordinary .text only; no auto-analysis or binary execution",
+    "existing_instructions_scanned": 298,
+    "defined_functions_with_instructions": 3,
+    "existing_listing_candidate_rankings": [
+      {
+        "entry": "00470f5e",
+        "body": "[[00470f5e, 00471001] [0047108a, 00471140] [00471155, 00471198] [004711aa, 004711dd]]",
+        "signature": "undefined FUN_00470f5e(void)",
+        "instruction_count": 165,
+        "score": 4,
+        "features": [
+          "scale_by_4",
+          "shift_by_2"
+        ],
+        "matching_instructions": [
+          "00470f8b MOV EAX,dword ptr [ECX*0x4 + 0x4dfde0] bytes=8b048de0fd4d00",
+          "00470f92 LEA EDI,[ECX*0x4 + 0x4dfde0] bytes=8d3c8de0fd4d00",
+          "00470f99 SHL ESI,0x2 bytes=c1e602"
+        ],
+        "existing_body_disassembly": [
+          "00470f5e PUSH EBP bytes=55",
+          "00470f5f MOV EBP,ESP bytes=8bec",
+          "00470f61 SUB ESP,0xc bytes=83ec0c",
+          "00470f64 AND dword ptr [EBP + -0x8],0x0 bytes=8365f800",
+          "00470f68 CMP dword ptr [EBP + 0x10],0x0 bytes=837d1000",
+          "00470f6c PUSH EBX bytes=53",
+          "00470f6d MOV EBX,dword ptr [EBP + 0xc] bytes=8b5d0c",
+          "00470f70 PUSH ESI bytes=56",
+          "00470f71 PUSH EDI bytes=57",
+          "00470f72 MOV EDX,EBX bytes=8bd3",
+          "00470f74 JZ 0x004711d7 bytes=0f845d020000",
+          "00470f7a MOV EAX,dword ptr [EBP + 0x8] bytes=8b4508",
+          "00470f7d MOV ECX,EAX bytes=8bc8",
+          "00470f7f AND EAX,dword ptr [0x00d90750] bytes=23055007d900",
+          "00470f85 SAR ECX,0x5 bytes=c1f905",
+          "00470f88 LEA ESI,[EAX + EAX*0x8] bytes=8d34c0",
+          "00470f8b MOV EAX,dword ptr [ECX*0x4 + 0x4dfde0] bytes=8b048de0fd4d00",
+          "00470f92 LEA EDI,[ECX*0x4 + 0x4dfde0] bytes=8d3c8de0fd4d00",
+          "00470f99 SHL ESI,0x2 bytes=c1e602",
+          "00470f9c ADD EAX,ESI bytes=03c6",
+          "00470f9e MOV CL,byte ptr [EAX + 0x4] bytes=8a4804",
+          "00470fa1 TEST CL,0x2 bytes=f6c102",
+          "00470fa4 JNZ 0x004711d7 bytes=0f852d020000",
+          "00470faa TEST CL,0x48 bytes=f6c148",
+          "00470fad JZ 0x00470fcc bytes=741d",
+          "00470faf MOV AL,byte ptr [EAX + 0x5] bytes=8a4005",
+          "00470fb2 CMP AL,0xa bytes=3c0a",
+          "00470fb4 JZ 0x00470fcc bytes=7416",
+          "00470fb6 DEC dword ptr [EBP + 0x10] bytes=ff4d10",
+          "00470fb9 MOV byte ptr [EBX],AL bytes=8803",
+          "00470fbb MOV EAX,dword ptr [EDI] bytes=8b07",
+          "00470fbd LEA EDX,[EBX + 0x1] bytes=8d5301",
+          "00470fc0 MOV dword ptr [EBP + -0x8],0x1 bytes=c745f801000000",
+          "00470fc7 MOV byte ptr [ESI + EAX*0x1 + 0x5],0xa bytes=c64406050a",
+          "00470fcc LEA EAX,[EBP + -0xc] bytes=8d45f4",
+          "00470fcf PUSH 0x0 bytes=6a00",
+          "00470fd1 PUSH EAX bytes=50",
+          "00470fd2 MOV EAX,dword ptr [EDI] bytes=8b07",
+          "00470fd4 PUSH dword ptr [EBP + 0x10] bytes=ff7510",
+          "00470fd7 PUSH EDX bytes=52",
+          "00470fd8 PUSH dword ptr [ESI + EAX*0x1] bytes=ff3406",
+          "00470fdb PUSH 0x4036a6 bytes=68a6364000",
+          "00470fe0 PUSHFD bytes=9c",
+          "00470fe1 LEA EAX,[0x1119ff47] bytes=8d0547ff1911",
+          "00470fe7 XOR EAX,0x114a49d7 bytes=35d7494a11",
+          "00470fec POPFD bytes=9d",
+          "00470fed CALL EAX bytes=ffd0",
+          "00470fef TEST EAX,EAX bytes=85c0",
+          "00470ff1 JNZ 0x0047108a bytes=0f8593000000",
+          "00470ff7 PUSH 0x47100e bytes=680e104700",
+          "00470ffc JMP dword ptr [0x0049626c] bytes=ff256c624900",
+          "0047108a MOV EAX,dword ptr [EDI] bytes=8b07",
+          "0047108c MOV EDX,dword ptr [EBP + -0xc] bytes=8b55f4",
+          "0047108f ADD dword ptr [EBP + -0x8],EDX bytes=0155f8",
+          "00471092 LEA ECX,[ESI + EAX*0x1 + 0x4] bytes=8d4c0604",
+          "00471096 MOV AL,byte ptr [ESI + EAX*0x1 + 0x4] bytes=8a440604",
+          "0047109a TEST AL,0x80 bytes=a880",
+          "0047109c JZ 0x004711d2 bytes=0f8430010000",
+          "004710a2 TEST EDX,EDX bytes=85d2",
+          "004710a4 JZ 0x004710af bytes=7409",
+          "004710a6 CMP byte ptr [EBX],0xa bytes=803b0a",
+          "004710a9 JNZ 0x004710af bytes=7504",
+          "004710ab OR AL,0x4 bytes=0c04",
+          "004710ad JMP 0x004710b1 bytes=eb02",
+          "004710af AND AL,0xfb bytes=24fb",
+          "004710b1 MOV byte ptr [ECX],AL bytes=8801",
+          "004710b3 MOV EAX,dword ptr [EBP + 0xc] bytes=8b450c",
+          "004710b6 MOV ECX,dword ptr [EBP + -0x8] bytes=8b4df8",
+          "004710b9 MOV dword ptr [EBP + 0x10],EAX bytes=894510",
+          "004710bc ADD ECX,EAX bytes=03c8",
+          "004710be CMP EAX,ECX bytes=3bc1",
+          "004710c0 MOV dword ptr [EBP + -0x8],ECX bytes=894df8",
+          "004710c3 JNC 0x004711cc bytes=0f8303010000",
+          "004710c9 MOV EAX,dword ptr [EBP + 0x10] bytes=8b4510",
+          "004710cc MOV AL,byte ptr [EAX] bytes=8a00",
+          "004710ce CMP AL,0x1a bytes=3c1a",
+          "004710d0 JZ 0x004711bc bytes=0f84e6000000",
+          "004710d6 CMP AL,0xd bytes=3c0d",
+          "004710d8 JZ 0x004710e5 bytes=740b",
+          "004710da MOV byte ptr [EBX],AL bytes=8803",
+          "004710dc INC EBX bytes=43",
+          "004710dd INC dword ptr [EBP + 0x10] bytes=ff4510",
+          "004710e0 JMP 0x004711ae bytes=e9c9000000",
+          "004710e5 DEC ECX bytes=49",
+          "004710e6 CMP dword ptr [EBP + 0x10],ECX bytes=394d10",
+          "004710e9 JNC 0x00471109 bytes=731e",
+          "004710eb MOV EAX,dword ptr [EBP + 0x10] bytes=8b4510",
+          "004710ee INC EAX bytes=40",
+          "004710ef CMP byte ptr [EAX],0xa bytes=80380a",
+          "004710f2 JNZ 0x004710fd bytes=7509",
+          "004710f4 ADD dword ptr [EBP + 0x10],0x2 bytes=83451002",
+          "004710f8 JMP 0x00471182 bytes=e985000000",
+          "004710fd MOV byte ptr [EBX],0xd bytes=c6030d",
+          "00471100 INC EBX bytes=43",
+          "00471101 MOV dword ptr [EBP + 0x10],EAX bytes=894510",
+          "00471104 JMP 0x004711ae bytes=e9a5000000",
+          "00471109 LEA EAX,[EBP + -0xc] bytes=8d45f4",
+          "0047110c PUSH 0x0 bytes=6a00",
+          "0047110e PUSH EAX bytes=50",
+          "0047110f INC dword ptr [EBP + 0x10] bytes=ff4510",
+          "00471112 LEA EAX,[EBP + -0x1] bytes=8d45ff",
+          "00471115 PUSH 0x1 bytes=6a01",
+          "00471117 PUSH EAX bytes=50",
+          "00471118 MOV EAX,dword ptr [EDI] bytes=8b07",
+          "0047111a PUSH dword ptr [ESI + EAX*0x1] bytes=ff3406",
+          "0047111d PUSH 0x4036b6 bytes=68b6364000",
+          "00471122 MOV EAX,0xa0afbadd bytes=b8ddbaafa0",
+          "00471127 PUSHFD bytes=9c",
+          "00471128 NOP bytes=90",
+          "00471129 NOP bytes=90",
+          "0047112a XOR EAX,0xa0fc0c4d bytes=354d0cfca0",
+          "0047112f POPFD bytes=9d",
+          "00471130 CALL EAX bytes=ffd0",
+          "00471132 TEST EAX,EAX bytes=85c0",
+          "00471134 JNZ 0x00471155 bytes=751f",
+          "00471136 PUSH 0x471151 bytes=6851114700",
+          "0047113b JMP dword ptr [0x0049626c] bytes=ff256c624900",
+          "00471155 CMP dword ptr [EBP + -0xc],0x0 bytes=837df400",
+          "00471159 JZ 0x004711aa bytes=744f",
+          "0047115b MOV EAX,dword ptr [EDI] bytes=8b07",
+          "0047115d TEST byte ptr [ESI + EAX*0x1 + 0x4],0x48 bytes=f644060448",
+          "00471162 JZ 0x00471177 bytes=7413",
+          "00471164 MOV AL,byte ptr [EBP + -0x1] bytes=8a45ff",
+          "00471167 CMP AL,0xa bytes=3c0a",
+          "00471169 JZ 0x00471182 bytes=7417",
+          "0047116b MOV byte ptr [EBX],0xd bytes=c6030d",
+          "0047116e MOV ECX,dword ptr [EDI] bytes=8b0f",
+          "00471170 INC EBX bytes=43",
+          "00471171 MOV byte ptr [ESI + ECX*0x1 + 0x5],AL bytes=88440e05",
+          "00471175 JMP 0x004711ae bytes=eb37",
+          "00471177 CMP EBX,dword ptr [EBP + 0xc] bytes=3b5d0c",
+          "0047117a JNZ 0x00471187 bytes=750b",
+          "0047117c CMP byte ptr [EBP + -0x1],0xa bytes=807dff0a",
+          "00471180 JNZ 0x00471187 bytes=7505",
+          "00471182 MOV byte ptr [EBX],0xa bytes=c6030a",
+          "00471185 JMP 0x004711ad bytes=eb26",
+          "00471187 PUSH 0x1 bytes=6a01",
+          "00471189 PUSH -0x1 bytes=6aff",
+          "0047118b PUSH dword ptr [EBP + 0x8] bytes=ff7508",
+          "0047118e PUSH 0x4711a1 bytes=68a1114700",
+          "00471193 PUSH 0x47683c bytes=683c684700",
+          "00471198 RET bytes=c3",
+          "004711aa MOV byte ptr [EBX],0xd bytes=c6030d",
+          "004711ad INC EBX bytes=43",
+          "004711ae MOV ECX,dword ptr [EBP + -0x8] bytes=8b4df8",
+          "004711b1 CMP dword ptr [EBP + 0x10],ECX bytes=394d10",
+          "004711b4 JC 0x004710c9 bytes=0f820fffffff",
+          "004711ba JMP 0x004711cc bytes=eb10",
+          "004711bc MOV EAX,dword ptr [EDI] bytes=8b07",
+          "004711be LEA ESI,[ESI + EAX*0x1 + 0x4] bytes=8d740604",
+          "004711c2 MOV AL,byte ptr [ESI] bytes=8a06",
+          "004711c4 TEST AL,0x40 bytes=a840",
+          "004711c6 JNZ 0x004711cc bytes=7504",
+          "004711c8 OR AL,0x2 bytes=0c02",
+          "004711ca MOV byte ptr [ESI],AL bytes=8806",
+          "004711cc SUB EBX,dword ptr [EBP + 0xc] bytes=2b5d0c",
+          "004711cf MOV dword ptr [EBP + -0x8],EBX bytes=895df8",
+          "004711d2 MOV EAX,dword ptr [EBP + -0x8] bytes=8b45f8",
+          "004711d5 JMP 0x004711d9 bytes=eb02",
+          "004711d7 XOR EAX,EAX bytes=33c0",
+          "004711d9 POP EDI bytes=5f",
+          "004711da POP ESI bytes=5e",
+          "004711db POP EBX bytes=5b",
+          "004711dc LEAVE bytes=c9",
+          "004711dd RET bytes=c3"
+        ],
+        "direct_callers_in_existing_listing": [],
+        "direct_callees_in_existing_listing": [],
+        "decompiler_message": "",
+        "inferred_signature": "int FUN_00470f5e(uint param_1,char *param_2,char *param_3);",
+        "pseudocode": "\r\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\r\n\r\nint FUN_00470f5e(uint param_1,char *param_2,char *param_3)\r\n\r\n{\r\n  int *piVar1;\r\n  byte *pbVar2;\r\n  char cVar3;\r\n  byte bVar4;\r\n  int iVar5;\r\n  char *pcVar6;\r\n  int iVar7;\r\n  int iStack_10;\r\n  char *pcStack_c;\r\n  char cStack_5;\r\n  \r\n  pcStack_c = (char *)0x0;\r\n  if (param_3 != (char *)0x0) {\r\n    piVar1 = (int *)(((int)param_1 >> 5) * 4 + 0x4dfde0);\r\n    iVar7 = (param_1 & _DAT_00d90750) * 0x24;\r\n    iVar5 = *(int *)(((int)param_1 >> 5) * 4 + 0x4dfde0) + iVar7;\r\n    bVar4 = *(byte *)(iVar5 + 4);\r\n    if ((bVar4 & 2) == 0) {\r\n      pcVar6 = param_2;\r\n      if (((bVar4 & 0x48) != 0) && (cVar3 = *(char *)(iVar5 + 5), cVar3 != '\\n')) {\r\n        param_3 = (char *)((int)param_3 + -1);\r\n        *param_2 = cVar3;\r\n        pcVar6 = param_2 + 1;\r\n        pcStack_c = (char *)0x1;\r\n        *(undefined1 *)(iVar7 + 5 + *piVar1) = 10;\r\n      }\r\n      iVar5 = (*(code *)0x53b690)(&UNK_004036a6,*(undefined4 *)(iVar7 + *piVar1),pcVar6,param_3,\r\n                                  &iStack_10,0);\r\n      if (iVar5 == 0) {\r\n                    /* WARNING: Could not recover jumptable at 0x00470ffc. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n        iVar5 = GetLastError();\r\n        return iVar5;\r\n      }\r\n      pcStack_c = (char *)((int)pcStack_c + iStack_10);\r\n      bVar4 = *(byte *)(iVar7 + 4 + *piVar1);\r\n      if ((bVar4 & 0x80) != 0) {\r\n        if ((iStack_10 == 0) || (*param_2 != '\\n')) {\r\n          bVar4 = bVar4 & 0xfb;\r\n        }\r\n        else {\r\n          bVar4 = bVar4 | 4;\r\n        }\r\n        *(byte *)(iVar7 + 4 + *piVar1) = bVar4;\r\n        param_3 = param_2;\r\n        pcStack_c = param_2 + (int)pcStack_c;\r\n        pcVar6 = param_2;\r\n        if (param_2 < pcStack_c) {\r\n          do {\r\n            cVar3 = *param_3;\r\n            if (cVar3 == '\\x1a') {\r\n              pbVar2 = (byte *)(iVar7 + 4 + *piVar1);\r\n              bVar4 = *pbVar2;\r\n              if ((bVar4 & 0x40) == 0) {\r\n                *pbVar2 = bVar4 | 2;\r\n              }\r\n              break;\r\n            }\r\n            if (cVar3 == '\\r') {\r\n              if (param_3 < pcStack_c + -1) {\r\n                if (param_3[1] == '\\n') {\r\n                  param_3 = param_3 + 2;\r\n                  goto LAB_00471182;\r\n                }\r\n                *pcVar6 = '\\r';\r\n                param_3 = param_3 + 1;\r\n              }\r\n              else {\r\n                param_3 = param_3 + 1;\r\n                iVar5 = (*(code *)0x53b690)(&UNK_004036b6,*(undefined4 *)(iVar7 + *piVar1),&cStack_5\r\n                                            ,1,&iStack_10,0);\r\n                if (iVar5 == 0) {\r\n                    /* WARNING: Could not recover jumptable at 0x0047113b. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n                  iVar5 = GetLastError();\r\n                  return iVar5;\r\n                }\r\n                if (iStack_10 == 0) {\r\n                  *pcVar6 = '\\r';\r\n                }\r\n                else {\r\n                  if ((*(byte *)(iVar7 + 4 + *piVar1) & 0x48) == 0) {\r\n                    if ((pcVar6 != param_2) || (cStack_5 != '\\n')) {\r\n                      return *piVar1;\r\n                    }\r\n                  }\r\n                  else if (cStack_5 != '\\n') {\r\n                    *pcVar6 = '\\r';\r\n                    *(char *)(iVar7 + 5 + *piVar1) = cStack_5;\r\n                    goto LAB_004711ae;\r\n                  }\r\nLAB_00471182:\r\n                  *pcVar6 = '\\n';\r\n                }\r\n              }\r\n            }\r\n            else {\r\n              *pcVar6 = cVar3;\r\n              param_3 = param_3 + 1;\r\n            }\r\nLAB_004711ae:\r\n            pcVar6 = pcVar6 + 1;\r\n          } while (param_3 < pcStack_c);\r\n        }\r\n        pcStack_c = (char *)((int)pcVar6 - (int)param_2);\r\n      }\r\n      return (int)pcStack_c;\r\n    }\r\n  }\r\n  return 0;\r\n}\r\n\r\n",
+        "rank": 1
+      },
+      {
+        "entry": "00457d40",
+        "body": "[[00457d40, 00457d96] [00458110, 00458119]]",
+        "signature": "undefined FUN_00457d40(void)",
+        "instruction_count": 32,
+        "score": 2,
+        "features": [
+          "scale_by_4"
+        ],
+        "matching_instructions": [
+          "00457d90 JMP dword ptr [ECX*0x4 + 0x458138] bytes=ff248d38814500"
+        ],
+        "existing_body_disassembly": [
+          "00457d40 PUSH EBX bytes=53",
+          "00457d41 PUSH EBP bytes=55",
+          "00457d42 PUSH ESI bytes=56",
+          "00457d43 MOV ESI,dword ptr [ESP + 0x10] bytes=8b742410",
+          "00457d47 TEST ESI,ESI bytes=85f6",
+          "00457d49 PUSH EDI bytes=57",
+          "00457d4a JZ 0x00458110 bytes=0f84c0030000",
+          "00457d50 MOV EAX,dword ptr [ESI + 0x1c] bytes=8b461c",
+          "00457d53 TEST EAX,EAX bytes=85c0",
+          "00457d55 JZ 0x00458110 bytes=0f84b5030000",
+          "00457d5b CMP dword ptr [ESI],0x0 bytes=833e00",
+          "00457d5e JZ 0x00458110 bytes=0f84ac030000",
+          "00457d64 MOV EDX,dword ptr [ESP + 0x18] bytes=8b542418",
+          "00457d68 XOR EBX,EBX bytes=33db",
+          "00457d6a CMP EDX,0x4 bytes=83fa04",
+          "00457d6d MOV EDI,0xfffffffb bytes=bffbffffff",
+          "00457d72 SETNZ BL bytes=0f95c3",
+          "00457d75 DEC EBX bytes=4b",
+          "00457d76 MOV EBP,0x5 bytes=bd05000000",
+          "00457d7b AND EBX,0xfffffffb bytes=83e3fb",
+          "00457d7e MOV dword ptr [ESP + 0x18],EBX bytes=895c2418",
+          "00457d82 MOV EAX,dword ptr [ESI + 0x1c] bytes=8b461c",
+          "00457d85 MOV ECX,dword ptr [EAX] bytes=8b08",
+          "00457d87 CMP ECX,0xd bytes=83f90d",
+          "00457d8a JA 0x00458110 bytes=0f8780030000",
+          "00457d90 JMP dword ptr [ECX*0x4 + 0x458138] bytes=ff248d38814500",
+          "00458110 POP EDI bytes=5f",
+          "00458111 POP ESI bytes=5e",
+          "00458112 POP EBP bytes=5d",
+          "00458113 MOV EAX,0xfffffffe bytes=b8feffffff",
+          "00458118 POP EBX bytes=5b",
+          "00458119 RET bytes=c3"
+        ],
+        "direct_callers_in_existing_listing": [
+          "0044d0e0"
+        ],
+        "direct_callees_in_existing_listing": [],
+        "decompiler_message": "",
+        "inferred_signature": "uint FUN_00457d40(int *param_1,int param_2);",
+        "pseudocode": "\r\nuint FUN_00457d40(int *param_1,int param_2)\r\n\r\n{\r\n  byte bVar1;\r\n  undefined4 *puVar2;\r\n  undefined4 uVar3;\r\n  uint uVar4;\r\n  uint uVar5;\r\n  \r\n  if (((param_1 == (int *)0x0) || (param_1[7] == 0)) || (*param_1 == 0)) {\r\nLAB_00458110:\r\n    return 0xfffffffe;\r\n  }\r\n  uVar5 = (param_2 != 4) - 1 & 0xfffffffb;\r\n  uVar4 = 0xfffffffb;\r\n  do {\r\n    puVar2 = (undefined4 *)param_1[7];\r\n    switch(*puVar2) {\r\n    case 0:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      puVar2[1] = (uint)*(byte *)*param_1;\r\n      puVar2 = (undefined4 *)param_1[7];\r\n      uVar3 = puVar2[1];\r\n      *param_1 = *param_1 + 1;\r\n      if (((byte)uVar3 & 0xf) != 8) {\r\n        *puVar2 = 0xd;\r\n        param_1[6] = 0x4c221c;\r\n        *(undefined4 *)(param_1[7] + 4) = 5;\r\n        uVar4 = uVar5;\r\n        break;\r\n      }\r\n      if ((uint)puVar2[4] < ((uint)puVar2[1] >> 4) + 8) {\r\n        *puVar2 = 0xd;\r\n        param_1[6] = 0x4c2208;\r\n        *(undefined4 *)(param_1[7] + 4) = 5;\r\n        uVar4 = uVar5;\r\n        break;\r\n      }\r\n      *puVar2 = 1;\r\n      uVar4 = uVar5;\r\n    case 1:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      puVar2 = (undefined4 *)param_1[7];\r\n      param_1[2] = param_1[2] + 1;\r\n      bVar1 = *(byte *)*param_1;\r\n      *param_1 = (int)((byte *)*param_1 + 1);\r\n      if ((puVar2[1] * 0x100 + (uint)bVar1) % 0x1f == 0) {\r\n        if ((bVar1 & 0x20) != 0) {\r\n          *(undefined4 *)param_1[7] = 2;\r\n          uVar4 = uVar5;\r\n          goto code_r0x00458000;\r\n        }\r\n        *puVar2 = 7;\r\n        uVar4 = uVar5;\r\n      }\r\n      else {\r\n        *puVar2 = 0xd;\r\n        param_1[6] = 0x4c21f0;\r\n        *(undefined4 *)(param_1[7] + 4) = 5;\r\n        uVar4 = uVar5;\r\n      }\r\n      break;\r\n    case 2:\r\ncode_r0x00458000:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] = param_1[2] + 1;\r\n      param_1[1] = param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) = (uint)*(byte *)*param_1 << 0x18;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 3;\r\n      uVar4 = uVar5;\r\ncode_r0x00458038:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x10000;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 4;\r\n      uVar4 = uVar5;\r\ncode_r0x00458075:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x100;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 5;\r\n      uVar4 = uVar5;\r\ncode_r0x004580ae:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1;\r\n      *param_1 = *param_1 + 1;\r\n      param_1[0xc] = ((undefined4 *)param_1[7])[2];\r\n      *(undefined4 *)param_1[7] = 6;\r\n      return 2;\r\n    case 3:\r\n      goto code_r0x00458038;\r\n    case 4:\r\n      goto code_r0x00458075;\r\n    case 5:\r\n      goto code_r0x004580ae;\r\n    case 6:\r\n      *(undefined4 *)param_1[7] = 0xd;\r\n      param_1[6] = 0x4c21c8;\r\n      *(undefined4 *)(param_1[7] + 4) = 0;\r\n      return 0xfffffffe;\r\n    case 7:\r\n      uVar4 = func_0x0045a4b0(puVar2[5],param_1,uVar4);\r\n      if (uVar4 == 0xfffffffd) {\r\n        *(undefined4 *)param_1[7] = 0xd;\r\n        *(undefined4 *)(param_1[7] + 4) = 0;\r\n        uVar4 = 0xfffffffd;\r\n      }\r\n      else {\r\n        if (uVar4 == 0) {\r\n          uVar4 = uVar5;\r\n        }\r\n        if (uVar4 != 1) {\r\n          return uVar4;\r\n        }\r\n        func_0x0045a390(*(undefined4 *)(param_1[7] + 0x14),param_1,param_1[7] + 4);\r\n        puVar2 = (undefined4 *)param_1[7];\r\n        if (puVar2[3] == 0) {\r\n          *puVar2 = 8;\r\n          uVar4 = uVar5;\r\n          goto code_r0x00457ef2;\r\n        }\r\n        *puVar2 = 0xc;\r\n        uVar4 = uVar5;\r\n      }\r\n      break;\r\n    case 8:\r\ncode_r0x00457ef2:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) = (uint)*(byte *)*param_1 << 0x18;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 9;\r\n      uVar4 = uVar5;\r\ncode_r0x00457f27:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] = param_1[2] + 1;\r\n      param_1[1] = param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x10000;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 10;\r\n      uVar4 = uVar5;\r\ncode_r0x00457f61:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[2] = param_1[2] + 1;\r\n      param_1[1] = param_1[1] + -1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1 * 0x100;\r\n      *param_1 = *param_1 + 1;\r\n      *(undefined4 *)param_1[7] = 0xb;\r\n      uVar4 = uVar5;\r\ncode_r0x00457f9b:\r\n      if (param_1[1] == 0) {\r\n        return uVar4;\r\n      }\r\n      param_1[1] = param_1[1] + -1;\r\n      param_1[2] = param_1[2] + 1;\r\n      *(uint *)(param_1[7] + 8) = *(int *)(param_1[7] + 8) + (uint)*(byte *)*param_1;\r\n      *param_1 = *param_1 + 1;\r\n      puVar2 = (undefined4 *)param_1[7];\r\n      if (puVar2[1] == puVar2[2]) {\r\n        *(undefined4 *)param_1[7] = 0xc;\r\ncode_r0x00458123:\r\n        return 1;\r\n      }\r\n      *puVar2 = 0xd;\r\n      param_1[6] = 0x4c21d8;\r\n      *(undefined4 *)(param_1[7] + 4) = 5;\r\n      uVar4 = uVar5;\r\n      break;\r\n    case 9:\r\n      goto code_r0x00457f27;\r\n    case 10:\r\n      goto code_r0x00457f61;\r\n    case 0xb:\r\n      goto code_r0x00457f9b;\r\n    case 0xc:\r\n      goto code_r0x00458123;\r\n    case 0xd:\r\n      return 0xfffffffd;\r\n    default:\r\n      goto LAB_00458110;\r\n    }\r\n  } while( true );\r\n}\r\n\r\n",
+        "rank": 2
+      }
+    ],
+    "raw_pattern_candidates": [
+      {
+        "address": "00446cda",
+        "pattern": "AND r/m32,0x1ff immediate form",
+        "raw_bytes": "81e2ff010000",
+        "existing_function_entry": null,
+        "nearby_frame_prologue_signatures": [],
+        "bounded_disassembly": [
+          "00446cda AND EDX,0x1ff bytes=81e2ff010000",
+          "00446ce0 ADD EAX,EDX bytes=03c2",
+          "00446ce2 SAR EAX,0x9 bytes=c1f809",
+          "00446ce5 PUSH EAX bytes=50",
+          "00446ce6 PUSH ESI bytes=56",
+          "00446ce7 CALL 0x00447490 bytes=e8a4070000",
+          "00446cec ADD ESP,0x8 bytes=83c408",
+          "00446cef MOV EAX,dword ptr [ESI + 0x28] bytes=8b4628",
+          "00446cf2 TEST EAX,EAX bytes=85c0",
+          "00446cf4 JNZ 0x00446d05 bytes=750f",
+          "00446cf6 MOV EDX,dword ptr [ESI + 0x20] bytes=8b5620",
+          "00446cf9 MOV ECX,dword ptr [ESI + 0x48] bytes=8b4e48",
+          "00446cfc SUB EDX,ECX bytes=2bd1",
+          "00446cfe ADD EDX,EDI bytes=03d7",
+          "00446d00 MOV dword ptr [ESI + 0x8],EDX bytes=895608",
+          "00446d03 JMP 0x00446d18 bytes=eb13"
+        ],
+        "classification": "Signed-division bias after CDQ, not a byte-offset low-bit extraction. The CDQ-supplied EDX is 0 or -1 before AND 0x1ff."
+      },
+      {
+        "address": "0044c6a7",
+        "pattern": "AND r/m32,0x1ff immediate form",
+        "raw_bytes": "81e2ff010000",
+        "existing_function_entry": null,
+        "nearby_frame_prologue_signatures": [],
+        "bounded_disassembly": [
+          "0044c6a7 AND EDX,0x1ff bytes=81e2ff010000",
+          "0044c6ad ADD EAX,EDX bytes=03c2",
+          "0044c6af MOV ECX,EAX bytes=8bc8",
+          "0044c6b1 SAR ECX,0x9 bytes=c1f909",
+          "0044c6b4 TEST ECX,ECX bytes=85c9",
+          "0044c6b6 JG 0x0044c6bd bytes=7f05",
+          "0044c6b8 MOV ECX,0x1 bytes=b901000000",
+          "0044c6bd LEA EDX,[ECX + ECX*0x4] bytes=8d1489",
+          "0044c6c0 MOV EAX,0x66666667 bytes=b867666666",
+          "0044c6c5 IMUL EDX bytes=f7ea",
+          "0044c6c7 SAR EDX,0x2 bytes=c1fa02",
+          "0044c6ca MOV EAX,EDX bytes=8bc2",
+          "0044c6cc SHR EAX,0x1f bytes=c1e81f",
+          "0044c6cf ADD EDX,EAX bytes=03d0",
+          "0044c6d1 DEC dword ptr [0x00dfc93e] bytes=ff0d3ec9df00",
+          "0044c6d7 JZ 0x0044ce66 bytes=0f8489070000"
+        ],
+        "classification": "Signed-division bias after CDQ, not a byte-offset low-bit extraction. The CDQ-supplied EDX is 0 or -1 before AND 0x1ff."
+      }
+    ],
+    "raw_pattern_hit_counts_by_encoding": {
+      "AND r/m32,0x1ff immediate form": 2,
+      "shift-by-2 C1 /4": 105,
+      "shift-by-2 C1 /5": 45,
+      "shift-by-2 C1 /7": 48,
+      "shift-by-9 C1 /4": 7,
+      "shift-by-9 C1 /5": 1,
+      "shift-by-9 C1 /7": 2
+    },
+    "literal_size_immediate_candidates": {
+      "0x200": [
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00405757",
+          "raw_bytes": "848100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "004114a6",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00411905",
+          "raw_bytes": "be00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00414b7e",
+          "raw_bytes": "be00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0041d80b",
+          "raw_bytes": "ba00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0041d83b",
+          "raw_bytes": "ba00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00421ef9",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0042229e",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "004224dd",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00426de6",
+          "raw_bytes": "848100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0042add0",
+          "raw_bytes": "9c8100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00432fee",
+          "raw_bytes": "8c8100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0043f642",
+          "raw_bytes": "948100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0043ff6f",
+          "raw_bytes": "be00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0044189c",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00447e6e",
+          "raw_bytes": "848100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00447e90",
+          "raw_bytes": "848100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0044ca6c",
+          "raw_bytes": "848100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "004522f0",
+          "raw_bytes": "948100020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0045582a",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00457ff9",
+          "raw_bytes": "00c700020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0045cbcc",
+          "raw_bytes": "ba00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0045d050",
+          "raw_bytes": "04c700020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "004697f2",
+          "raw_bytes": "b900020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047a7f9",
+          "raw_bytes": "ba00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047a803",
+          "raw_bytes": "ba00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047ad85",
+          "raw_bytes": "b800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047da5e",
+          "raw_bytes": "bb00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047e6e8",
+          "raw_bytes": "3d00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0047ed7a",
+          "raw_bytes": "b800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00480968",
+          "raw_bytes": "b800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0048843a",
+          "raw_bytes": "b800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00488722",
+          "raw_bytes": "bf00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0048878a",
+          "raw_bytes": "3d00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0048987d",
+          "raw_bytes": "6800020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "0048a626",
+          "raw_bytes": "3d00020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "004907f4",
+          "raw_bytes": "b900020000"
+        },
+        {
+          "constant": "0x200",
+          "candidate_instruction_address": "00493a05",
+          "raw_bytes": "b900020000"
+        }
+      ],
+      "0x800": [
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004069e6",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00406a15",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00406a30",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00406a4c",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00406a6e",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00412576",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004125a5",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004125c0",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004125dc",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004125fe",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0042a99e",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0042aabd",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00441a7a",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00457eeb",
+          "raw_bytes": "ffc700080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0045d560",
+          "raw_bytes": "10c700080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00465d83",
+          "raw_bytes": "0500080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00465d9e",
+          "raw_bytes": "0500080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0047a7f4",
+          "raw_bytes": "bf00080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0047a808",
+          "raw_bytes": "bf00080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0047e6aa",
+          "raw_bytes": "3d00080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00483e8a",
+          "raw_bytes": "f1c700080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "00488474",
+          "raw_bytes": "bf00080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0048aa8d",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0048aab7",
+          "raw_bytes": "6800080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "0049122f",
+          "raw_bytes": "08c700080000"
+        },
+        {
+          "constant": "0x800",
+          "candidate_instruction_address": "004939fe",
+          "raw_bytes": "b900080000"
+        }
+      ],
+      "0x8000": [
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "00405281",
+          "raw_bytes": "b900800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0040b891",
+          "raw_bytes": "be00800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0041ada7",
+          "raw_bytes": "2500800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0043917c",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0043922f",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0043aab9",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0043aae9",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "00456747",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "00464c02",
+          "raw_bytes": "2500800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0047b30d",
+          "raw_bytes": "bb00800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0047bbb3",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0047bd7e",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0047bdaf",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0047ed81",
+          "raw_bytes": "2500800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "00481b71",
+          "raw_bytes": "2500800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "00481e29",
+          "raw_bytes": "2500800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "004884e4",
+          "raw_bytes": "b800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0048cdca",
+          "raw_bytes": "f7c700800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "0049108b",
+          "raw_bytes": "6800800000"
+        },
+        {
+          "constant": "0x8000",
+          "candidate_instruction_address": "004918e4",
+          "raw_bytes": "bb00800000"
+        }
+      ],
+      "0x80000": [
+        {
+          "constant": "0x80000",
+          "candidate_instruction_address": "004661ae",
+          "raw_bytes": "0500000800",
+          "bounded_forward_disassembly_from_candidate": [
+            "004661ae ADD EAX,0x80000 bytes=0500000800",
+            "004661b3 AND EDX,0x3ff bytes=81e2ff030000",
+            "004661b9 SAR EAX,0x14 bytes=c1f814",
+            "004661bc MOV DL,byte ptr [EDX + EBP*0x1] bytes=8a142a",
+            "004661bf AND EAX,0x3ff bytes=25ff030000",
+            "004661c4 MOV byte ptr [EDI],DL bytes=8817",
+            "004661c6 MOV AL,byte ptr [EAX + EBP*0x1] bytes=8a0428",
+            "004661c9 MOV EDX,dword ptr [ESP + 0x58] bytes=8b542458",
+            "004661cd MOV byte ptr [EDI + 0x1],AL bytes=884701",
+            "004661d0 MOV EAX,dword ptr [ESP + 0x5c] bytes=8b44245c",
+            "004661d4 ADD ECX,0x20 bytes=83c120",
+            "004661d7 ADD EDX,0x4 bytes=83c204",
+            "004661da DEC EAX bytes=48",
+            "004661db MOV dword ptr [ESP + 0x58],EDX bytes=89542458",
+            "004661df MOV dword ptr [ESP + 0x5c],EAX bytes=8944245c",
+            "004661e3 JNZ 0x0046610a bytes=0f8521ffffff",
+            "004661e9 POP EDI bytes=5f",
+            "004661ea POP ESI bytes=5e",
+            "004661eb POP EBP bytes=5d",
+            "004661ec POP EBX bytes=5b",
+            "004661ed ADD ESP,0x44 bytes=83c444"
+          ]
+        },
+        {
+          "constant": "0x80000",
+          "candidate_instruction_address": "0047f24c",
+          "raw_bytes": "a900000800",
+          "bounded_forward_disassembly_from_candidate": [
+            "0047f24c TEST EAX,0x80000 bytes=a900000800",
+            "0047f251 JZ 0x0047f259 bytes=7406",
+            "0047f253 MOV EAX,0x7 bytes=b807000000",
+            "0047f258 RET bytes=c3"
+          ]
+        },
+        {
+          "constant": "0x80000",
+          "candidate_instruction_address": "00492761",
+          "raw_bytes": "6800000800",
+          "bounded_forward_disassembly_from_candidate": [
+            "00492761 PUSH 0x80000 bytes=6800000800",
+            "00492766 PUSH 0x0 bytes=6a00",
+            "00492768 PUSH EAX bytes=50",
+            "00492769 PUSH 0x49277c bytes=687c274900",
+            "0049276e PUSH 0x41a870 bytes=6870a84100",
+            "00492773 RET bytes=c3"
+          ]
+        },
+        {
+          "constant": "0x80000",
+          "candidate_instruction_address": "00492782",
+          "raw_bytes": "6800000800",
+          "bounded_forward_disassembly_from_candidate": [
+            "00492782 PUSH 0x80000 bytes=6800000800",
+            "00492787 PUSH EAX bytes=50",
+            "00492788 PUSH 0x49279a bytes=689a274900",
+            "0049278d JMP 0x0041a870 bytes=e9de80f8ff"
+          ]
+        }
+      ]
+    },
+    "focused_candidate_windows": [
+      {
+        "start": "00413fd0",
+        "end_inclusive": "00414020",
+        "listing": [
+          "00413fd0 MOV EAX,dword ptr [EDI + 0x4c] bytes=8b474c",
+          "00413fd3 MOV dword ptr [ESI + 0x4c],EAX bytes=89464c",
+          "00413fd6 MOV EAX,dword ptr [ESI + 0x34] bytes=8b4634",
+          "00413fd9 NEG EAX bytes=f7d8",
+          "00413fdb MOV dword ptr [ESI + 0x44],EAX bytes=894644",
+          "00413fde SHL EAX,0x9 bytes=c1e009",
+          "00413fe1 MOV dword ptr [ESI + 0x48],EAX bytes=894648",
+          "00413fe4 MOV EAX,dword ptr [ESI + 0x20] bytes=8b4620",
+          "00413fe7 MOV dword ptr [ESI + 0x8],EAX bytes=894608",
+          "00413fea MOV dword ptr [ESI],EAX bytes=8906",
+          "00413fec LEA ECX,[EAX + 0x1] bytes=8d4801",
+          "00413fef MOV dword ptr [ESI + 0x4],EAX bytes=894604",
+          "00413ff2 MOV dword ptr [ESI + 0xc],ECX bytes=894e0c",
+          "00413ff5 MOV EDX,dword ptr [EDI + 0x54] bytes=8b5754",
+          "00413ff8 MOV dword ptr [ESI + 0x54],EDX bytes=895654",
+          "00413ffb MOV dword ptr [ESI + 0x74],0x0 bytes=c7467400000000",
+          "00414002 MOV dword ptr [ESI + 0x5c],0xffffffff bytes=c7465cffffffff",
+          "00414009 MOV dword ptr [ESI + 0x64],0xffffffff bytes=c74664ffffffff"
+        ]
+      },
+      {
+        "start": "00446a30",
+        "end_inclusive": "00446a90",
+        "listing": [
+          "00446a30 INC ESI bytes=46",
+          "00446a31 SUB DH,BH bytes=28fe",
+          "00446a33 CMP BH,0xff bytes=80ffff",
+          "00446a36 JMP 0x00446b22 bytes=e9e7000000",
+          "00446a49 SHL EAX,0x9 bytes=c1e009",
+          "00446a4c MOV dword ptr [ESI + 0x48],EAX bytes=894648",
+          "00446a4f MOV EAX,dword ptr [ESI + 0x20] bytes=8b4620",
+          "00446a52 MOV dword ptr [ESI + 0x40],EDI bytes=897e40",
+          "00446a55 MOV dword ptr [ESI + 0x50],EDI bytes=897e50",
+          "00446a58 LEA EDX,[EAX + 0x1] bytes=8d5001",
+          "00446a5b MOV dword ptr [ESI + 0x4c],EDI bytes=897e4c",
+          "00446a5e MOV dword ptr [ESI + 0x8],EAX bytes=894608",
+          "00446a61 MOV dword ptr [ESI],EAX bytes=8906",
+          "00446a63 MOV dword ptr [ESI + 0xc],EDX bytes=89560c",
+          "00446a66 MOV dword ptr [ESI + 0x4],EAX bytes=894604",
+          "00446a69 MOVSX EDX,byte ptr [EBP] bytes=0fbe5500",
+          "00446a6d ADD EDX,-0x61 bytes=83c29f",
+          "00446a70 CMP EDX,0x16 bytes=83fa16",
+          "00446a73 JA 0x00446b1b bytes=0f87a2000000",
+          "00446a79 XOR EBX,EBX bytes=33db"
+        ]
+      },
+      {
+        "start": "00446c90",
+        "end_inclusive": "00446d20",
+        "listing": [
+          "00446c90 MOV ECX,dword ptr [ESI + 0x50] bytes=8b4e50",
+          "00446c93 MOV EAX,dword ptr [ESI + 0x54] bytes=8b4654",
+          "00446c96 ADD EDI,ECX bytes=03f9",
+          "00446c98 CMP EDI,EAX bytes=3bf8",
+          "00446c9a JLE 0x00446caa bytes=7e0e",
+          "00446c9c MOV EAX,dword ptr [ESI + 0x3c] bytes=8b463c",
+          "00446c9f TEST EAX,EAX bytes=85c0",
+          "00446ca1 JNZ 0x00446caa bytes=7507",
+          "00446ca3 MOV dword ptr [ESI + 0x28],0xffff80f6 bytes=c74628f680ffff",
+          "00446caa MOV EAX,dword ptr [ESI + 0x28] bytes=8b4628",
+          "00446cad TEST EAX,EAX bytes=85c0",
+          "00446caf JNZ 0x00446d18 bytes=7567",
+          "00446cb1 MOV EAX,dword ptr [ESI + 0x3c] bytes=8b463c",
+          "00446cb4 TEST EAX,EAX bytes=85c0",
+          "00446cb6 JZ 0x00446cc3 bytes=740b",
+          "00446cb8 MOV EAX,dword ptr [ESI + 0x8] bytes=8b4608",
+          "00446cbb MOV ECX,dword ptr [ESI] bytes=8b0e",
+          "00446cbd CMP EAX,ECX bytes=3bc1",
+          "00446cbf JBE 0x00446cc3 bytes=7602",
+          "00446cc1 MOV dword ptr [ESI],EAX bytes=8906",
+          "00446cc3 MOV EAX,dword ptr [ESI + 0x48] bytes=8b4648",
+          "00446cc6 CMP EDI,EAX bytes=3bf8",
+          "00446cc8 JL 0x00446cd7 bytes=7c0d",
+          "00446cca MOV ECX,dword ptr [ESI] bytes=8b0e",
+          "00446ccc MOV EDX,dword ptr [ESI + 0x20] bytes=8b5620",
+          "00446ccf SUB ECX,EDX bytes=2bca",
+          "00446cd1 ADD ECX,EAX bytes=03c8",
+          "00446cd3 CMP EDI,ECX bytes=3bf9",
+          "00446cd5 JL 0x00446cef bytes=7c18",
+          "00446cd7 MOV EAX,EDI bytes=8bc7",
+          "00446cd9 CDQ bytes=99",
+          "00446cda AND EDX,0x1ff bytes=81e2ff010000",
+          "00446ce0 ADD EAX,EDX bytes=03c2",
+          "00446ce2 SAR EAX,0x9 bytes=c1f809",
+          "00446ce5 PUSH EAX bytes=50",
+          "00446ce6 PUSH ESI bytes=56",
+          "00446ce7 CALL 0x00447490 bytes=e8a4070000",
+          "00446cec ADD ESP,0x8 bytes=83c408",
+          "00446cef MOV EAX,dword ptr [ESI + 0x28] bytes=8b4628",
+          "00446cf2 TEST EAX,EAX bytes=85c0",
+          "00446cf4 JNZ 0x00446d05 bytes=750f",
+          "00446cf6 MOV EDX,dword ptr [ESI + 0x20] bytes=8b5620",
+          "00446cf9 MOV ECX,dword ptr [ESI + 0x48] bytes=8b4e48",
+          "00446cfc SUB EDX,ECX bytes=2bd1",
+          "00446cfe ADD EDX,EDI bytes=03d7",
+          "00446d00 MOV dword ptr [ESI + 0x8],EDX bytes=895608",
+          "00446d03 JMP 0x00446d18 bytes=eb13"
+        ]
+      },
+      {
+        "start": "00456730",
+        "end_inclusive": "00456850",
+        "listing": [
+          "00456730 PUSH EAX bytes=50",
+          "00456731 PUSH 0x8302 bytes=6802830000",
+          "00456736 PUSH EDI bytes=57",
+          "00456737 CALL 0x004762ca bytes=e88efb0100",
+          "0045673c ADD ESP,0x10 bytes=83c410",
+          "0045673f MOV dword ptr [ESI + 0x10],EAX bytes=894610",
+          "00456742 JMP 0x00456777 bytes=eb33",
+          "00456802 SHL EAX,0x9 bytes=c1e009",
+          "00456805 PUSH EAX bytes=50",
+          "00456806 PUSH ECX bytes=51",
+          "00456807 CALL 0x004767d7 bytes=e8cbff0100",
+          "0045680c ADD ESP,0xc bytes=83c40c",
+          "0045680f CMP EAX,-0x1 bytes=83f8ff",
+          "00456812 JZ 0x00456859 bytes=7445",
+          "00456814 MOV EDX,dword ptr [ESP + 0x18] bytes=8b542418",
+          "00456818 MOV EAX,dword ptr [ESI + 0x10] bytes=8b4610",
+          "0045681b PUSH EBX bytes=53",
+          "0045681c MOV EBX,dword ptr [ESP + 0x20] bytes=8b5c2420",
+          "00456820 PUSH EBX bytes=53",
+          "00456821 PUSH EDX bytes=52",
+          "00456822 PUSH EAX bytes=50",
+          "00456823 CALL 0x00476599 bytes=e871fd0100",
+          "00456828 ADD ESP,0xc bytes=83c40c",
+          "0045682b MOV EDI,EAX bytes=8bf8",
+          "0045682d CMP EBX,EDI bytes=3bdf",
+          "0045682f POP EBX bytes=5b",
+          "00456830 JZ 0x00456870 bytes=743e",
+          "00456832 MOV EAX,dword ptr [ESI] bytes=8b06"
+        ]
+      },
+      {
+        "start": "00456747",
+        "end_inclusive": "004567a0",
+        "listing": [
+          "00456747 PUSH 0x8000 bytes=6800800000",
+          "0045674c PUSH EDI bytes=57",
+          "0045674d CALL 0x004762ca bytes=e878fb0100",
+          "00456752 ADD ESP,0x10 bytes=83c410",
+          "00456755 MOV dword ptr [ESI + 0x10],EAX bytes=894610",
+          "00456758 JMP 0x00456777 bytes=eb1d"
+        ]
+      },
+      {
+        "start": "00492740",
+        "end_inclusive": "004927a0",
+        "listing": [
+          "00492740 MOV EAX,dword ptr [EAX + 0x48] bytes=8b4048",
+          "00492743 TEST ECX,ECX bytes=85c9",
+          "00492745 MOV ECX,dword ptr [EAX] bytes=8b08",
+          "00492747 JZ 0x00492752 bytes=7409",
+          "00492749 OR ECX,dword ptr [0x00d90a2c] bytes=0b0d2c0ad900",
+          "0049274f MOV dword ptr [EAX],ECX bytes=8908",
+          "00492751 RET bytes=c3",
+          "00492761 PUSH 0x80000 bytes=6800000800",
+          "00492766 PUSH 0x0 bytes=6a00",
+          "00492768 PUSH EAX bytes=50",
+          "00492769 PUSH 0x49277c bytes=687c274900",
+          "0049276e PUSH 0x41a870 bytes=6870a84100",
+          "00492773 RET bytes=c3",
+          "00492782 PUSH 0x80000 bytes=6800000800",
+          "00492787 PUSH EAX bytes=50",
+          "00492788 PUSH 0x49279a bytes=689a274900",
+          "0049278d JMP 0x0041a870 bytes=e9de80f8ff"
+        ]
+      }
+    ],
+    "direct_call_helper_functions": [
+      {
+        "entry": "004767d7",
+        "body": "[[004767d7, 004767dc]]",
+        "signature": "undefined FUN_004767d7(void)",
+        "instruction_count": 1,
+        "score": 0,
+        "features": [],
+        "matching_instructions": [],
+        "existing_body_disassembly": [
+          "004767d7 JMP dword ptr [0x00d8bbb0] bytes=ff25b0bbd800"
+        ],
+        "direct_callers_in_existing_listing": [],
+        "direct_callees_in_existing_listing": [],
+        "decompiler_message": "",
+        "inferred_signature": "void FUN_004767d7(void);",
+        "pseudocode": "\r\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\r\n\r\nvoid FUN_004767d7(void)\r\n\r\n{\r\n                    /* WARNING: Could not recover jumptable at 0x004767d7. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n  (*_DAT_00d8bbb0)();\r\n  return;\r\n}\r\n\r\n",
+        "function_created_from_direct_call_target": true
+      },
+      {
+        "entry": "00476599",
+        "body": "[[00476599, 0047659e]]",
+        "signature": "undefined FUN_00476599(void)",
+        "instruction_count": 1,
+        "score": 0,
+        "features": [],
+        "matching_instructions": [],
+        "existing_body_disassembly": [
+          "00476599 JMP dword ptr [0x00d8fc38] bytes=ff2538fcd800"
+        ],
+        "direct_callers_in_existing_listing": [],
+        "direct_callees_in_existing_listing": [],
+        "decompiler_message": "",
+        "inferred_signature": "void FUN_00476599(void);",
+        "pseudocode": "\r\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\r\n\r\nvoid FUN_00476599(void)\r\n\r\n{\r\n                    /* WARNING: Could not recover jumptable at 0x00476599. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n  (*_DAT_00d8fc38)();\r\n  return;\r\n}\r\n\r\n",
+        "function_created_from_direct_call_target": true
+      }
+    ],
+    "address_validation": [
+      {
+        "requested": "00470F5E",
+        "resolved": "00470f5e",
+        "block": ".text",
+        "instruction": "PUSH EBP",
+        "bytes": "55",
+        "function_entry": "00470f5e",
+        "function_body": "[[00470f5e, 00471001] [0047108a, 00471140] [00471155, 00471198] [004711aa, 004711dd]]"
+      },
+      {
+        "requested": "00470FED",
+        "resolved": "00470fed",
+        "block": ".text",
+        "instruction": "CALL EAX",
+        "bytes": "ffd0",
+        "function_entry": "00470f5e",
+        "function_body": "[[00470f5e, 00471001] [0047108a, 00471140] [00471155, 00471198] [004711aa, 004711dd]]"
+      },
+      {
+        "requested": "00470FEF",
+        "resolved": "00470fef",
+        "block": ".text",
+        "instruction": "TEST EAX,EAX",
+        "bytes": "85c0",
+        "function_entry": "00470f5e",
+        "function_body": "[[00470f5e, 00471001] [0047108a, 00471140] [00471155, 00471198] [004711aa, 004711dd]]"
+      },
+      {
+        "requested": "0053B690",
+        "resolved": "0053b690",
+        "block": "ars"
+      },
+      {
+        "requested": "00447490",
+        "resolved": "00447490",
+        "block": ".text",
+        "instruction": "JMP dword ptr [0x00d8f264]",
+        "bytes": "ff2564f2d800"
+      },
+      {
+        "requested": "004767D7",
+        "resolved": "004767d7",
+        "block": ".text",
+        "instruction": "JMP dword ptr [0x00d8bbb0]",
+        "bytes": "ff25b0bbd800"
+      },
+      {
+        "requested": "00476599",
+        "resolved": "00476599",
+        "block": ".text",
+        "instruction": "JMP dword ptr [0x00d8fc38]",
+        "bytes": "ff2538fcd800"
+      },
+      {
+        "requested": "004DFDE0",
+        "resolved": "004dfde0",
+        "block": ".data"
+      },
+      {
+        "requested": "11CE8F80",
+        "resolved": "11ce8f80"
+      }
+    ],
+    "mask_fffffe00_raw_hits": 0,
+    "read_function_direct_callers_in_existing_listing": [],
+    "boundary_and_callgraph_limit": "The step30 Windows project has sparse pre-existing instruction coverage. Raw matches at 00446cda and 0044c6a7 have no containing function or nearby standard frame-prologue signature. The first reaches 00447490, an indirect JMP through 00D8F264; no target was followed."
+  },
+  "read_buffer_ownership": {
+    "00470f5e_parameters": [
+      "handle/descriptor",
+      "caller-provided destination pointer",
+      "requested byte count"
+    ],
+    "destination_owner": "caller, not allocated by 00470f5e",
+    "requested_length_supplier": "unknown; no direct ordinary caller recovered",
+    "file_position_management": "no article-specific file-position logic established",
+    "post_read_operation": "generic success/failure, byte-count and conditional text-mode conversion",
+    "persistent_cache_owner_or_capacity": "not established",
+    "text_mode": "conditional on handle flags; DAT-specific flag state is unverified",
+    "512KiB_index_and_32KiB_article_reads": "same saved runtime ReadFile stack, but no shared cache owner or selector proven"
+  },
+  "verified_relationships": [
+    "All 15 saved ReadFile offsets are divisible by 512.",
+    "For all three captures, the fourth read begins at floor((table_base + ordinal*4)/512)*512.",
+    "Each final 32768-byte read contains the cited article frame(s).",
+    "Each primary article frame begins at floor(frame_offset/512)*512 in its saved final read; subsequent libro frames are merely contained in that larger window.",
+    "The shortened zampillare 497248-byte second read ends exactly at the content-index section boundary."
+  ],
+  "ranked_executable_candidate_groups": [
+    {
+      "rank": 1,
+      "addresses": [
+        "00446C90-00446D03",
+        "00447490"
+      ],
+      "verified_behavior": "Checks the requested EDI value against ESI-relative fields; computes signed EDI/512 using CDQ, AND 0x1ff, ADD and SAR; passes the quotient and ESI to 00447490; on zero status, stores [ESI+20]-[ESI+48]+EDI at [ESI+8].",
+      "interpretation": "Strong buffer-backed sector-selection/subrange candidate.",
+      "limits": "No containing function, ordinary caller, buffer allocation or DAT handoff recovered; 00447490 is JMP [00D8F264]."
+    },
+    {
+      "rank": 2,
+      "addresses": [
+        "00446A49-00446A66",
+        "00413FD6-00414009"
+      ],
+      "verified_behavior": "Both sequences store EAX<<9 at [ESI+0x48] and initialize/copy ESI-relative pointer fields; 00413FDE follows NEG EAX.",
+      "interpretation": "Potential matching 512-unit object-state setup.",
+      "limits": "The code does not establish EAX provenance, object identity, field types, buffer capacity or article/DAT use."
+    },
+    {
+      "rank": 3,
+      "addresses": [
+        "00456747",
+        "00456802-00456823",
+        "004767D7",
+        "00476599"
+      ],
+      "verified_behavior": "A raw 0x8000 PUSH candidate lies near SHL EAX,9; the shifted value is passed to direct call target 004767D7, and another direct call targets 00476599.",
+      "interpretation": "Possible size/buffer helper path; semantics unresolved.",
+      "limits": "Both direct targets are single-instruction indirect JMP thunks (00D8BBB0 and 00D8FC38); their destinations were not followed."
+    },
+    {
+      "rank": 4,
+      "addresses": [
+        "0044C69A-0044C6D7"
+      ],
+      "verified_behavior": "Clamps EAX at 0x100000, then CDQ/AND 0x1ff/ADD/SAR performs signed division by 512 before reciprocal-multiply arithmetic.",
+      "interpretation": "Not evidence of an offset low-bit mask or DAT cache.",
+      "limits": "Containing function and data role unresolved."
+    },
+    {
+      "rank": 5,
+      "addresses": [
+        "004661AE",
+        "0047F24C",
+        "00492761",
+        "00492782"
+      ],
+      "verified_behavior": "Raw 0x80000 hits vary: 004661AE adds 0x80000 then shifts/masks for byte-table accesses; 0047F24C tests a bit; 00492761/782 feed a PUSH/RET or JMP transfer sequence.",
+      "interpretation": "Literal-size coincidences; not verified cache capacities.",
+      "limits": "These operations have no observed data-flow edge to the DAT read path."
+    }
+  ],
+  "not_established": [
+    "That 00470f5e or a particular application caller computes the alignment formula.",
+    "The owner, allocation, capacity, valid-byte count, refill policy or invalidation of a persistent cache.",
+    "That index-table reads and article reads share a user-mode cache implementation.",
+    "A caller that selects article frames or converts stored payload bytes.",
+    "A DAT/article connection to the streaming inflate reader."
+  ],
+  "recommended_next_experiment": "Obtain an authorized ordinary-code analysis project with full function boundaries or supported symbols, then trace the caller that supplies 00470f5e's destination and byte count. Validate the first buffer owner and read-position computation against the existing table/frame offsets; stop at the 00447490 indirect dispatch if it enters an inaccessible component."
+}

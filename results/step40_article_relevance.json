@@ -1,0 +1,21 @@
+{
+  "step": "40",
+  "zampillare": {
+    "stored_primary_slot7_record": 518205,
+    "stored_primary_article_ordinal": 101992,
+    "stored_primary_frame_offset": 470247094,
+    "stored_article_payload_length": 534,
+    "annotated_runtime_length": 1540,
+    "rendered_runtime_length": 1216,
+    "stored_payload_to_markup_relationship": "unverified"
+  },
+  "representation_classes": {
+    "stored_navigation_keys": "Slot 7 prefix/payload and trailer evidence",
+    "stored_lexical_record_bodies": "Verified under 16 Slot 7 mask families",
+    "annotated_markup_arguments": "Independent runtime CP1252 markup commands",
+    "article_payload_bytes": "534-byte frame payload remains unidentified",
+    "rendered_article_content": "1216-byte stripped runtime rendering"
+  },
+  "strongest_evidence_supported_next_experiment": "Obtain an authorized intermediate zampillare frame-to-markup trace or first-stage sample; identify the exact producer of the 1540-byte annotated buffer and hold out libro as an unrelated second article.",
+  "negative": "Matching the RA_ navigation argument does not establish a shared article-payload XOR mask."
+}

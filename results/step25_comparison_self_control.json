@@ -1,0 +1,1610 @@
+﻿{
+  "baseline": {
+    "source": "ZING2008.DAT",
+    "file_bytes": 625448038,
+    "prefix_hex": "000007d0000000006300",
+    "application": {
+      "machine_hex": "0x14c",
+      "format": "PE32",
+      "coff_timestamp_raw": 1178239245,
+      "linker_version_header": [
+        6,
+        0
+      ],
+      "characteristics": 271,
+      "entry_rva": 62405984,
+      "sections": [
+        {
+          "name": "UPX0",
+          "rva": 4096,
+          "virtual_size": 57085952,
+          "file_size": 0,
+          "file_offset": 1024,
+          "characteristics": 3758096512
+        },
+        {
+          "name": "UPX1",
+          "rva": 57090048,
+          "virtual_size": 5316608,
+          "file_size": 5316608,
+          "file_offset": 1024,
+          "characteristics": 3758096448
+        },
+        {
+          "name": ".rsrc",
+          "rva": 62406656,
+          "virtual_size": 8192,
+          "file_size": 6656,
+          "file_offset": 5317632,
+          "characteristics": 3221225536
+        }
+      ],
+      "visible_imports": {
+        "KERNEL32.DLL": [
+          "LoadLibraryA",
+          "GetProcAddress",
+          "VirtualProtect",
+          "ExitProcess"
+        ],
+        "ADVAPI32.dll": [
+          "RegOpenKeyA"
+        ],
+        "COMCTL32.dll": [
+          "ordinal:17"
+        ],
+        "comdlg32.dll": [
+          "PrintDlgA"
+        ],
+        "GDI32.dll": [
+          "PatBlt"
+        ],
+        "ole32.dll": [
+          "CoInitialize"
+        ],
+        "SHELL32.dll": [
+          "DragFinish"
+        ],
+        "USER32.dll": [
+          "GetDC"
+        ],
+        "WINMM.dll": [
+          "sndPlaySoundA"
+        ],
+        "WINSPOOL.DRV": [
+          "OpenPrinterA"
+        ]
+      },
+      "resource_leaf_counts_by_type_id": {
+        "1": 1,
+        "2": 45,
+        "3": 15,
+        "12": 1,
+        "14": 14,
+        "16": 1
+      },
+      "literal_signatures_ascii": {
+        "UPX!": 992,
+        "UPX0": 752,
+        "UPX1": 792,
+        "cdBook": -1,
+        "ZING2008": 3198848,
+        "I.Co.Ge.": -1,
+        "SecuROM": -1,
+        "inflate": 295409,
+        "deflate": -1,
+        "zlib": -1,
+        "bzip2": -1,
+        "LZMA": -1,
+        "LZ4": -1,
+        "XML": 2693673,
+        "ReadFile": -1,
+        "CreateFileA": -1,
+        "CreateFileW": -1
+      },
+      "visible_long_diagnostics": [
+        "8 Mark Adler W"
+      ],
+      "version_info": {
+        "FileVersion": "213jZ - 2007-05-04",
+        "ProductVersion": "213jZ - 2007-05-04",
+        "ProductName": "cdBook - I.Co.Ge. Informatica S.r.l. - TRENTO",
+        "CompanyName": "I.Co.Ge. Informatica S.r.l. - TRENTO"
+      }
+    },
+    "status": "descriptor profile traversed",
+    "sections": [
+      {
+        "bank": 0,
+        "slot": 1,
+        "start": 425089977,
+        "end": 624977402,
+        "bytes": 199887425,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 2,
+        "start": 344796749,
+        "end": 408897221,
+        "bytes": 64100472,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 3,
+        "start": 304434794,
+        "end": 344796739,
+        "bytes": 40361945,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 4,
+        "start": 250004368,
+        "end": 250004814,
+        "bytes": 446,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 5,
+        "start": 250000010,
+        "end": 250004358,
+        "bytes": 4348,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 6,
+        "start": 425085525,
+        "end": 425089967,
+        "bytes": 4442,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 7,
+        "start": 408897231,
+        "end": 425085515,
+        "bytes": 16188284,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 8,
+        "start": 20010,
+        "end": 250000000,
+        "bytes": 249979990,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 9,
+        "start": 250004824,
+        "end": 298710142,
+        "bytes": 48705318,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 10,
+        "start": 298749824,
+        "end": 304434784,
+        "bytes": 5684960,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 11,
+        "start": 298717814,
+        "end": 298749814,
+        "bytes": 32000,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 12,
+        "start": 298710152,
+        "end": 298710152,
+        "bytes": 0,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 13,
+        "start": 298710162,
+        "end": 298717804,
+        "bytes": 7642,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 81,
+        "start": 624977412,
+        "end": 625022988,
+        "bytes": 45576,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 45575,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 82,
+        "start": 625022998,
+        "end": 625042690,
+        "bytes": 19692,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 19691,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 83,
+        "start": 625042700,
+        "end": 625063596,
+        "bytes": 20896,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 20895,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 84,
+        "start": 625063606,
+        "end": 625084438,
+        "bytes": 20832,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 20830,
+        "trailing_alignment_bytes": 2
+      },
+      {
+        "bank": 0,
+        "slot": 85,
+        "start": 625084448,
+        "end": 625096676,
+        "bytes": 12228,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 12225,
+        "trailing_alignment_bytes": 3
+      },
+      {
+        "bank": 0,
+        "slot": 86,
+        "start": 625096686,
+        "end": 625146454,
+        "bytes": 49768,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 15,
+        "table_extent": 49768,
+        "trailing_alignment_bytes": 0
+      },
+      {
+        "bank": 1,
+        "slot": 0,
+        "start": 625426286,
+        "end": 625426516,
+        "bytes": 230,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 4,
+        "start": 625426526,
+        "end": 625428132,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 5,
+        "start": 625428142,
+        "end": 625429748,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 9,
+        "start": 625429758,
+        "end": 625431064,
+        "bytes": 1306,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 104,
+        "start": 625431074,
+        "end": 625432680,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 105,
+        "start": 625432690,
+        "end": 625434296,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 109,
+        "start": 625434306,
+        "end": 625435612,
+        "bytes": 1306,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 204,
+        "start": 625435622,
+        "end": 625437228,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 205,
+        "start": 625437238,
+        "end": 625438844,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 209,
+        "start": 625438854,
+        "end": 625445772,
+        "bytes": 6918,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 300,
+        "start": 625445782,
+        "end": 625445956,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 301,
+        "start": 625445966,
+        "end": 625446140,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 302,
+        "start": 625446150,
+        "end": 625446520,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 303,
+        "start": 625446530,
+        "end": 625446900,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 304,
+        "start": 625446910,
+        "end": 625447084,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 305,
+        "start": 625447094,
+        "end": 625447268,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 306,
+        "start": 625447278,
+        "end": 625447648,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 307,
+        "start": 625447658,
+        "end": 625448028,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 401,
+        "start": 625413632,
+        "end": 625425074,
+        "bytes": 11442,
+        "tag": 1,
+        "resource_format": "RIFF/WAVE"
+      },
+      {
+        "bank": 1,
+        "slot": 402,
+        "start": 625425084,
+        "end": 625426276,
+        "bytes": 1192,
+        "tag": 1,
+        "resource_format": "RIFF/WAVE"
+      },
+      {
+        "bank": 1,
+        "slot": 501,
+        "start": 625146464,
+        "end": 625177934,
+        "bytes": 31470,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Ric.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 502,
+        "start": 625177944,
+        "end": 625185811,
+        "bytes": 7867,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocAccessorio.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 503,
+        "start": 625185821,
+        "end": 625212759,
+        "bytes": 26938,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicSemplice.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 504,
+        "start": 625212769,
+        "end": 625283522,
+        "bytes": 70753,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicAvanzata.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 505,
+        "start": 625283532,
+        "end": 625312146,
+        "bytes": 28614,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicAnagrammi.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 506,
+        "start": 625312156,
+        "end": 625331042,
+        "bytes": 18886,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Trov.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 507,
+        "start": 625331052,
+        "end": 625348015,
+        "bytes": 16963,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocTrovato.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 508,
+        "start": 625348025,
+        "end": 625357427,
+        "bytes": 9402,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Nav.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 509,
+        "start": 625357437,
+        "end": 625366411,
+        "bytes": 8974,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocGiochi.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 510,
+        "start": 625366421,
+        "end": 625372933,
+        "bytes": 6512,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocGuida.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 511,
+        "start": 625372943,
+        "end": 625389255,
+        "bytes": 16312,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicImmediata.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 512,
+        "start": 625389265,
+        "end": 625413622,
+        "bytes": 24357,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicTommaseo.inf"
+      }
+    ],
+    "frames": {
+      "status": "structurally traversed",
+      "count": 1421240,
+      "header_classes": {
+        "nonnegative": 902501,
+        "zero word": 252197,
+        "supplemental": 266542
+      },
+      "sample": [
+        {
+          "ordinal": 0,
+          "offset": 425089977,
+          "length_field": 973,
+          "marker": 13
+        },
+        {
+          "ordinal": 1,
+          "offset": 425090950,
+          "length_field": 523,
+          "marker": 13
+        },
+        {
+          "ordinal": 2,
+          "offset": 425091473,
+          "length_field": 953,
+          "marker": 18
+        },
+        {
+          "ordinal": 3,
+          "offset": 425092426,
+          "length_field": 1752,
+          "marker": 31
+        },
+        {
+          "ordinal": 4,
+          "offset": 425094178,
+          "length_field": 1665,
+          "marker": 24
+        }
+      ],
+      "out_of_range_supplemental_ordinals": 0
+    },
+    "indexes": {
+      "status": "structurally traversed",
+      "sparse_count": 201,
+      "unique_sparse_trailers": 201,
+      "sparse_trailers_at_dense_starts": 201,
+      "dense_count": 728892,
+      "dense_body_size_counts": {
+        "13": 44798,
+        "11": 42033,
+        "12": 45165,
+        "10": 32282,
+        "8": 52370,
+        "9": 61395,
+        "6": 4386,
+        "7": 17688,
+        "5": 1659,
+        "4": 481,
+        "3": 100,
+        "16": 164062,
+        "14": 38007,
+        "17": 23710,
+        "15": 57963,
+        "21": 9636,
+        "19": 8483,
+        "18": 5428,
+        "20": 1671,
+        "26": 1487,
+        "22": 672,
+        "23": 12549,
+        "2": 44,
+        "25": 16077,
+        "24": 796,
+        "27": 17246,
+        "28": 2232,
+        "30": 2598,
+        "32": 2399,
+        "31": 13555,
+        "29": 16348,
+        "33": 10104,
+        "35": 6758,
+        "37": 4285,
+        "39": 2522,
+        "49": 131,
+        "47": 256,
+        "45": 458,
+        "55": 16,
+        "43": 824,
+        "51": 75,
+        "41": 1468,
+        "34": 1842,
+        "36": 1180,
+        "38": 687,
+        "42": 280,
+        "40": 438,
+        "52": 5,
+        "48": 20,
+        "44": 108,
+        "53": 31,
+        "46": 59,
+        "57": 11,
+        "59": 3,
+        "50": 8,
+        "61": 1,
+        "56": 2
+      },
+      "dense_trailers_checked_against_frame_count": 1421240,
+      "dense_trailers_outside_frame_range": 0
+    },
+    "lexical_index": {
+      "status": "structurally traversed",
+      "header_words_u32be": [
+        1234567890,
+        123456789,
+        256
+      ],
+      "sparse_key_counts_by_bucket": {
+        "64": 255,
+        "65": 255,
+        "66": 255,
+        "67": 9,
+        "68": 255,
+        "69": 58,
+        "70": 255,
+        "71": 255,
+        "72": 33,
+        "73": 65,
+        "74": 253,
+        "75": 253,
+        "76": 255,
+        "77": 255,
+        "78": 82,
+        "79": 255,
+        "80": 1,
+        "81": 1,
+        "82": 255,
+        "83": 250
+      },
+      "sparse_key_count": 3555
+    },
+    "resource_formats": {
+      "TrueType SFNT": 6,
+      "BMP": 18,
+      "RIFF/WAVE": 2,
+      "cdBook interface INF": 12
+    },
+    "generated_section": {
+      "status": "sampled match",
+      "windows": [
+        {
+          "offset": 20010,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 125005908,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 249991808,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        }
+      ],
+      "tested_rule": {
+        "lags": [
+          1,
+          18
+        ],
+        "modulus": 32768,
+        "zero_operand": 43
+      },
+      "seed_candidate": [
+        18146,
+        22778,
+        12483,
+        13487,
+        32564,
+        1812,
+        7349,
+        14249,
+        14278,
+        14830,
+        25319,
+        28003,
+        13464,
+        32136,
+        26457,
+        16861,
+        31146,
+        12831
+      ]
+    }
+  },
+  "candidate": {
+    "source": "ZING2008.DAT",
+    "file_bytes": 625448038,
+    "prefix_hex": "000007d0000000006300",
+    "application": {
+      "machine_hex": "0x14c",
+      "format": "PE32",
+      "coff_timestamp_raw": 1178239245,
+      "linker_version_header": [
+        6,
+        0
+      ],
+      "characteristics": 271,
+      "entry_rva": 62405984,
+      "sections": [
+        {
+          "name": "UPX0",
+          "rva": 4096,
+          "virtual_size": 57085952,
+          "file_size": 0,
+          "file_offset": 1024,
+          "characteristics": 3758096512
+        },
+        {
+          "name": "UPX1",
+          "rva": 57090048,
+          "virtual_size": 5316608,
+          "file_size": 5316608,
+          "file_offset": 1024,
+          "characteristics": 3758096448
+        },
+        {
+          "name": ".rsrc",
+          "rva": 62406656,
+          "virtual_size": 8192,
+          "file_size": 6656,
+          "file_offset": 5317632,
+          "characteristics": 3221225536
+        }
+      ],
+      "visible_imports": {
+        "KERNEL32.DLL": [
+          "LoadLibraryA",
+          "GetProcAddress",
+          "VirtualProtect",
+          "ExitProcess"
+        ],
+        "ADVAPI32.dll": [
+          "RegOpenKeyA"
+        ],
+        "COMCTL32.dll": [
+          "ordinal:17"
+        ],
+        "comdlg32.dll": [
+          "PrintDlgA"
+        ],
+        "GDI32.dll": [
+          "PatBlt"
+        ],
+        "ole32.dll": [
+          "CoInitialize"
+        ],
+        "SHELL32.dll": [
+          "DragFinish"
+        ],
+        "USER32.dll": [
+          "GetDC"
+        ],
+        "WINMM.dll": [
+          "sndPlaySoundA"
+        ],
+        "WINSPOOL.DRV": [
+          "OpenPrinterA"
+        ]
+      },
+      "resource_leaf_counts_by_type_id": {
+        "1": 1,
+        "2": 45,
+        "3": 15,
+        "12": 1,
+        "14": 14,
+        "16": 1
+      },
+      "literal_signatures_ascii": {
+        "UPX!": 992,
+        "UPX0": 752,
+        "UPX1": 792,
+        "cdBook": -1,
+        "ZING2008": 3198848,
+        "I.Co.Ge.": -1,
+        "SecuROM": -1,
+        "inflate": 295409,
+        "deflate": -1,
+        "zlib": -1,
+        "bzip2": -1,
+        "LZMA": -1,
+        "LZ4": -1,
+        "XML": 2693673,
+        "ReadFile": -1,
+        "CreateFileA": -1,
+        "CreateFileW": -1
+      },
+      "visible_long_diagnostics": [
+        "8 Mark Adler W"
+      ],
+      "version_info": {
+        "FileVersion": "213jZ - 2007-05-04",
+        "ProductVersion": "213jZ - 2007-05-04",
+        "ProductName": "cdBook - I.Co.Ge. Informatica S.r.l. - TRENTO",
+        "CompanyName": "I.Co.Ge. Informatica S.r.l. - TRENTO"
+      }
+    },
+    "status": "descriptor profile traversed",
+    "sections": [
+      {
+        "bank": 0,
+        "slot": 1,
+        "start": 425089977,
+        "end": 624977402,
+        "bytes": 199887425,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 2,
+        "start": 344796749,
+        "end": 408897221,
+        "bytes": 64100472,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 3,
+        "start": 304434794,
+        "end": 344796739,
+        "bytes": 40361945,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 4,
+        "start": 250004368,
+        "end": 250004814,
+        "bytes": 446,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 5,
+        "start": 250000010,
+        "end": 250004358,
+        "bytes": 4348,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 6,
+        "start": 425085525,
+        "end": 425089967,
+        "bytes": 4442,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 7,
+        "start": 408897231,
+        "end": 425085515,
+        "bytes": 16188284,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 8,
+        "start": 20010,
+        "end": 250000000,
+        "bytes": 249979990,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 9,
+        "start": 250004824,
+        "end": 298710142,
+        "bytes": 48705318,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 10,
+        "start": 298749824,
+        "end": 304434784,
+        "bytes": 5684960,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 11,
+        "start": 298717814,
+        "end": 298749814,
+        "bytes": 32000,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 12,
+        "start": 298710152,
+        "end": 298710152,
+        "bytes": 0,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 13,
+        "start": 298710162,
+        "end": 298717804,
+        "bytes": 7642,
+        "tag": 1,
+        "resource_format": null
+      },
+      {
+        "bank": 0,
+        "slot": 81,
+        "start": 624977412,
+        "end": 625022988,
+        "bytes": 45576,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 45575,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 82,
+        "start": 625022998,
+        "end": 625042690,
+        "bytes": 19692,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 19691,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 83,
+        "start": 625042700,
+        "end": 625063596,
+        "bytes": 20896,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 20895,
+        "trailing_alignment_bytes": 1
+      },
+      {
+        "bank": 0,
+        "slot": 84,
+        "start": 625063606,
+        "end": 625084438,
+        "bytes": 20832,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 20830,
+        "trailing_alignment_bytes": 2
+      },
+      {
+        "bank": 0,
+        "slot": 85,
+        "start": 625084448,
+        "end": 625096676,
+        "bytes": 12228,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 17,
+        "table_extent": 12225,
+        "trailing_alignment_bytes": 3
+      },
+      {
+        "bank": 0,
+        "slot": 86,
+        "start": 625096686,
+        "end": 625146454,
+        "bytes": 49768,
+        "tag": 1,
+        "resource_format": "TrueType SFNT",
+        "tables": 15,
+        "table_extent": 49768,
+        "trailing_alignment_bytes": 0
+      },
+      {
+        "bank": 1,
+        "slot": 0,
+        "start": 625426286,
+        "end": 625426516,
+        "bytes": 230,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 4,
+        "start": 625426526,
+        "end": 625428132,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 5,
+        "start": 625428142,
+        "end": 625429748,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 9,
+        "start": 625429758,
+        "end": 625431064,
+        "bytes": 1306,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 104,
+        "start": 625431074,
+        "end": 625432680,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 105,
+        "start": 625432690,
+        "end": 625434296,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 109,
+        "start": 625434306,
+        "end": 625435612,
+        "bytes": 1306,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 204,
+        "start": 625435622,
+        "end": 625437228,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 205,
+        "start": 625437238,
+        "end": 625438844,
+        "bytes": 1606,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 209,
+        "start": 625438854,
+        "end": 625445772,
+        "bytes": 6918,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 300,
+        "start": 625445782,
+        "end": 625445956,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 301,
+        "start": 625445966,
+        "end": 625446140,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 302,
+        "start": 625446150,
+        "end": 625446520,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 303,
+        "start": 625446530,
+        "end": 625446900,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 304,
+        "start": 625446910,
+        "end": 625447084,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 305,
+        "start": 625447094,
+        "end": 625447268,
+        "bytes": 174,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 306,
+        "start": 625447278,
+        "end": 625447648,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 307,
+        "start": 625447658,
+        "end": 625448028,
+        "bytes": 370,
+        "tag": 1,
+        "resource_format": "BMP"
+      },
+      {
+        "bank": 1,
+        "slot": 401,
+        "start": 625413632,
+        "end": 625425074,
+        "bytes": 11442,
+        "tag": 1,
+        "resource_format": "RIFF/WAVE"
+      },
+      {
+        "bank": 1,
+        "slot": 402,
+        "start": 625425084,
+        "end": 625426276,
+        "bytes": 1192,
+        "tag": 1,
+        "resource_format": "RIFF/WAVE"
+      },
+      {
+        "bank": 1,
+        "slot": 501,
+        "start": 625146464,
+        "end": 625177934,
+        "bytes": 31470,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Ric.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 502,
+        "start": 625177944,
+        "end": 625185811,
+        "bytes": 7867,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocAccessorio.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 503,
+        "start": 625185821,
+        "end": 625212759,
+        "bytes": 26938,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicSemplice.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 504,
+        "start": 625212769,
+        "end": 625283522,
+        "bytes": 70753,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicAvanzata.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 505,
+        "start": 625283532,
+        "end": 625312146,
+        "bytes": 28614,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicAnagrammi.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 506,
+        "start": 625312156,
+        "end": 625331042,
+        "bytes": 18886,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Trov.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 507,
+        "start": 625331052,
+        "end": 625348015,
+        "bytes": 16963,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocTrovato.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 508,
+        "start": 625348025,
+        "end": 625357427,
+        "bytes": 9402,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "Nav.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 509,
+        "start": 625357437,
+        "end": 625366411,
+        "bytes": 8974,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocGiochi.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 510,
+        "start": 625366421,
+        "end": 625372933,
+        "bytes": 6512,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "DocGuida.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 511,
+        "start": 625372943,
+        "end": 625389255,
+        "bytes": 16312,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicImmediata.inf"
+      },
+      {
+        "bank": 1,
+        "slot": 512,
+        "start": 625389265,
+        "end": 625413622,
+        "bytes": 24357,
+        "tag": 1,
+        "resource_format": "cdBook interface INF",
+        "source_basename": "RicTommaseo.inf"
+      }
+    ],
+    "frames": {
+      "status": "structurally traversed",
+      "count": 1421240,
+      "header_classes": {
+        "nonnegative": 902501,
+        "zero word": 252197,
+        "supplemental": 266542
+      },
+      "sample": [
+        {
+          "ordinal": 0,
+          "offset": 425089977,
+          "length_field": 973,
+          "marker": 13
+        },
+        {
+          "ordinal": 1,
+          "offset": 425090950,
+          "length_field": 523,
+          "marker": 13
+        },
+        {
+          "ordinal": 2,
+          "offset": 425091473,
+          "length_field": 953,
+          "marker": 18
+        },
+        {
+          "ordinal": 3,
+          "offset": 425092426,
+          "length_field": 1752,
+          "marker": 31
+        },
+        {
+          "ordinal": 4,
+          "offset": 425094178,
+          "length_field": 1665,
+          "marker": 24
+        }
+      ],
+      "out_of_range_supplemental_ordinals": 0
+    },
+    "indexes": {
+      "status": "structurally traversed",
+      "sparse_count": 201,
+      "unique_sparse_trailers": 201,
+      "sparse_trailers_at_dense_starts": 201,
+      "dense_count": 728892,
+      "dense_body_size_counts": {
+        "13": 44798,
+        "11": 42033,
+        "12": 45165,
+        "10": 32282,
+        "8": 52370,
+        "9": 61395,
+        "6": 4386,
+        "7": 17688,
+        "5": 1659,
+        "4": 481,
+        "3": 100,
+        "16": 164062,
+        "14": 38007,
+        "17": 23710,
+        "15": 57963,
+        "21": 9636,
+        "19": 8483,
+        "18": 5428,
+        "20": 1671,
+        "26": 1487,
+        "22": 672,
+        "23": 12549,
+        "2": 44,
+        "25": 16077,
+        "24": 796,
+        "27": 17246,
+        "28": 2232,
+        "30": 2598,
+        "32": 2399,
+        "31": 13555,
+        "29": 16348,
+        "33": 10104,
+        "35": 6758,
+        "37": 4285,
+        "39": 2522,
+        "49": 131,
+        "47": 256,
+        "45": 458,
+        "55": 16,
+        "43": 824,
+        "51": 75,
+        "41": 1468,
+        "34": 1842,
+        "36": 1180,
+        "38": 687,
+        "42": 280,
+        "40": 438,
+        "52": 5,
+        "48": 20,
+        "44": 108,
+        "53": 31,
+        "46": 59,
+        "57": 11,
+        "59": 3,
+        "50": 8,
+        "61": 1,
+        "56": 2
+      },
+      "dense_trailers_checked_against_frame_count": 1421240,
+      "dense_trailers_outside_frame_range": 0
+    },
+    "lexical_index": {
+      "status": "structurally traversed",
+      "header_words_u32be": [
+        1234567890,
+        123456789,
+        256
+      ],
+      "sparse_key_counts_by_bucket": {
+        "64": 255,
+        "65": 255,
+        "66": 255,
+        "67": 9,
+        "68": 255,
+        "69": 58,
+        "70": 255,
+        "71": 255,
+        "72": 33,
+        "73": 65,
+        "74": 253,
+        "75": 253,
+        "76": 255,
+        "77": 255,
+        "78": 82,
+        "79": 255,
+        "80": 1,
+        "81": 1,
+        "82": 255,
+        "83": 250
+      },
+      "sparse_key_count": 3555
+    },
+    "resource_formats": {
+      "TrueType SFNT": 6,
+      "BMP": 18,
+      "RIFF/WAVE": 2,
+      "cdBook interface INF": 12
+    },
+    "generated_section": {
+      "status": "sampled match",
+      "windows": [
+        {
+          "offset": 20010,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 125005908,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 249991808,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        }
+      ],
+      "tested_rule": {
+        "lags": [
+          1,
+          18
+        ],
+        "modulus": 32768,
+        "zero_operand": 43
+      },
+      "seed_candidate": [
+        18146,
+        22778,
+        12483,
+        13487,
+        32564,
+        1812,
+        7349,
+        14249,
+        14278,
+        14830,
+        25319,
+        28003,
+        13464,
+        32136,
+        26457,
+        16861,
+        31146,
+        12831
+      ]
+    }
+  },
+  "descriptor_differences": [],
+  "scope": "Matching probes are structural observations, not binary compatibility."
+}

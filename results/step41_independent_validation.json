@@ -1,0 +1,492 @@
+{
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "zampillare": {
+    "primary_ordinal_excluded_from_derivation": true,
+    "runtime_target_hex": "fe7a616d70696c6c61aa7265fe7a616d70696c6c61aa7265",
+    "candidate_decoded_hex": "fe7a616d70696c6c61aa7265fe7a616d70696c6c61aa7265",
+    "exact_24_byte_evaluation": true,
+    "reencrypted_against_original_payload": true
+  },
+  "supplemental": {
+    "population_count": 122567,
+    "independently_verified_completions": [],
+    "complete_before_experiment": 101674,
+    "complete_after_experiment": 101736,
+    "alphabetical_violations": 0,
+    "unprintable_after_experiment": 0,
+    "known_evidence_contradictions": 0,
+    "previously_incomplete_becoming_complete": [
+      {
+        "record_ordinal": 549616,
+        "source_offset": 421464273,
+        "family": "5074e6",
+        "decoded_text": "antropomorficamente"
+      },
+      {
+        "record_ordinal": 552817,
+        "source_offset": 421525729,
+        "family": "5074e6",
+        "decoded_text": "autodeterminazione"
+      },
+      {
+        "record_ordinal": 552898,
+        "source_offset": 421527537,
+        "family": "5074e6",
+        "decoded_text": "autointossicazione"
+      },
+      {
+        "record_ordinal": 553061,
+        "source_offset": 421531035,
+        "family": "5074e6",
+        "decoded_text": "autostrangolamento"
+      },
+      {
+        "record_ordinal": 553065,
+        "source_offset": 421531139,
+        "family": "5074e6",
+        "decoded_text": "autosuggestionabilita"
+      },
+      {
+        "record_ordinal": 566156,
+        "source_offset": 421774567,
+        "family": "5074e6",
+        "decoded_text": "collaborativamente"
+      },
+      {
+        "record_ordinal": 566922,
+        "source_offset": 421789679,
+        "family": "5074e6",
+        "decoded_text": "compassionevolmente"
+      },
+      {
+        "record_ordinal": 568277,
+        "source_offset": 421817909,
+        "family": "5074e6",
+        "decoded_text": "consequenzialmente"
+      },
+      {
+        "record_ordinal": 568391,
+        "source_offset": 421820333,
+        "family": "5074e6",
+        "decoded_text": "consonantizzazione"
+      },
+      {
+        "record_ordinal": 568773,
+        "source_offset": 421828391,
+        "family": "5074e6",
+        "decoded_text": "contraddistinguere"
+      },
+      {
+        "record_ordinal": 573168,
+        "source_offset": 421913033,
+        "family": "5074e6",
+        "decoded_text": "demineralizzazione"
+      },
+      {
+        "record_ordinal": 573746,
+        "source_offset": 421924883,
+        "family": "5074e6",
+        "decoded_text": "desensibilizzatore"
+      },
+      {
+        "record_ordinal": 574145,
+        "source_offset": 421932915,
+        "family": "5074e6",
+        "decoded_text": "devitaminizzazione"
+      },
+      {
+        "record_ordinal": 574393,
+        "source_offset": 421937579,
+        "family": "5074e6",
+        "decoded_text": "diatermocoagulazione"
+      },
+      {
+        "record_ordinal": 575785,
+        "source_offset": 421964865,
+        "family": "5074e6",
+        "decoded_text": "disarticolatamente"
+      },
+      {
+        "record_ordinal": 577527,
+        "source_offset": 422001255,
+        "family": "5074e6",
+        "decoded_text": "distribuzionalmente"
+      },
+      {
+        "record_ordinal": 579961,
+        "source_offset": 422046387,
+        "family": "5074e6",
+        "decoded_text": "elettroencefalografia"
+      },
+      {
+        "record_ordinal": 580029,
+        "source_offset": 422048027,
+        "family": "5074e6",
+        "decoded_text": "elettrosincrotrone"
+      },
+      {
+        "record_ordinal": 583761,
+        "source_offset": 422119017,
+        "family": "5074e6",
+        "decoded_text": "facilitymanagement"
+      },
+      {
+        "record_ordinal": 586202,
+        "source_offset": 422164307,
+        "family": "5074e6",
+        "decoded_text": "fisiocinesiterapia"
+      },
+      {
+        "record_ordinal": 589503,
+        "source_offset": 422226293,
+        "family": "5074e6",
+        "decoded_text": "gastroenterocolite"
+      },
+      {
+        "record_ordinal": 591174,
+        "source_offset": 422257637,
+        "family": "5074e6",
+        "decoded_text": "giustificazionista"
+      },
+      {
+        "record_ordinal": 591359,
+        "source_offset": 422261113,
+        "family": "5074e6",
+        "decoded_text": "glorificazioncella"
+      },
+      {
+        "record_ordinal": 592000,
+        "source_offset": 422272829,
+        "family": "5074e6",
+        "decoded_text": "grammatologicamente"
+      },
+      {
+        "record_ordinal": 595204,
+        "source_offset": 422333775,
+        "family": "5074e6",
+        "decoded_text": "imperturbabilmente"
+      },
+      {
+        "record_ordinal": 595536,
+        "source_offset": 422340667,
+        "family": "5074e6",
+        "decoded_text": "imprescrittibilita"
+      },
+      {
+        "record_ordinal": 595547,
+        "source_offset": 422340937,
+        "family": "5074e6",
+        "decoded_text": "impressionantemente"
+      },
+      {
+        "record_ordinal": 596074,
+        "source_offset": 422351929,
+        "family": "5074e6",
+        "decoded_text": "incancellabilmente"
+      },
+      {
+        "record_ordinal": 596768,
+        "source_offset": 422366693,
+        "family": "5074e6",
+        "decoded_text": "incontestabilmente"
+      },
+      {
+        "record_ordinal": 596791,
+        "source_offset": 422367221,
+        "family": "5074e6",
+        "decoded_text": "incontrovertibilita"
+      },
+      {
+        "record_ordinal": 596792,
+        "source_offset": 422367249,
+        "family": "5074e6",
+        "decoded_text": "incontrovertibilmente"
+      },
+      {
+        "record_ordinal": 597137,
+        "source_offset": 422374575,
+        "family": "5074e6",
+        "decoded_text": "indeterminatamente"
+      },
+      {
+        "record_ordinal": 597315,
+        "source_offset": 422378527,
+        "family": "5074e6",
+        "decoded_text": "indistruttibilmente"
+      },
+      {
+        "record_ordinal": 597579,
+        "source_offset": 422384011,
+        "family": "5074e6",
+        "decoded_text": "inequivocabilmente"
+      },
+      {
+        "record_ordinal": 598624,
+        "source_offset": 422405505,
+        "family": "5074e6",
+        "decoded_text": "inimmaginabilmente"
+      },
+      {
+        "record_ordinal": 598985,
+        "source_offset": 422412775,
+        "family": "5074e6",
+        "decoded_text": "insaeculasaeculorum"
+      },
+      {
+        "record_ordinal": 599690,
+        "source_offset": 422427641,
+        "family": "5074e6",
+        "decoded_text": "interconfessionale"
+      },
+      {
+        "record_ordinal": 599807,
+        "source_offset": 422430271,
+        "family": "5074e6",
+        "decoded_text": "interlocutoriamente"
+      },
+      {
+        "record_ordinal": 599860,
+        "source_offset": 422431487,
+        "family": "5074e6",
+        "decoded_text": "internazionalizzarsi"
+      },
+      {
+        "record_ordinal": 600367,
+        "source_offset": 422442357,
+        "family": "5074e6",
+        "decoded_text": "introspettivamente"
+      },
+      {
+        "record_ordinal": 610248,
+        "source_offset": 422628407,
+        "family": "5074e6",
+        "decoded_text": "meteorologicamente"
+      },
+      {
+        "record_ordinal": 610542,
+        "source_offset": 422633909,
+        "family": "5074e6",
+        "decoded_text": "microbiologicamente"
+      },
+      {
+        "record_ordinal": 610849,
+        "source_offset": 422640137,
+        "family": "5074e6",
+        "decoded_text": "militaristicamente"
+      },
+      {
+        "record_ordinal": 614401,
+        "source_offset": 422707063,
+        "family": "5074e6",
+        "decoded_text": "neomalthusianesimo"
+      },
+      {
+        "record_ordinal": 618480,
+        "source_offset": 422782617,
+        "family": "5074e6",
+        "decoded_text": "otorinolaringoiatra"
+      },
+      {
+        "record_ordinal": 620330,
+        "source_offset": 422817763,
+        "family": "5074e6",
+        "decoded_text": "paretimologicamente"
+      },
+      {
+        "record_ordinal": 620512,
+        "source_offset": 422821287,
+        "family": "5074e6",
+        "decoded_text": "partecipativamente"
+      },
+      {
+        "record_ordinal": 626005,
+        "source_offset": 422925637,
+        "family": "5074e6",
+        "decoded_text": "positivisticamente"
+      },
+      {
+        "record_ordinal": 628001,
+        "source_offset": 422965737,
+        "family": "5074e6",
+        "decoded_text": "programmaticamente"
+      },
+      {
+        "record_ordinal": 628878,
+        "source_offset": 422983513,
+        "family": "5074e6",
+        "decoded_text": "pseudoermafroditismo"
+      },
+      {
+        "record_ordinal": 628885,
+        "source_offset": 422983691,
+        "family": "5074e6",
+        "decoded_text": "pseudointellettuale"
+      },
+      {
+        "record_ordinal": 629781,
+        "source_offset": 423000599,
+        "family": "5074e6",
+        "decoded_text": "quadrimestralmente"
+      },
+      {
+        "record_ordinal": 632748,
+        "source_offset": 423058911,
+        "family": "5074e6",
+        "decoded_text": "reoelettroencefalografo"
+      },
+      {
+        "record_ordinal": 634211,
+        "source_offset": 423088317,
+        "family": "5074e6",
+        "decoded_text": "ricontestualizzazione"
+      },
+      {
+        "record_ordinal": 643552,
+        "source_offset": 423269037,
+        "family": "5074e6",
+        "decoded_text": "semestralizzazione"
+      },
+      {
+        "record_ordinal": 646847,
+        "source_offset": 423331589,
+        "family": "5074e6",
+        "decoded_text": "snazionalizzazione"
+      },
+      {
+        "record_ordinal": 649672,
+        "source_offset": 423388017,
+        "family": "5074e6",
+        "decoded_text": "spettrocolorimetro"
+      },
+      {
+        "record_ordinal": 649674,
+        "source_offset": 423388073,
+        "family": "5074e6",
+        "decoded_text": "spettroeliografico"
+      },
+      {
+        "record_ordinal": 651369,
+        "source_offset": 423420657,
+        "family": "5074e6",
+        "decoded_text": "stenodattilografia"
+      },
+      {
+        "record_ordinal": 653590,
+        "source_offset": 423463947,
+        "family": "5074e6",
+        "decoded_text": "superstiziosamente"
+      },
+      {
+        "record_ordinal": 656106,
+        "source_offset": 423511645,
+        "family": "5074e6",
+        "decoded_text": "termostabilizzazione"
+      },
+      {
+        "record_ordinal": 660600,
+        "source_offset": 423595767,
+        "family": "5074e6",
+        "decoded_text": "ultracentrifugazione"
+      }
+    ],
+    "remaining_unknown_suffixes": 20831
+  },
+  "family_decisions": {
+    "18411a": {
+      "decision": "B",
+      "exact_hidden_predictions": 1,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 9
+    },
+    "c57fc9": {
+      "decision": "B",
+      "exact_hidden_predictions": 1,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 9
+    },
+    "6855b7": {
+      "decision": "B",
+      "exact_hidden_predictions": 3,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 7
+    },
+    "0fffe8": {
+      "decision": "A",
+      "exact_hidden_predictions": 6,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 4
+    },
+    "8ae10a": {
+      "decision": "A",
+      "exact_hidden_predictions": 6,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 4
+    },
+    "e1b405": {
+      "decision": "A",
+      "exact_hidden_predictions": 6,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 4
+    },
+    "47ad81": {
+      "decision": "A",
+      "exact_hidden_predictions": 10,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 0
+    },
+    "2315ad": {
+      "decision": "A",
+      "exact_hidden_predictions": 6,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 4
+    },
+    "57c451": {
+      "decision": "A",
+      "exact_hidden_predictions": 6,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 4
+    },
+    "16d8d7": {
+      "decision": "B",
+      "exact_hidden_predictions": 1,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 9
+    },
+    "b4d614": {
+      "decision": "C",
+      "exact_hidden_predictions": 0,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 10
+    },
+    "e85ba4": {
+      "decision": "A",
+      "exact_hidden_predictions": 10,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 0
+    },
+    "7e3ebf": {
+      "decision": "B",
+      "exact_hidden_predictions": 1,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 9
+    },
+    "5074e6": {
+      "decision": "A",
+      "exact_hidden_predictions": 10,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 0
+    },
+    "abc0fa": {
+      "decision": "C",
+      "exact_hidden_predictions": 0,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 10
+    },
+    "96ccd0": {
+      "decision": "A",
+      "exact_hidden_predictions": 10,
+      "incorrect_hidden_predictions": 0,
+      "unsupported_hidden_predictions": 0
+    }
+  }
+}

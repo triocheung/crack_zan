@@ -1,0 +1,255 @@
+INFO  Using log config file: jar:file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\jkerchek\AppData\Roaming\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (844 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @7b36aa0c (file:/C:/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Loaded 31 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 106 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2374 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\step30_project\Windows (HeadlessAnalyzer)  
+INFO  Opening project: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\step30_project\Windows (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /zan-analysis.exe (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: /zan-analysis.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\jkerchek\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002c58 (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002bec (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002b74 (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002c58 (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002df0 (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002da0 (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002cfc (DecompileCallback)  
+WARN  Decompiling 00b6fd74: Unable to read bytes at ram:10002df0 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a3ac (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a340 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a2c4 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a3ac (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a548 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a4f8 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a450 (DecompileCallback)  
+WARN  Decompiling 00b867a4: Unable to read bytes at ram:1000a548 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:e8510c48 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:c5e85700 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:5750ffff (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:e8510c48 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:5210518b (DecompileCallback)  
+WARN  Decompiling 00bfbc00: Unable to read bytes at ram:10002498 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:510c488b (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:4a167468 (DecompileCallback)  
+WARN  Decompiling 00c46e64: Unable to read bytes at ram:5210518b (DecompileCallback)  
+WARN  Decompiling 00c46e64, pcode error at 8b004a16: Could not follow disassembly flow into non-existing memory at 8b004a16 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:00000100 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:8d0375fd (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:41f50068 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:00000100 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:09e85655 (DecompileCallback)  
+WARN  Decompiling 00bed7d0: Unable to read bytes at ram:000015b0 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:511c246c (DecompileCallback)  
+WARN  Decompiling 00bed7d0, pcode error at e9000016: Could not follow disassembly flow into non-existing memory at e9000016 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:e8520000 (DecompileCallback)  
+WARN  Decompiling 00bcee74: Unable to read bytes at ram:09e85655 (DecompileCallback)  
+WARN  Decompiling 00bcee74, pcode error at 8e8bc35e: Could not follow disassembly flow into non-existing memory at 8e8bc35e (DecompileCallback)  
+WARN  Decompiling 00bcee74, pcode error at f98308eb: Could not follow disassembly flow into non-existing memory at f98308eb (DecompileCallback)  
+WARN  Decompiling 00bcee74, pcode error at 68501d74: Could not follow disassembly flow into non-existing memory at 68501d74 (DecompileCallback)  
+WARN  Decompiling 00bcee74, pcode error at 51000001: Could not follow disassembly flow into non-existing memory at 51000001 (DecompileCallback)  
+WARN  Decompiling 00bcee74, pcode error at 1c244c8b: Could not follow disassembly flow into non-existing memory at 1c244c8b (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:c483e88b (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:24548b18 (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:24448b00 (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:c483e88b (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:8b1c2444 (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:52573453 (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:00019528 (DecompileCallback)  
+WARN  Decompiling 00beb304: Unable to read bytes at ram:8b1c2444 (DecompileCallback)  
+WARN  Decompiling 00beb304, pcode error at 0001f190: Could not follow disassembly flow into non-existing memory at 0001f190 (DecompileCallback)  
+WARN  Decompiling 00beb304, pcode error at 244c8b14: Could not follow disassembly flow into non-existing memory at 244c8b14 (DecompileCallback)  
+WARN  Decompiling 00bed7d0: Unable to read bytes at ram:000015b0 (DecompileCallback)  
+WARN  Decompiling 00bed7d0, pcode error at e9000016: Could not follow disassembly flow into non-existing memory at e9000016 (DecompileCallback)  
+WARN  Decompiling 00bed7d0: Unable to read bytes at ram:000015b0 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004b18 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004aac (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004a34 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004b18 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004cb0 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004c60 (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004bbc (DecompileCallback)  
+WARN  Decompiling 00b71c34: Unable to read bytes at ram:10004cb0 (DecompileCallback)  
+WARN  Decompiling 00b80474: Unable to read bytes at ram:10003f8c (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a3ac (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a340 (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a2c4 (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a3ac (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a548 (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a4f8 (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a450 (DecompileCallback)  
+WARN  Decompiling 00c03a10: Unable to read bytes at ram:1000a548 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b08c (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b020 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000afa4 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b08c (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b228 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b1d8 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b130 (DecompileCallback)  
+WARN  Decompiling 00c046f0: Unable to read bytes at ram:1000b228 (DecompileCallback)  
+WARN  Decompiling 00c4d474, pcode error at cccccccc: Could not follow disassembly flow into non-existing memory at cccccccc (DecompileCallback)  
+WARN  Decompiling 00b7e994: Unable to read bytes at ram:10002498 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:50000002 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:10c48300 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:ffd983c9 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:50000002 (DecompileCallback)  
+WARN  Decompiling 00c58a79: Unable to read bytes at ram:00020202 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:8908c483 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:468bc803 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:e5e85000 (DecompileCallback)  
+WARN  Decompiling 00c6476c: Unable to read bytes at ram:8908c483 (DecompileCallback)  
+WARN  Decompiling 00c6476c, pcode error at 2c828b50: Could not follow disassembly flow into non-existing memory at 2c828b50 (DecompileCallback)  
+WARN  Decompiling 00c65ce0: Unable to read bytes at ram:52068b50 (DecompileCallback)  
+WARN  Decompiling 00c65ce0, pcode error at 04568b00: Could not follow disassembly flow into non-existing memory at 04568b00 (DecompileCallback)  
+WARN  Decompiling 00c65ce0: Unable to read bytes at ram:52068b50 (DecompileCallback)  
+WARN  Decompiling 00c65ce0, pcode error at 04568b00: Could not follow disassembly flow into non-existing memory at 04568b00 (DecompileCallback)  
+WARN  Decompiling 00c65ce0: Unable to read bytes at ram:52068b50 (DecompileCallback)  
+WARN  Decompiling 00c6c17d, pcode error at 00000094: Could not follow disassembly flow into non-existing memory at 00000094 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:8ad88b00 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:57530000 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:000000d8 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:8ad88b00 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:904af360 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:14830000 (DecompileCallback)  
+WARN  Decompiling 00beb6f4: Unable to read bytes at ram:904af360 (DecompileCallback)  
+WARN  Decompiling 00bf46f5, pcode error at d8c77425: Could not follow disassembly flow into non-existing memory at d8c77425 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b08c (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b020 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000afa4 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b08c (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b228 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b1d8 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b130 (DecompileCallback)  
+WARN  Decompiling 00b87484: Unable to read bytes at ram:1000b228 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:90e96477 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:ff2501e9 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:90e96477 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:c3000001 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:ebffff56 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:ccccccc3 (DecompileCallback)  
+WARN  Decompiling 00c63fbc: Unable to read bytes at ram:c3000001 (DecompileCallback)  
+WARN  Decompiling 00c63fbc, pcode error at eb0006f6: Could not follow disassembly flow into non-existing memory at eb0006f6 (DecompileCallback)  
+WARN  Decompiling 00c63fbc, pcode error at cccccccc: Could not follow disassembly flow into non-existing memory at cccccccc (DecompileCallback)  
+WARN  Decompiling 00c63fbc, pcode error at fa0000fb: Could not follow disassembly flow into non-existing memory at fa0000fb (DecompileCallback)  
+WARN  Decompiling 00c63fbc, pcode error at 14c4815b: Could not follow disassembly flow into non-existing memory at 14c4815b (DecompileCallback)  
+WARN  Decompiling 00c63fbc, pcode error at 90901355: Could not follow disassembly flow into non-existing memory at 90901355 (DecompileCallback)  
+WARN  Decompiling 00bd10e9, pcode error at cccccccc: Could not follow disassembly flow into non-existing memory at cccccccc (DecompileCallback)  
+WARN  Decompiling 00bfd6e0: Unable to read bytes at ram:10003f8c (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00bcea54, pcode error at eb84ffff: Could not follow disassembly flow into non-existing memory at eb84ffff (DecompileCallback)  
+WARN  Decompiling 00bcea54, pcode error at cccccccc: Could not follow disassembly flow into non-existing memory at cccccccc (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00bcea54, pcode error at eb84ffff: Could not follow disassembly flow into non-existing memory at eb84ffff (DecompileCallback)  
+WARN  Decompiling 00bcea54, pcode error at cccccccc: Could not follow disassembly flow into non-existing memory at cccccccc (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00bcea54: Unable to read bytes at ram:2474ff68 (DecompileCallback)  
+WARN  Decompiling 00beb6f4, pcode error at 52502424: Could not follow disassembly flow into non-existing memory at 52502424 (DecompileCallback)  
+WARN  Decompiling 00c6476c, pcode error at 1b05ebc9: Could not follow disassembly flow into non-existing memory at 1b05ebc9 (DecompileCallback)  
+WARN  Decompiling 00c6476c, pcode error at 00034504: Could not follow disassembly flow into non-existing memory at 00034504 (DecompileCallback)  
+WARN  Decompiling 00c6476c, pcode error at 8b525124: Could not follow disassembly flow into non-existing memory at 8b525124 (DecompileCallback)  
+WARN  Decompiling 00c46e64, pcode error at 8ac268ff: Could not follow disassembly flow into non-existing memory at 8ac268ff (DecompileCallback)  
+WARN  Decompiling 00c46e64, pcode error at 0e8b004a: Could not follow disassembly flow into non-existing memory at 0e8b004a (DecompileCallback)  
+WARN  Decompiling 00c46e64, pcode error at 0c428b14: Could not follow disassembly flow into non-existing memory at 0c428b14 (DecompileCallback)  
+WARN  Decompiling 00c58a79, pcode error at 0103000a: Unable to resolve constructor at 0103000a (DecompileCallback)  
+WARN  Decompiling 00beb6f4, pcode error at 01030008: Unable to resolve constructor at 01030008 (DecompileCallback)  
+WARN  Decompiling 00beb6f4, pcode error at 0424448b: Could not follow disassembly flow into non-existing memory at 0424448b (DecompileCallback)  
+WARN  Decompiling 00beb6f4, pcode error at 110f0000: Could not follow disassembly flow into non-existing memory at 110f0000 (DecompileCallback)  
+WARN  Decompiling 00beb6f4, pcode error at ebfffff4: Could not follow disassembly flow into non-existing memory at ebfffff4 (DecompileCallback)  
+WARN  Decompiling 00b849b4: Unable to read bytes at ram:10008570 (DecompileCallback)  
+WARN  Decompiling 00c01c20: Unable to read bytes at ram:10008570 (DecompileCallback)  
+WARN  Decompiling 00474746, pcode error at 90004747: Could not follow disassembly flow into non-existing memory at 90004747 (DecompileCallback)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+WARN  Decompiling 004190e4: Unable to read bytes at ram:90909001 (DecompileCallback)  
+ERROR Failed to create function at 004215c5 since its body contains referring thunk at 00421598 (CreateFunctionCmd)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    Apply Data Archives                        0.462 secs
+    Call Convention ID                         3.829 secs
+    Call-Fixup Installer                       0.297 secs
+    Create Address Tables                      0.416 secs
+    Create Address Tables - One Time           0.357 secs
+    Create Function                            2.228 secs
+    DWARF                                      0.002 secs
+    Data Reference                             7.698 secs
+    Decompiler Switch Analysis               248.350 secs
+    Demangler Microsoft                        0.240 secs
+    Disassemble                                4.844 secs
+    Disassemble Entry Points                   0.043 secs
+    Embedded Media                             0.241 secs
+    External Entry References                  0.000 secs
+    Function ID                                2.784 secs
+    Function Start Pre Search                  0.346 secs
+    Function Start Search                      2.023 secs
+    Function Start Search After Code           0.819 secs
+    Function Start Search After Data           0.748 secs
+    Function Start Search delayed - One Time   0.026 secs
+    Non-Returning Functions - Discovered       1.057 secs
+    Non-Returning Functions - Known            0.018 secs
+    PDB Universal                              0.002 secs
+    Reference                                  5.582 secs
+    Scalar Operand References                  1.705 secs
+    Shared Return Calls                        0.828 secs
+    Source Language Support                    0.010 secs
+    Subroutine References                      1.409 secs
+    Subroutine References - One Time           0.007 secs
+    Windows x86 PE Exception Handling          1.792 secs
+    Windows x86 PE RTTI Analyzer               0.429 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.026 secs
+    X86 Function Callee Purge                  0.416 secs
+    x86 Constant Reference Analyzer           11.166 secs
+-----------------------------------------------------
+     Total Time   300 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+ERROR REPORT: Analysis timed out at 300 seconds. Processing not completed for file: /zan-analysis.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Step32.java 'E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\results\step32_ghidra_full.json'  (HeadlessAnalyzer)  
+INFO  SCRIPT: E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\scripts\Step32.java (HeadlessAnalyzer)  
+INFO  Step32.java> Captured focused Step 32 markup provenance in E:\Users\jkerchek\Desktop\zing2008\zing2008_analysis\results\step32_ghidra_full.json (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: /zan-analysis.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: /zan-analysis.exe (HeadlessAnalyzer)  
+INFO  REPORT: Discarding changes to the following read-only file: /zan-analysis.exe (HeadlessAnalyzer)  

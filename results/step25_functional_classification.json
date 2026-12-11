@@ -1,0 +1,571 @@
+{
+  "slot_8": {
+    "bank": 0,
+    "slot": 8,
+    "start": 20010,
+    "end": 250000000,
+    "bytes": 249979990,
+    "tag": 1,
+    "resource_format": null,
+    "descriptor_offset": 90,
+    "descriptor_raw_hex": "00004e2a0ee6b2800001",
+    "next_separator_raw_hex": "00000000000000000000",
+    "directory_populated_tag_counts": {
+      "1": 51
+    },
+    "known_consumer": null,
+    "exact_recurrence_mismatches": 0,
+    "extent_mod_2048": [
+      1578,
+      640
+    ],
+    "extent_mod_4096": [
+      3626,
+      640
+    ]
+  },
+  "saved_search_windows": {
+    "casa search": [
+      {
+        "offset": 298812416,
+        "length": 524288,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 10,
+            "overlap_bytes": 524288
+          }
+        ]
+      },
+      {
+        "offset": 302992896,
+        "length": 524288,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 10,
+            "overlap_bytes": 524288
+          }
+        ]
+      },
+      {
+        "offset": 431893504,
+        "length": 32768,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 32768
+          }
+        ]
+      },
+      {
+        "offset": 545105920,
+        "length": 2048,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 2048
+          }
+        ]
+      },
+      {
+        "offset": 545107968,
+        "length": 2048,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 2048
+          }
+        ]
+      }
+    ],
+    "libro search": [
+      {
+        "offset": 298952192,
+        "length": 524288,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 10,
+            "overlap_bytes": 524288
+          }
+        ]
+      },
+      {
+        "offset": 303381504,
+        "length": 524288,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 10,
+            "overlap_bytes": 524288
+          }
+        ]
+      },
+      {
+        "offset": 422459904,
+        "length": 524288,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 7,
+            "overlap_bytes": 524288
+          }
+        ]
+      },
+      {
+        "offset": 447436800,
+        "length": 32768,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 32768
+          }
+        ]
+      },
+      {
+        "offset": 547838464,
+        "length": 2048,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 2048
+          }
+        ]
+      },
+      {
+        "offset": 547840512,
+        "length": 2048,
+        "overlaps": [
+          {
+            "bank": 0,
+            "slot": 1,
+            "overlap_bytes": 2048
+          }
+        ]
+      }
+    ]
+  },
+  "runtime_control_synthetic": {
+    "dat_path": "C:\\Test\\ZING2008.DAT",
+    "app_pid": 20440,
+    "phase_intervals": [
+      {
+        "phase": "startup",
+        "start": "10:00:00",
+        "end": "10:01:00"
+      },
+      {
+        "phase": "idle",
+        "start": "10:01:00",
+        "end": "10:02:00"
+      }
+    ],
+    "counts": {
+      "startup": [
+        {
+          "actor": "app_pid",
+          "operation_or_range": "ReadFile",
+          "result": "SUCCESS",
+          "count": 1
+        },
+        {
+          "actor": "app_pid",
+          "operation_or_range": "read_range_bank_0_slot_8",
+          "result": "SUCCESS",
+          "count": 1
+        },
+        {
+          "actor": "other_pid",
+          "operation_or_range": "ReadFile",
+          "result": "SUCCESS",
+          "count": 1
+        },
+        {
+          "actor": "other_pid",
+          "operation_or_range": "read_range_bank_0_slot_8",
+          "result": "SUCCESS",
+          "count": 1
+        }
+      ],
+      "idle": [
+        {
+          "actor": "app_pid",
+          "operation_or_range": "CreateFileMapping",
+          "result": "SUCCESS",
+          "count": 1
+        },
+        {
+          "actor": "app_pid",
+          "operation_or_range": "ReadFile",
+          "result": "END OF FILE",
+          "count": 1
+        }
+      ],
+      "unassigned": []
+    },
+    "slot_8_read_events": [
+      {
+        "phase": "startup",
+        "actor": "app_pid",
+        "event": {
+          "Time of Day": "10:00:00.0000001",
+          "PID": "20440",
+          "Path": "C:\\Test\\ZING2008.DAT",
+          "Operation": "ReadFile",
+          "Result": "SUCCESS",
+          "Detail": "Offset: 20,000, Length: 20"
+        },
+        "offset": 20000,
+        "requested_bytes": 20,
+        "bank": 0,
+        "slot": 8,
+        "overlap_bytes": 10
+      },
+      {
+        "phase": "startup",
+        "actor": "other_pid",
+        "event": {
+          "Time of Day": "10:00:59",
+          "PID": "4",
+          "Path": "C:\\Test\\ZING2008.DAT",
+          "Operation": "ReadFile",
+          "Result": "SUCCESS",
+          "Detail": "Offset: 249,999,999, Length: 2"
+        },
+        "offset": 249999999,
+        "requested_bytes": 2,
+        "bank": 0,
+        "slot": 8,
+        "overlap_bytes": 1
+      }
+    ],
+    "scope": "ReadFile lengths are logged ranges, not proof of consumption or physical disk IO. Mapping events without offsets are counted by operation only. Other PID events are unattributed."
+  },
+  "pipeline": {
+    "samples": {
+      "libro": {
+        "search_term": "libro",
+        "lemma_field_candidate_frames": [
+          {
+            "ordinal": 50662,
+            "file_offset": 447437121,
+            "frame_size": 3239,
+            "marker": 26,
+            "stored_payload_bytes": 3233
+          },
+          {
+            "ordinal": 50663,
+            "file_offset": 447440360,
+            "frame_size": 1546,
+            "marker": 44,
+            "stored_payload_bytes": 1540
+          },
+          {
+            "ordinal": 50664,
+            "file_offset": 447441906,
+            "frame_size": 464,
+            "marker": 18,
+            "stored_payload_bytes": 458
+          }
+        ],
+        "displayed_headword": "libro",
+        "rendering_reference": "libro_runtime_rendering.json",
+        "rendering_byte_length": 9818,
+        "rendering_sha256": "29a4c3ae0c60f1be6c65970bae31865a06f925fbfba47331294d698a248db48e",
+        "numbered_senses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "validation": "Visually verified against the running application and two matching rendering buffers",
+        "frame_to_rendering_cardinality": "unverified"
+      },
+      "casa": {
+        "search_term": "casa",
+        "lemma_field_candidate_frames": [
+          {
+            "ordinal": 15690,
+            "file_offset": 431893828,
+            "frame_size": 3665,
+            "marker": 25,
+            "stored_payload_bytes": 3659
+          },
+          {
+            "ordinal": 15691,
+            "file_offset": 431897493,
+            "frame_size": 1990,
+            "marker": 43,
+            "stored_payload_bytes": 1984
+          }
+        ]
+      },
+      "zampillare": {
+        "search_term": "zampillare",
+        "lemma_field_candidate_frames": [
+          {
+            "ordinal": 101992,
+            "file_offset": 470247094,
+            "frame_size": 540,
+            "marker": 18,
+            "stored_payload_bytes": 534
+          }
+        ],
+        "displayed_headword": "zampill\u00e0re",
+        "rendering_reference": "zampillare_runtime_rendering.json",
+        "rendering_byte_length": 1216,
+        "rendering_sha256": "1fffd5a0d920f59ce5f400fabfdc265617268c26f051c16578db65255cd10595",
+        "lettered_sections": [
+          "A",
+          "B"
+        ],
+        "validation": "Visually verified against the running application and two matching rendering buffers",
+        "frame_to_rendering_cardinality": "unverified"
+      }
+    },
+    "rendering_validations": [
+      {
+        "headword": "libro",
+        "reference_sha256": "29a4c3ae0c60f1be6c65970bae31865a06f925fbfba47331294d698a248db48e",
+        "annotation_removal_applied": false,
+        "exact_bytes": true,
+        "headword_check": true,
+        "fields_check": true,
+        "sense_sections_check": true,
+        "reference_text_check": true,
+        "passed": true
+      },
+      {
+        "headword": "zampillare",
+        "reference_sha256": "1fffd5a0d920f59ce5f400fabfdc265617268c26f051c16578db65255cd10595",
+        "annotation_removal_applied": true,
+        "exact_bytes": true,
+        "headword_check": true,
+        "fields_check": true,
+        "sense_sections_check": true,
+        "reference_text_check": true,
+        "passed": true
+      }
+    ],
+    "casa_etymology": {
+      "annotated_bytes": 211,
+      "rendered_bytes": 198,
+      "exact_removal_match": true
+    },
+    "stored_to_annotated_transform": null
+  },
+  "comparison_self_control": {
+    "frames": {
+      "status": "structurally traversed",
+      "count": 1421240,
+      "header_classes": {
+        "nonnegative": 902501,
+        "zero word": 252197,
+        "supplemental": 266542
+      },
+      "sample": [
+        {
+          "ordinal": 0,
+          "offset": 425089977,
+          "length_field": 973,
+          "marker": 13
+        },
+        {
+          "ordinal": 1,
+          "offset": 425090950,
+          "length_field": 523,
+          "marker": 13
+        },
+        {
+          "ordinal": 2,
+          "offset": 425091473,
+          "length_field": 953,
+          "marker": 18
+        },
+        {
+          "ordinal": 3,
+          "offset": 425092426,
+          "length_field": 1752,
+          "marker": 31
+        },
+        {
+          "ordinal": 4,
+          "offset": 425094178,
+          "length_field": 1665,
+          "marker": 24
+        }
+      ],
+      "out_of_range_supplemental_ordinals": 0
+    },
+    "indexes": {
+      "status": "structurally traversed",
+      "sparse_count": 201,
+      "unique_sparse_trailers": 201,
+      "sparse_trailers_at_dense_starts": 201,
+      "dense_count": 728892,
+      "dense_body_size_counts": {
+        "13": 44798,
+        "11": 42033,
+        "12": 45165,
+        "10": 32282,
+        "8": 52370,
+        "9": 61395,
+        "6": 4386,
+        "7": 17688,
+        "5": 1659,
+        "4": 481,
+        "3": 100,
+        "16": 164062,
+        "14": 38007,
+        "17": 23710,
+        "15": 57963,
+        "21": 9636,
+        "19": 8483,
+        "18": 5428,
+        "20": 1671,
+        "26": 1487,
+        "22": 672,
+        "23": 12549,
+        "2": 44,
+        "25": 16077,
+        "24": 796,
+        "27": 17246,
+        "28": 2232,
+        "30": 2598,
+        "32": 2399,
+        "31": 13555,
+        "29": 16348,
+        "33": 10104,
+        "35": 6758,
+        "37": 4285,
+        "39": 2522,
+        "49": 131,
+        "47": 256,
+        "45": 458,
+        "55": 16,
+        "43": 824,
+        "51": 75,
+        "41": 1468,
+        "34": 1842,
+        "36": 1180,
+        "38": 687,
+        "42": 280,
+        "40": 438,
+        "52": 5,
+        "48": 20,
+        "44": 108,
+        "53": 31,
+        "46": 59,
+        "57": 11,
+        "59": 3,
+        "50": 8,
+        "61": 1,
+        "56": 2
+      },
+      "dense_trailers_checked_against_frame_count": 1421240,
+      "dense_trailers_outside_frame_range": 0
+    },
+    "lexical_index": {
+      "status": "structurally traversed",
+      "header_words_u32be": [
+        1234567890,
+        123456789,
+        256
+      ],
+      "sparse_key_counts_by_bucket": {
+        "64": 255,
+        "65": 255,
+        "66": 255,
+        "67": 9,
+        "68": 255,
+        "69": 58,
+        "70": 255,
+        "71": 255,
+        "72": 33,
+        "73": 65,
+        "74": 253,
+        "75": 253,
+        "76": 255,
+        "77": 255,
+        "78": 82,
+        "79": 255,
+        "80": 1,
+        "81": 1,
+        "82": 255,
+        "83": 250
+      },
+      "sparse_key_count": 3555
+    },
+    "generated_section": {
+      "status": "sampled match",
+      "windows": [
+        {
+          "offset": 20010,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 125005908,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        },
+        {
+          "offset": 249991808,
+          "predictions": 4078,
+          "mismatches": 0,
+          "out_of_range_words": 0
+        }
+      ],
+      "tested_rule": {
+        "lags": [
+          1,
+          18
+        ],
+        "modulus": 32768,
+        "zero_operand": 43
+      },
+      "seed_candidate": [
+        18146,
+        22778,
+        12483,
+        13487,
+        32564,
+        1812,
+        7349,
+        14249,
+        14278,
+        14830,
+        25319,
+        28003,
+        13464,
+        32136,
+        26457,
+        16861,
+        31146,
+        12831
+      ]
+    },
+    "resource_formats": {
+      "TrueType SFNT": 6,
+      "BMP": 18,
+      "RIFF/WAVE": 2,
+      "cdBook interface INF": 12
+    }
+  },
+  "comparison_candidate_available": false,
+  "fresh_procmon_capture_available": false,
+  "sha256_after": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d"
+  }
+}

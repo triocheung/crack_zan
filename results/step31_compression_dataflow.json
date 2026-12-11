@@ -1,0 +1,418 @@
+{
+  "outcome": "C",
+  "sha256": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d",
+    "zan-analysis.exe": "e2b9738c04bf4effd68530d6e99fbd73aabdbb8a7e6d86025811070e324876a7"
+  },
+  "ghidra": "step31_ghidra.json",
+  "function_classifications": {
+    "00457d40": "zlib inflate interface, source and state-machine match",
+    "00457c30": "inflateInit2_ interface, major version and sizeof(z_stream) checks",
+    "00458170": "inflateSetDictionary interface, dictionary checksum and window setup",
+    "0044d0e0": "callback-fed inflate reader, application context and output span",
+    "0041d920": "NUL-terminated prefix comparison for resource selectors",
+    "0045b230": "Adler-32 checksum used by dictionary setter",
+    "0044da80": "forwards owner+0x1c context, destination, requested length"
+  },
+  "xrefs": "step31_reference_candidates.json",
+  "matched_chain": [
+    "0044da80",
+    "0044d0e0",
+    "00457d40"
+  ],
+  "selector_paths": {
+    "@BMP:@": "0040e746 -> 00449940",
+    "@BMP:#": "0040e7ce -> 00449940",
+    "@BMPZ:@": "0040e884 -> 00449b40"
+  },
+  "resources": [
+    {
+      "bank": 0,
+      "slot": 81,
+      "role": "TrueType SFNT",
+      "start": 624977412,
+      "bytes": 45576,
+      "prefix_hex": "000100000011008000040090"
+    },
+    {
+      "bank": 0,
+      "slot": 82,
+      "role": "TrueType SFNT",
+      "start": 625022998,
+      "bytes": 19692,
+      "prefix_hex": "000100000011008000040090"
+    },
+    {
+      "bank": 0,
+      "slot": 83,
+      "role": "TrueType SFNT",
+      "start": 625042700,
+      "bytes": 20896,
+      "prefix_hex": "000100000011008000040090"
+    },
+    {
+      "bank": 0,
+      "slot": 84,
+      "role": "TrueType SFNT",
+      "start": 625063606,
+      "bytes": 20832,
+      "prefix_hex": "000100000011008000040090"
+    },
+    {
+      "bank": 0,
+      "slot": 85,
+      "role": "TrueType SFNT",
+      "start": 625084448,
+      "bytes": 12228,
+      "prefix_hex": "000100000011008000040090"
+    },
+    {
+      "bank": 0,
+      "slot": 86,
+      "role": "TrueType SFNT",
+      "start": 625096686,
+      "bytes": 49768,
+      "prefix_hex": "00010000000f0030000300c0"
+    },
+    {
+      "bank": 1,
+      "slot": 0,
+      "role": "BMP",
+      "start": 625426286,
+      "bytes": 230,
+      "prefix_hex": "424de6000000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 4,
+      "role": "BMP",
+      "start": 625426526,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 5,
+      "role": "BMP",
+      "start": 625428142,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 9,
+      "role": "BMP",
+      "start": 625429758,
+      "bytes": 1306,
+      "prefix_hex": "424d1a050000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 104,
+      "role": "BMP",
+      "start": 625431074,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 105,
+      "role": "BMP",
+      "start": 625432690,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 109,
+      "role": "BMP",
+      "start": 625434306,
+      "bytes": 1306,
+      "prefix_hex": "424d1a050000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 204,
+      "role": "BMP",
+      "start": 625435622,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 205,
+      "role": "BMP",
+      "start": 625437238,
+      "bytes": 1606,
+      "prefix_hex": "424d46060000000000003604"
+    },
+    {
+      "bank": 1,
+      "slot": 209,
+      "role": "BMP",
+      "start": 625438854,
+      "bytes": 6918,
+      "prefix_hex": "424d061b0000000000003600"
+    },
+    {
+      "bank": 1,
+      "slot": 300,
+      "role": "BMP",
+      "start": 625445782,
+      "bytes": 174,
+      "prefix_hex": "424dae000000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 301,
+      "role": "BMP",
+      "start": 625445966,
+      "bytes": 174,
+      "prefix_hex": "424dae000000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 302,
+      "role": "BMP",
+      "start": 625446150,
+      "bytes": 370,
+      "prefix_hex": "424d72010000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 303,
+      "role": "BMP",
+      "start": 625446530,
+      "bytes": 370,
+      "prefix_hex": "424d72010000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 304,
+      "role": "BMP",
+      "start": 625446910,
+      "bytes": 174,
+      "prefix_hex": "424dae000000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 305,
+      "role": "BMP",
+      "start": 625447094,
+      "bytes": 174,
+      "prefix_hex": "424dae000000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 306,
+      "role": "BMP",
+      "start": 625447278,
+      "bytes": 370,
+      "prefix_hex": "424d72010000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 307,
+      "role": "BMP",
+      "start": 625447658,
+      "bytes": 370,
+      "prefix_hex": "424d72010000000000007600"
+    },
+    {
+      "bank": 1,
+      "slot": 401,
+      "role": "RIFF/WAVE",
+      "start": 625413632,
+      "bytes": 11442,
+      "prefix_hex": "52494646aa2c000057415645"
+    },
+    {
+      "bank": 1,
+      "slot": 402,
+      "role": "RIFF/WAVE",
+      "start": 625425084,
+      "bytes": 1192,
+      "prefix_hex": "52494646a004000057415645"
+    },
+    {
+      "bank": 1,
+      "slot": 501,
+      "role": "cdBook interface INF",
+      "start": 625146464,
+      "bytes": 31470,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 502,
+      "role": "cdBook interface INF",
+      "start": 625177944,
+      "bytes": 7867,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 503,
+      "role": "cdBook interface INF",
+      "start": 625185821,
+      "bytes": 26938,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 504,
+      "role": "cdBook interface INF",
+      "start": 625212769,
+      "bytes": 70753,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 505,
+      "role": "cdBook interface INF",
+      "start": 625283532,
+      "bytes": 28614,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 506,
+      "role": "cdBook interface INF",
+      "start": 625312156,
+      "bytes": 18886,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 507,
+      "role": "cdBook interface INF",
+      "start": 625331052,
+      "bytes": 16963,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 508,
+      "role": "cdBook interface INF",
+      "start": 625348025,
+      "bytes": 9402,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 509,
+      "role": "cdBook interface INF",
+      "start": 625357437,
+      "bytes": 8974,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 510,
+      "role": "cdBook interface INF",
+      "start": 625366421,
+      "bytes": 6512,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 0,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 511,
+      "role": "cdBook interface INF",
+      "start": 625372943,
+      "bytes": 16312,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    },
+    {
+      "bank": 1,
+      "slot": 512,
+      "role": "cdBook interface INF",
+      "start": 625389265,
+      "bytes": 24357,
+      "prefix_hex": "3b2a0d0a3b2a2046696c653a",
+      "selector_counts": {
+        "@BMP:@": 0,
+        "@BMP:#": 1,
+        "@BMPZ:@": 0
+      }
+    }
+  ],
+  "slot9_control": {
+    "file_offset": 250611306,
+    "ordinal": 37,
+    "payload_bytes": 210,
+    "prefix_hex": "c08f51d7149cb591e6c33307"
+  },
+  "article": {
+    "ordinal": 101992,
+    "frame_offset": 470247094,
+    "header_hex": "0000021c0012",
+    "payload_sha256": "72e70b625aa3bc34339bad4f7c2b0d71664d2acf5d690dd6b092b2d5bc7151d6",
+    "payload_bytes": 534,
+    "prefix_hex": "d18156e1e24702f20db4be2e",
+    "annotated_bytes": 1540,
+    "rendered_bytes": 1216
+  },
+  "missing_evidence": [
+    "resource tag or article frame bound to a wrapper context",
+    "identified refill callback and consumed byte range for that object",
+    "first-stage output and downstream consumer"
+  ],
+  "new_decompression_trials": 0,
+  "regression_log": "step31_regression.log"
+}

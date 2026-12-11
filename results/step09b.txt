@@ -1,0 +1,40 @@
+directory 0x14: 0x19565bb9..0x254065fa (199,887,425 bytes)
+directory 0x1e: 0x148d2e4d..0x185f46c5 (64,100,472 bytes)
+directory 0x28: 0x12254e6a..0x148d2e43 (40,361,945 bytes)
+directory 0x32: 0x0ee6c390..0x0ee6c54e (446 bytes)
+directory 0x3c: 0x0ee6b28a..0x0ee6c386 (4,348 bytes)
+directory 0x46: 0x19564a55..0x19565baf (4,442 bytes)
+directory 0x50: 0x185f46cf..0x19564a4b (16,188,284 bytes)
+directory 0x5a: 0x00004e2a..0x0ee6b280 (249,979,990 bytes)
+directory 0x64: 0x0ee6c558..0x11cdf47e (48,705,318 bytes)
+directory 0x6e: 0x11ce8f80..0x12254e60 (5,684,960 bytes)
+directory 0x78: 0x11ce1276..0x11ce8f76 (32,000 bytes)
+directory 0x82: 0x11cdf488..0x11cdf488 (0 bytes)
+directory 0x8c: 0x11cdf492..0x11ce126c (7,642 bytes)
+SFNT directory at 0x25406604: ['EBDT', 'EBLC', 'OS/2', 'PCLT', 'cmap', 'cvt ', 'fpgm', 'glyf', 'hdmx', 'head', 'hhea', 'hmtx', 'loca', 'maxp', 'name', 'post', 'prep']
+Field-name and code pairs: [('f', '@'), ('tt', '@'), ('tuttotesto', '@'), ('l', 'A'), ('le', 'A'), ('lemma', 'A'), ('g', 'B'), ('cg', 'B'), ('categoriagramm', 'B'), ('li', 'C'), ('lingua', 'C'), ('e', 'D'), ('etimologia', 'D'), ('u', 'E'), ('uso', 'E'), ('d', 'F'), ('definizioni', 'F'), ('c', 'G'), ('citazioni', 'G'), ('a', 'H'), ('autori', 'H'), ('p', 'I'), ('proverbi', 'I'), ('n', 'J'), ('nomenclatura', 'J'), ('lo', 'K'), ('locuzioni', 'K'), ('o', 'L'), ('fo', 'L'), ('forme', 'L'), ('r', 'M'), ('an', 'M'), ('anagrammi', 'M'), ('da', 'N'), ('datazione', 'N'), ('tf', 'O'), ('tuttotestoforme', 'O'), ('rl', 'P'), ('restlemmi', 'P'), ('rc', 'Q'), ('ricerchecod', 'Q'), ('to', 'R'), ('lemmatommaseo', 'R'), ('sf', 'S'), ('sfumature', 'S')]
+frame classes: Counter({'other frame': 902501, 'negative marker': 266542, 'zero word': 252197})
+index values, matched frame or zero starts, matched nonzero frame ends: 1421240 1421240 1169043
+zero words bounded by index values, direct nonzero transitions: 252196 916848
+terminal index value maps to 0x254065f6 section ends at 0x254065fa
+casa_299MB index ordinal 15648 first mapped offset 431878341
+  overlapping index boundaries casa_32KB 64 [431893828, 431897493, 431899483, 431900212]
+  overlapping index boundaries casa_2KB_A 0 []
+  overlapping index boundaries casa_2KB_B 0 []
+libro_299MB index ordinal 50592 first mapped offset 447398651
+  overlapping index boundaries libro_32KB 64 [447437121, 447440360, 447441906, 447442370]
+  overlapping index boundaries libro_2KB_A 0 []
+  overlapping index boundaries libro_2KB_B 0 []
+casa_303MB index ordinal 1060768 first mapped offset 545106038
+  overlapping index boundaries casa_32KB 0 []
+  overlapping index boundaries casa_2KB_A 63 [545106038, 545106092, 545106096, 545106150]
+  overlapping index boundaries casa_2KB_B 74 [545107976, 545107980, 545108024, 545108028]
+libro_303MB index ordinal 1157920 first mapped offset 547836826
+  overlapping index boundaries libro_32KB 0 []
+  overlapping index boundaries libro_2KB_A 70 [547838493, 547838497, 547838569, 547838573]
+  overlapping index boundaries libro_2KB_B 76 [547840565, 547840569, 547840645, 547840649]
+Exact-consumption codec matches by codec and prefix: Counter()
+base 0x00000000, aligned length matches in first 4095 gaps: 0
+base 0x0ee6c558, aligned length matches in first 4095 gaps: 0
+base 0x148d2e4d, aligned length matches in first 4095 gaps: 0
+base 0x19565bb9, aligned length matches in first 4095 gaps: 4092

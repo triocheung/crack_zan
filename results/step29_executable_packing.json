@@ -1,0 +1,38 @@
+{
+  "version_literal": "2.03",
+  "status": "diagnostics executed",
+  "version_literal_offset": 987,
+  "diagnostic_runs": [
+    {
+      "arguments": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "upx 5.3.1\r\nNRV data compression library 0.84\r\nUCL data compression library 1.03\r\nzlib data compression library 1.3.1.1-motley\r\nLZMA SDK version 4.43\r\nCopyright (C) 1996-2026 Markus Franz Xaver Johannes Oberhumer\r\nCopyright (C) 1996-2026 Laszlo Molnar\r\nCopyright (C) 2000-2026 John F. Reiser\r\nCopyright (C) 1995-2024 Jean-loup Gailly and Mark Adler\r\nCopyright (C) 1999-2006 Igor Pavlov\r\nUPX comes with ABSOLUTELY NO WARRANTY; for details type 'upx -L'.\r\n"
+    },
+    {
+      "arguments": [
+        "-l",
+        "zan.exe"
+      ],
+      "exit_code": 0,
+      "output": "                       Ultimate Packer for eXecutables\r\n                          Copyright (C) 1996 - 2026\r\nUPX 5.3.1       Markus Oberhumer, Laszlo Molnar & John Reiser   Nov 26th 2026\r\n\r\n        File size         Ratio      Format      Name\r\n   --------------------   ------   -----------   -----------\r\n  62394368 ->   5324288    8.53%    win32/pe     zan.exe\r\n"
+    },
+    {
+      "arguments": [
+        "-t",
+        "zan.exe"
+      ],
+      "exit_code": 0,
+      "output": "                       Ultimate Packer for eXecutables\r\n                          Copyright (C) 1996 - 2026\r\nUPX 5.3.1       Markus Oberhumer, Laszlo Molnar & John Reiser   Nov 26th 2026\r\n\r\ntesting zan.exe [OK]\r\n\r\nTested 1 file.\r\n"
+    }
+  ],
+  "magic_offset": 992,
+  "magic": "UPX!",
+  "regression_tests_passed": 5,
+  "sha256_verified": {
+    "ZING2008.DAT": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+    "zan.exe": "2c5909800b638da1d9a9cfa7f87b445b5e2e8dd60ffe42c96193c456d0e79a0d"
+  },
+  "archive_sha256": "sha256:9ff51d1646153b33e8c595b02a4f042fe76be6e7f0abcb752918373ac1f9af04"
+}

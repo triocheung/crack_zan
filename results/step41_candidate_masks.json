@@ -1,0 +1,1763 @@
+{
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "original_masks": {
+    "0fffe8": "b0b9b1c3eed97bc92b154201d1",
+    "16d8d7": "4ec5c7010589cbab4b1721",
+    "18411a": "302466eb7cee0f4befa0df",
+    "2315ad": "1cd5eb5860358357e13915df47",
+    "47ad81": "5ef74b2996cf3cccc4f9f3e131b9e4",
+    "5074e6": "8e7250792f22e235deadbaae8e8bb5be5d",
+    "57c451": "85860f01bd50711a594d53d6b3",
+    "6855b7": "b2c54381e32a0d90aa0610f1",
+    "7e3ebf": "51543c07e7f6f701f74561",
+    "8ae10a": "c8fbbf7647201b6489b5e5fd48",
+    "96ccd0": "d68fde6d73058e5aa39d6f2c805d",
+    "abc0fa": "bc691e91d70f0d87ac",
+    "b4d614": "5f4cd1964ff44134ff",
+    "c57fc9": "b7ee8e553ec88c792bdb1c",
+    "e1b405": "6d1141072e1d54f6a787e28ef7",
+    "e85ba4": "4b6463b940b109b984e478f472554e"
+  },
+  "candidate_masks": {
+    "0fffe8": "b0b9b1c3eed97bc92b154201d1",
+    "16d8d7": "4ec5c7010589cbab4b1721",
+    "18411a": "302466eb7cee0f4befa0df",
+    "2315ad": "1cd5eb5860358357e13915df47",
+    "47ad81": "5ef74b2996cf3cccc4f9f3e131b9e4",
+    "5074e6": "8e7250792f22e235deadbaae8e8bb5be5dbf2d81808c6f8a",
+    "57c451": "85860f01bd50711a594d53d6b3",
+    "6855b7": "b2c54381e32a0d90aa0610f1",
+    "7e3ebf": "51543c07e7f6f701f74561",
+    "8ae10a": "c8fbbf7647201b6489b5e5fd48",
+    "96ccd0": "d68fde6d73058e5aa39d6f2c805d",
+    "abc0fa": "bc691e91d70f0d87ac",
+    "b4d614": "5f4cd1964ff44134ff",
+    "c57fc9": "b7ee8e553ec88c792bdb1c",
+    "e1b405": "6d1141072e1d54f6a787e28ef7",
+    "e85ba4": "4b6463b940b109b984e478f472554e"
+  },
+  "5074e6_expected_candidate_extension": {
+    "candidate": "bf2d81808c6f8a",
+    "positions": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "5074e6_reproduced_extension": {
+    "candidate": "bf2d81808c6f8a",
+    "positions": [
+      {
+        "position": 17,
+        "distribution": {
+          "bf": 5507
+        },
+        "winner": "bf",
+        "supporting_records": 5507,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 5507
+      },
+      {
+        "position": 18,
+        "distribution": {
+          "2d": 4930
+        },
+        "winner": "2d",
+        "supporting_records": 4930,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4930
+      },
+      {
+        "position": 19,
+        "distribution": {
+          "81": 4930
+        },
+        "winner": "81",
+        "supporting_records": 4930,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4930
+      },
+      {
+        "position": 20,
+        "distribution": {
+          "80": 4165
+        },
+        "winner": "80",
+        "supporting_records": 4165,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4165
+      },
+      {
+        "position": 21,
+        "distribution": {
+          "8c": 4165
+        },
+        "winner": "8c",
+        "supporting_records": 4165,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4165
+      },
+      {
+        "position": 22,
+        "distribution": {
+          "6f": 3214
+        },
+        "winner": "6f",
+        "supporting_records": 3214,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 3214
+      },
+      {
+        "position": 23,
+        "distribution": {
+          "8a": 3214
+        },
+        "winner": "8a",
+        "supporting_records": 3214,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 3214
+      }
+    ]
+  },
+  "primary_recovery": {
+    "18411a": {
+      "eligible_records": 1257,
+      "baseline_mask_length": 11,
+      "positions": [
+        {
+          "position": 11,
+          "status": "candidate",
+          "candidate": "6e",
+          "distribution": {
+            "6e": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 12,
+          "status": "candidate",
+          "candidate": "8c",
+          "distribution": {
+            "8c": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "71",
+          "distribution": {
+            "71": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "8e",
+          "distribution": {
+            "8e": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "6f",
+          "distribution": {
+            "6f": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "6b",
+          "distribution": {
+            "6b": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "bc",
+          "distribution": {
+            "bc": 1257
+          },
+          "distinct_primary_parents": 1257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "60",
+          "distribution": {
+            "60": 744
+          },
+          "distinct_primary_parents": 744,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "e9",
+          "distribution": {
+            "e9": 744
+          },
+          "distinct_primary_parents": 744,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "c57fc9": {
+      "eligible_records": 1276,
+      "baseline_mask_length": 11,
+      "positions": [
+        {
+          "position": 11,
+          "status": "candidate",
+          "candidate": "34",
+          "distribution": {
+            "34": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 12,
+          "status": "candidate",
+          "candidate": "ac",
+          "distribution": {
+            "ac": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "10",
+          "distribution": {
+            "10": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "da",
+          "distribution": {
+            "da": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "00",
+          "distribution": {
+            "00": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "1c",
+          "distribution": {
+            "1c": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "f1",
+          "distribution": {
+            "f1": 1276
+          },
+          "distinct_primary_parents": 1276,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "4b",
+          "distribution": {
+            "4b": 737
+          },
+          "distinct_primary_parents": 737,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "92",
+          "distribution": {
+            "92": 737
+          },
+          "distinct_primary_parents": 737,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "6855b7": {
+      "eligible_records": 2123,
+      "baseline_mask_length": 12,
+      "positions": [
+        {
+          "position": 12,
+          "status": "candidate",
+          "candidate": "cc",
+          "distribution": {
+            "cc": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "73",
+          "distribution": {
+            "73": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "2b",
+          "distribution": {
+            "2b": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "9b",
+          "distribution": {
+            "9b": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "4c",
+          "distribution": {
+            "4c": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "7d",
+          "distribution": {
+            "7d": 2123
+          },
+          "distinct_primary_parents": 2123,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "af",
+          "distribution": {
+            "af": 1600
+          },
+          "distinct_primary_parents": 1600,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "8c",
+          "distribution": {
+            "8c": 1600
+          },
+          "distinct_primary_parents": 1600,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "16",
+          "distribution": {
+            "16": 901
+          },
+          "distinct_primary_parents": 901,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "93",
+          "distribution": {
+            "93": 901
+          },
+          "distinct_primary_parents": 901,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "0fffe8": {
+      "eligible_records": 3168,
+      "baseline_mask_length": 13,
+      "positions": [
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "21",
+          "distribution": {
+            "21": 3168
+          },
+          "distinct_primary_parents": 3168,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "b5",
+          "distribution": {
+            "b5": 3168
+          },
+          "distinct_primary_parents": 3168,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "d2",
+          "distribution": {
+            "d2": 3168
+          },
+          "distinct_primary_parents": 3168,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "fe",
+          "distribution": {
+            "fe": 3168
+          },
+          "distinct_primary_parents": 3168,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "f5",
+          "distribution": {
+            "f5": 3168
+          },
+          "distinct_primary_parents": 3168,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "b0",
+          "distribution": {
+            "b0": 2643
+          },
+          "distinct_primary_parents": 2643,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "48",
+          "distribution": {
+            "48": 2643
+          },
+          "distinct_primary_parents": 2643,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "b5",
+          "distribution": {
+            "b5": 1903
+          },
+          "distinct_primary_parents": 1903,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "c8",
+          "distribution": {
+            "c8": 1903
+          },
+          "distinct_primary_parents": 1903,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "e8",
+          "distribution": {
+            "e8": 981
+          },
+          "distinct_primary_parents": 981,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "7b",
+          "distribution": {
+            "7b": 981
+          },
+          "distinct_primary_parents": 981,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "8ae10a": {
+      "eligible_records": 3187,
+      "baseline_mask_length": 13,
+      "positions": [
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "55",
+          "distribution": {
+            "55": 3187
+          },
+          "distinct_primary_parents": 3187,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "e7",
+          "distribution": {
+            "e7": 3187
+          },
+          "distinct_primary_parents": 3187,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "03",
+          "distribution": {
+            "03": 3187
+          },
+          "distinct_primary_parents": 3187,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "79",
+          "distribution": {
+            "79": 3187
+          },
+          "distinct_primary_parents": 3187,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "78",
+          "distribution": {
+            "78": 3187
+          },
+          "distinct_primary_parents": 3187,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "fb",
+          "distribution": {
+            "fb": 2644
+          },
+          "distinct_primary_parents": 2644,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "50",
+          "distribution": {
+            "50": 2644
+          },
+          "distinct_primary_parents": 2644,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "39",
+          "distribution": {
+            "39": 1897
+          },
+          "distinct_primary_parents": 1897,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "21",
+          "distribution": {
+            "21": 1897
+          },
+          "distinct_primary_parents": 1897,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "7c",
+          "distribution": {
+            "7c": 990
+          },
+          "distinct_primary_parents": 990,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "00",
+          "distribution": {
+            "00": 990
+          },
+          "distinct_primary_parents": 990,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "e1b405": {
+      "eligible_records": 3197,
+      "baseline_mask_length": 13,
+      "positions": [
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "4b",
+          "distribution": {
+            "4b": 3197
+          },
+          "distinct_primary_parents": 3197,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "c7",
+          "distribution": {
+            "c7": 3197
+          },
+          "distinct_primary_parents": 3197,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "db",
+          "distribution": {
+            "db": 3197
+          },
+          "distinct_primary_parents": 3197,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "20",
+          "distribution": {
+            "20": 3197
+          },
+          "distinct_primary_parents": 3197,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "9c",
+          "distribution": {
+            "9c": 3197
+          },
+          "distinct_primary_parents": 3197,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "bb",
+          "distribution": {
+            "bb": 2609
+          },
+          "distinct_primary_parents": 2609,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "f5",
+          "distribution": {
+            "f5": 2609
+          },
+          "distinct_primary_parents": 2609,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "3c",
+          "distribution": {
+            "3c": 1886
+          },
+          "distinct_primary_parents": 1886,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "d8",
+          "distribution": {
+            "d8": 1886
+          },
+          "distinct_primary_parents": 1886,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "02",
+          "distribution": {
+            "02": 937
+          },
+          "distinct_primary_parents": 937,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "78",
+          "distribution": {
+            "78": 937
+          },
+          "distinct_primary_parents": 937,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "47ad81": {
+      "eligible_records": 4625,
+      "baseline_mask_length": 15,
+      "positions": [
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "61",
+          "distribution": {
+            "61": 4625
+          },
+          "distinct_primary_parents": 4625,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "38",
+          "distribution": {
+            "38": 4625
+          },
+          "distinct_primary_parents": 4625,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "67",
+          "distribution": {
+            "67": 4625
+          },
+          "distinct_primary_parents": 4625,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "ab",
+          "distribution": {
+            "ab": 4077
+          },
+          "distinct_primary_parents": 4077,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "d0",
+          "distribution": {
+            "d0": 4077
+          },
+          "distinct_primary_parents": 4077,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "b5",
+          "distribution": {
+            "b5": 3361
+          },
+          "distinct_primary_parents": 3361,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "a1",
+          "distribution": {
+            "a1": 3361
+          },
+          "distinct_primary_parents": 3361,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "fe",
+          "distribution": {
+            "fe": 2447
+          },
+          "distinct_primary_parents": 2447,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "f0",
+          "distribution": {
+            "f0": 2447
+          },
+          "distinct_primary_parents": 2447,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 24,
+          "status": "candidate",
+          "candidate": "73",
+          "distribution": {
+            "73": 1483
+          },
+          "distinct_primary_parents": 1483,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 25,
+          "status": "candidate",
+          "candidate": "78",
+          "distribution": {
+            "78": 1483
+          },
+          "distinct_primary_parents": 1483,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 26,
+          "status": "candidate",
+          "candidate": "9d",
+          "distribution": {
+            "9d": 639
+          },
+          "distinct_primary_parents": 639,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 27,
+          "status": "candidate",
+          "candidate": "6f",
+          "distribution": {
+            "6f": 639
+          },
+          "distinct_primary_parents": 639,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "2315ad": {
+      "eligible_records": 3201,
+      "baseline_mask_length": 13,
+      "positions": [
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "40",
+          "distribution": {
+            "40": 3201
+          },
+          "distinct_primary_parents": 3201,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "de",
+          "distribution": {
+            "de": 3201
+          },
+          "distinct_primary_parents": 3201,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "0a",
+          "distribution": {
+            "0a": 3201
+          },
+          "distinct_primary_parents": 3201,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "de",
+          "distribution": {
+            "de": 3201
+          },
+          "distinct_primary_parents": 3201,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "8e",
+          "distribution": {
+            "8e": 3201
+          },
+          "distinct_primary_parents": 3201,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "4f",
+          "distribution": {
+            "4f": 2645
+          },
+          "distinct_primary_parents": 2645,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "ce",
+          "distribution": {
+            "ce": 2645
+          },
+          "distinct_primary_parents": 2645,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "fe",
+          "distribution": {
+            "fe": 1905
+          },
+          "distinct_primary_parents": 1905,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "79",
+          "distribution": {
+            "79": 1905
+          },
+          "distinct_primary_parents": 1905,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "07",
+          "distribution": {
+            "07": 956
+          },
+          "distinct_primary_parents": 956,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "b2",
+          "distribution": {
+            "b2": 956
+          },
+          "distinct_primary_parents": 956,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "57c451": {
+      "eligible_records": 3257,
+      "baseline_mask_length": 13,
+      "positions": [
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "04",
+          "distribution": {
+            "04": 3257
+          },
+          "distinct_primary_parents": 3257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "36",
+          "distribution": {
+            "36": 3257
+          },
+          "distinct_primary_parents": 3257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "e7",
+          "distribution": {
+            "e7": 3257
+          },
+          "distinct_primary_parents": 3257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "05",
+          "distribution": {
+            "05": 3257
+          },
+          "distinct_primary_parents": 3257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "12",
+          "distribution": {
+            "12": 3257
+          },
+          "distinct_primary_parents": 3257,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "b3",
+          "distribution": {
+            "b3": 2719
+          },
+          "distinct_primary_parents": 2719,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "2a",
+          "distribution": {
+            "2a": 2719
+          },
+          "distinct_primary_parents": 2719,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "11",
+          "distribution": {
+            "11": 1937
+          },
+          "distinct_primary_parents": 1937,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "91",
+          "distribution": {
+            "91": 1937
+          },
+          "distinct_primary_parents": 1937,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "a8",
+          "distribution": {
+            "a8": 1006
+          },
+          "distinct_primary_parents": 1006,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "96",
+          "distribution": {
+            "96": 1006
+          },
+          "distinct_primary_parents": 1006,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "16d8d7": {
+      "eligible_records": 1222,
+      "baseline_mask_length": 11,
+      "positions": [
+        {
+          "position": 11,
+          "status": "candidate",
+          "candidate": "3b",
+          "distribution": {
+            "3b": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 12,
+          "status": "candidate",
+          "candidate": "57",
+          "distribution": {
+            "57": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "0c",
+          "distribution": {
+            "0c": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "62",
+          "distribution": {
+            "62": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "8d",
+          "distribution": {
+            "8d": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "ef",
+          "distribution": {
+            "ef": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "82",
+          "distribution": {
+            "82": 1222
+          },
+          "distinct_primary_parents": 1222,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "6a",
+          "distribution": {
+            "6a": 711
+          },
+          "distinct_primary_parents": 711,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "98",
+          "distribution": {
+            "98": 711
+          },
+          "distinct_primary_parents": 711,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "b4d614": {
+      "eligible_records": 0,
+      "baseline_mask_length": 9,
+      "positions": []
+    },
+    "e85ba4": {
+      "eligible_records": 4790,
+      "baseline_mask_length": 15,
+      "positions": [
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "ee",
+          "distribution": {
+            "ee": 4790
+          },
+          "distinct_primary_parents": 4790,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "e6",
+          "distribution": {
+            "e6": 4790
+          },
+          "distinct_primary_parents": 4790,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "a2",
+          "distribution": {
+            "a2": 4790
+          },
+          "distinct_primary_parents": 4790,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "41",
+          "distribution": {
+            "41": 4253
+          },
+          "distinct_primary_parents": 4253,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "69",
+          "distribution": {
+            "69": 4253
+          },
+          "distinct_primary_parents": 4253,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "ab",
+          "distribution": {
+            "ab": 3482
+          },
+          "distinct_primary_parents": 3482,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "dc",
+          "distribution": {
+            "dc": 3482
+          },
+          "distinct_primary_parents": 3482,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "0f",
+          "distribution": {
+            "0f": 2512
+          },
+          "distinct_primary_parents": 2512,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "13",
+          "distribution": {
+            "13": 2512
+          },
+          "distinct_primary_parents": 2512,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 24,
+          "status": "candidate",
+          "candidate": "f0",
+          "distribution": {
+            "f0": 1512
+          },
+          "distinct_primary_parents": 1512,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 25,
+          "status": "candidate",
+          "candidate": "bb",
+          "distribution": {
+            "bb": 1512
+          },
+          "distinct_primary_parents": 1512,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 26,
+          "status": "candidate",
+          "candidate": "70",
+          "distribution": {
+            "70": 653
+          },
+          "distinct_primary_parents": 653,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 27,
+          "status": "candidate",
+          "candidate": "39",
+          "distribution": {
+            "39": 653
+          },
+          "distinct_primary_parents": 653,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "7e3ebf": {
+      "eligible_records": 1338,
+      "baseline_mask_length": 11,
+      "positions": [
+        {
+          "position": 11,
+          "status": "candidate",
+          "candidate": "e9",
+          "distribution": {
+            "e9": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 12,
+          "status": "candidate",
+          "candidate": "99",
+          "distribution": {
+            "99": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 13,
+          "status": "candidate",
+          "candidate": "9f",
+          "distribution": {
+            "9f": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "be",
+          "distribution": {
+            "be": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "5a",
+          "distribution": {
+            "5a": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "2a",
+          "distribution": {
+            "2a": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "79",
+          "distribution": {
+            "79": 1338
+          },
+          "distinct_primary_parents": 1338,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "8f",
+          "distribution": {
+            "8f": 772
+          },
+          "distinct_primary_parents": 772,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "e1",
+          "distribution": {
+            "e1": 772
+          },
+          "distinct_primary_parents": 772,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "5074e6": {
+      "eligible_records": 5507,
+      "baseline_mask_length": 17,
+      "positions": [
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "bf",
+          "distribution": {
+            "bf": 5507
+          },
+          "distinct_primary_parents": 5507,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "2d",
+          "distribution": {
+            "2d": 4930
+          },
+          "distinct_primary_parents": 4930,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "81",
+          "distribution": {
+            "81": 4930
+          },
+          "distinct_primary_parents": 4930,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "80",
+          "distribution": {
+            "80": 4165
+          },
+          "distinct_primary_parents": 4165,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "8c",
+          "distribution": {
+            "8c": 4165
+          },
+          "distinct_primary_parents": 4165,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "6f",
+          "distribution": {
+            "6f": 3214
+          },
+          "distinct_primary_parents": 3214,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "8a",
+          "distribution": {
+            "8a": 3214
+          },
+          "distinct_primary_parents": 3214,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 24,
+          "status": "candidate",
+          "candidate": "36",
+          "distribution": {
+            "36": 2275
+          },
+          "distinct_primary_parents": 2275,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 25,
+          "status": "candidate",
+          "candidate": "21",
+          "distribution": {
+            "21": 2275
+          },
+          "distinct_primary_parents": 2275,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 26,
+          "status": "candidate",
+          "candidate": "28",
+          "distribution": {
+            "28": 1427
+          },
+          "distinct_primary_parents": 1427,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 27,
+          "status": "candidate",
+          "candidate": "0f",
+          "distribution": {
+            "0f": 1427
+          },
+          "distinct_primary_parents": 1427,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 28,
+          "status": "candidate",
+          "candidate": "b7",
+          "distribution": {
+            "b7": 751
+          },
+          "distinct_primary_parents": 751,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 29,
+          "status": "candidate",
+          "candidate": "49",
+          "distribution": {
+            "49": 751
+          },
+          "distinct_primary_parents": 751,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 30,
+          "status": "candidate",
+          "candidate": "d7",
+          "distribution": {
+            "d7": 304
+          },
+          "distinct_primary_parents": 304,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 31,
+          "status": "candidate",
+          "candidate": "1d",
+          "distribution": {
+            "1d": 304
+          },
+          "distinct_primary_parents": 304,
+          "contradictory_votes": 0
+        }
+      ]
+    },
+    "abc0fa": {
+      "eligible_records": 0,
+      "baseline_mask_length": 9,
+      "positions": []
+    },
+    "96ccd0": {
+      "eligible_records": 4044,
+      "baseline_mask_length": 14,
+      "positions": [
+        {
+          "position": 14,
+          "status": "candidate",
+          "candidate": "de",
+          "distribution": {
+            "de": 4044
+          },
+          "distinct_primary_parents": 4044,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 15,
+          "status": "candidate",
+          "candidate": "02",
+          "distribution": {
+            "02": 4044
+          },
+          "distinct_primary_parents": 4044,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 16,
+          "status": "candidate",
+          "candidate": "42",
+          "distribution": {
+            "42": 4044
+          },
+          "distinct_primary_parents": 4044,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 17,
+          "status": "candidate",
+          "candidate": "85",
+          "distribution": {
+            "85": 4044
+          },
+          "distinct_primary_parents": 4044,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 18,
+          "status": "candidate",
+          "candidate": "27",
+          "distribution": {
+            "27": 3470
+          },
+          "distinct_primary_parents": 3470,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 19,
+          "status": "candidate",
+          "candidate": "6e",
+          "distribution": {
+            "6e": 3470
+          },
+          "distinct_primary_parents": 3470,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 20,
+          "status": "candidate",
+          "candidate": "27",
+          "distribution": {
+            "27": 2720
+          },
+          "distinct_primary_parents": 2720,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 21,
+          "status": "candidate",
+          "candidate": "45",
+          "distribution": {
+            "45": 2720
+          },
+          "distinct_primary_parents": 2720,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 22,
+          "status": "candidate",
+          "candidate": "f7",
+          "distribution": {
+            "f7": 1798
+          },
+          "distinct_primary_parents": 1798,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 23,
+          "status": "candidate",
+          "candidate": "a6",
+          "distribution": {
+            "a6": 1798
+          },
+          "distinct_primary_parents": 1798,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 24,
+          "status": "candidate",
+          "candidate": "68",
+          "distribution": {
+            "68": 835
+          },
+          "distinct_primary_parents": 835,
+          "contradictory_votes": 0
+        },
+        {
+          "position": 25,
+          "status": "candidate",
+          "candidate": "68",
+          "distribution": {
+            "68": 835
+          },
+          "distinct_primary_parents": 835,
+          "contradictory_votes": 0
+        }
+      ]
+    }
+  },
+  "promotion_policy": "No byte promoted solely by repetition; final production masks remain original until blind, cross-population and independent evidence pass."
+}

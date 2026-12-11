@@ -1,0 +1,115 @@
+{
+  "step": "40",
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "ra_hypothesis": {
+    "ascii_hex": "52415f",
+    "status": "direct runtime evidence in zampillare",
+    "independent_format_evidence": 1
+  },
+  "ri_hypothesis": {
+    "ascii_hex": "52495f",
+    "status": "not established; no independent RI_ runtime argument found",
+    "independent_format_evidence": 0
+  },
+  "xor_difference": "000800",
+  "paired_families": [
+    {
+      "supplemental_family": "0fffe8",
+      "primary_family": "0ff7e8",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "16d8d7",
+      "primary_family": "16d0d7",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "18411a",
+      "primary_family": "18491a",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "2315ad",
+      "primary_family": "231dad",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "47ad81",
+      "primary_family": "47a581",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "5074e6",
+      "primary_family": "507ce6",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "57c451",
+      "primary_family": "57cc51",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "6855b7",
+      "primary_family": "685db7",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "7e3ebf",
+      "primary_family": "7e36bf",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "8ae10a",
+      "primary_family": "8ae90a",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "96ccd0",
+      "primary_family": "96c4d0",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "abc0fa",
+      "primary_family": "abc8fa",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "b4d614",
+      "primary_family": "b4de14",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "c57fc9",
+      "primary_family": "c577c9",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "e1b405",
+      "primary_family": "e1bc05",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    },
+    {
+      "supplemental_family": "e85ba4",
+      "primary_family": "e853a4",
+      "xor_difference_hex": "0008",
+      "three_byte_relationship": "Second byte toggled by 0x08"
+    }
+  ],
+  "classification": "All observed 0x08 relationships are prefix-family evidence only; plaintext semantics are not established.",
+  "negative_controls": "Matching XOR differences are insufficient to identify either plaintext prefix."
+}

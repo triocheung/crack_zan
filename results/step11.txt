@@ -1,0 +1,13 @@
+Verified backward references: 266542
+Distinct destinations and range: 106148 152 106304
+Six-byte payload prefix distribution, first 106305 ordinals: Counter({'5944931390d3': 6772, '6bc47558cf2c': 6749, '698e89dde3c5': 6714, '7f89675daad9': 6705, 'a4a167ec85c5': 6681, '04f370df2620': 6648, 'f9ccada33f35': 6641, '81b2fea36806': 6640, '8c1a20d72db2': 6637, '5af9c26cfae4': 6634, '3c485ad79efb': 6620, 'd18156e1e247': 6593, 'c6270a101911': 6590, 'f6792195de10': 6582, 'df9f1e2dec3b': 6571, '1ace11d8f32a': 6524})
+Top six-byte payload prefixes, all frames: [('698e89dde3c5', 73546), ('a4a167ec85c5', 73338), ('6bc47558cf2c', 73305), ('04f370df2620', 73156), ('1ace11d8f32a', 73147), ('df9f1e2dec3b', 73132), ('c6270a101911', 73080), ('5944931390d3', 73049), ('5af9c26cfae4', 73034), ('f9ccada33f35', 72993), ('f6792195de10', 72983), ('81b2fea36806', 72939), ('7f89675daad9', 72927), ('8c1a20d72db2', 72858), ('d18156e1e247', 72823), ('3c485ad79efb', 72733)]
+casa first frame boundary in 32 KiB read 431893828
+casa 15688 431892983 links in observed 2 KiB reads: [545105948]
+casa 15689 431893352 links in observed 2 KiB reads: [545105992]
+casa 15690 431893828 links in observed 2 KiB reads: [545106154, 545106546]
+casa 15691 431897493 links in observed 2 KiB reads: [545106200]
+casa 103152 470593938 links in observed 2 KiB reads: [545106038]
+casa 103153 470594161 links in observed 2 KiB reads: [545106096]
+libro first frame boundary in 32 KiB read 447437121
+libro 50662 447437121 links in observed 2 KiB reads: [547838497, 547838573, 547838650, 547838727, 547838800, 547838880, 547838952, 547838998, 547839200, 547839271, 547839346, 547839420]

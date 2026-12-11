@@ -1,0 +1,3288 @@
+{
+  "source_sha256": "d18018409dc78739071db7965d313074120d938d60808d618321c4673039a962",
+  "eligibility_rule": {
+    "baseline_mask_only": true,
+    "exclude_primary_ordinal_101992": true,
+    "even_encoded_payload_length": true,
+    "h_range": "9 <= h < 17",
+    "decoded_payload_starts_fe": true,
+    "first_fe_after_position_zero_exactly_h": true,
+    "no_f4_in_first_h": true
+  },
+  "family_5074e6": {
+    "primary_prefix": "507ce6",
+    "baseline_mask_hex": "8e7250792f22e235deadbaae8e8bb5be5d",
+    "eligible_records": 5507,
+    "distinct_primary_parents": 939,
+    "qualifying_24_byte_records": 939,
+    "939_distinct_parents_match": true,
+    "939_check_distinct_parents": 939,
+    "939_identical_half_count": 939,
+    "candidate_positions": [
+      {
+        "position": 17,
+        "distribution": {
+          "bf": 5507
+        },
+        "winner": "bf",
+        "supporting_records": 5507,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 5507
+      },
+      {
+        "position": 18,
+        "distribution": {
+          "2d": 4930
+        },
+        "winner": "2d",
+        "supporting_records": 4930,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4930
+      },
+      {
+        "position": 19,
+        "distribution": {
+          "81": 4930
+        },
+        "winner": "81",
+        "supporting_records": 4930,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4930
+      },
+      {
+        "position": 20,
+        "distribution": {
+          "80": 4165
+        },
+        "winner": "80",
+        "supporting_records": 4165,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4165
+      },
+      {
+        "position": 21,
+        "distribution": {
+          "8c": 4165
+        },
+        "winner": "8c",
+        "supporting_records": 4165,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 4165
+      },
+      {
+        "position": 22,
+        "distribution": {
+          "6f": 3214
+        },
+        "winner": "6f",
+        "supporting_records": 3214,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 3214
+      },
+      {
+        "position": 23,
+        "distribution": {
+          "8a": 3214
+        },
+        "winner": "8a",
+        "supporting_records": 3214,
+        "contradictory_votes": 0,
+        "distinct_primary_parents": 3214
+      }
+    ]
+  },
+  "by_family": {
+    "18411a": {
+      "record_count": 8746,
+      "classifications": {
+        "partially_decoded_records": 8550,
+        "records_with_numeric_suffix_observation": 450,
+        "completely_decoded_records": 196,
+        "verified_envelope_boundary_two_halves": 196,
+        "second_initial_fe_observed": 2158,
+        "second_half_not_observable": 4607,
+        "payload_length_ge24": 4607,
+        "two_complete_identical_halves": 54,
+        "records_containing_f4": 387,
+        "odd_payload_lengths": 947
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403396,
+            "primary_ordinal": 152,
+            "source_offset": 416495807,
+            "payload_length": 20,
+            "known_payload_length": 11,
+            "payload_hex": "251456db3a9c60259bc5ca5ebc41c81d04d2148c",
+            "known_hex": "1530303046726f6e746515"
+          },
+          {
+            "record_ordinal": 403402,
+            "primary_ordinal": 105340,
+            "source_offset": 416495951,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98df04daf17f9794",
+            "known_hex": "535ffe347834fe347834"
+          },
+          {
+            "record_ordinal": 403407,
+            "primary_ordinal": 106280,
+            "source_offset": 416496043,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "637b98d725103312",
+            "known_hex": "535ffe3c59fe3c59"
+          },
+          {
+            "record_ordinal": 403412,
+            "primary_ordinal": 105347,
+            "source_offset": 416496133,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "637b98d70e103339",
+            "known_hex": "535ffe3c72fe3c72"
+          },
+          {
+            "record_ordinal": 403430,
+            "primary_ordinal": 102551,
+            "source_offset": 416496551,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa4ddbf10ade95",
+            "known_hex": "535ffe413135fe413135"
+          },
+          {
+            "record_ordinal": 403432,
+            "primary_ordinal": 102553,
+            "source_offset": 416496591,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa4dd6f10ade98",
+            "known_hex": "535ffe413138fe413138"
+          },
+          {
+            "record_ordinal": 403459,
+            "primary_ordinal": 102577,
+            "source_offset": 416497129,
+            "payload_length": 16,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa3dc0591dc15e9e2fa227d841",
+            "known_hex": "535ffe41412e56562efe41"
+          },
+          {
+            "record_ordinal": 403476,
+            "primary_ordinal": 102596,
+            "source_offset": 416497481,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa3fa8f10aace6",
+            "known_hex": "535ffe414346fe414346"
+          },
+          {
+            "record_ordinal": 403483,
+            "primary_ordinal": 102605,
+            "source_offset": 416497641,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa3fa05a1911e19c20d923",
+            "known_hex": "535ffe41434e5552fe4143"
+          },
+          {
+            "record_ordinal": 403515,
+            "primary_ordinal": 102637,
+            "source_offset": 416498351,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa39adf10aaae3",
+            "known_hex": "535ffe414543fe414543"
+          },
+          {
+            "record_ordinal": 403534,
+            "primary_ordinal": 102665,
+            "source_offset": 416498775,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa3bac4bb5aee79d2a",
+            "known_hex": "535ffe41474244fe414742"
+          },
+          {
+            "record_ordinal": 403562,
+            "primary_ordinal": 102693,
+            "source_offset": 416499399,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa35adf10aa6e3",
+            "known_hex": "535ffe414943fe414943"
+          },
+          {
+            "record_ordinal": 403564,
+            "primary_ordinal": 102700,
+            "source_offset": 416499443,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa35aa40b5aee99b21",
+            "known_hex": "535ffe4149444ffe414944"
+          },
+          {
+            "record_ordinal": 403570,
+            "primary_ordinal": 102703,
+            "source_offset": 416499575,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa35abf10aa6e5",
+            "known_hex": "535ffe414945fe414945"
+          },
+          {
+            "record_ordinal": 403595,
+            "primary_ordinal": 102736,
+            "source_offset": 416500121,
+            "payload_length": 20,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa30a75b0aa3e99e90cd3dc73b2af029a8",
+            "known_hex": "535ffe414c4954414c4941"
+          },
+          {
+            "record_ordinal": 403596,
+            "primary_ordinal": 102734,
+            "source_offset": 416500151,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa30a7f10aa3e9",
+            "known_hex": "535ffe414c49fe414c49"
+          },
+          {
+            "record_ordinal": 403615,
+            "primary_ordinal": 102766,
+            "source_offset": 416500561,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa31bef10aa2f0",
+            "known_hex": "535ffe414d50fe414d50"
+          },
+          {
+            "record_ordinal": 403619,
+            "primary_ordinal": 102769,
+            "source_offset": 416500645,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "637b98aa31baf10aa2f4",
+            "known_hex": "535ffe414d54fe414d54"
+          },
+          {
+            "record_ordinal": 403667,
+            "primary_ordinal": 102821,
+            "source_offset": 416501735,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa32be4e0811e1913ecd32",
+            "known_hex": "535ffe414e504143fe414e"
+          },
+          {
+            "record_ordinal": 403703,
+            "primary_ordinal": 102865,
+            "source_offset": 416502503,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "637b98aa2eaf41b5aef29e20",
+            "known_hex": "535ffe4152414efe415241"
+          }
+        ]
+      }
+    },
+    "c57fc9": {
+      "record_count": 8754,
+      "classifications": {
+        "completely_decoded_records": 204,
+        "verified_envelope_boundary_two_halves": 202,
+        "second_initial_fe_observed": 2198,
+        "records_with_numeric_suffix_observation": 446,
+        "partially_decoded_records": 8550,
+        "second_half_not_observable": 4655,
+        "payload_length_ge24": 4655,
+        "records_containing_f4": 440,
+        "odd_payload_lengths": 861,
+        "two_complete_identical_halves": 74
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403397,
+            "primary_ordinal": 103634,
+            "source_offset": 416495837,
+            "payload_length": 6,
+            "known_payload_length": 6,
+            "payload_hex": "e4b17073c0ee",
+            "known_hex": "535ffe26fe26"
+          },
+          {
+            "record_ordinal": 403420,
+            "primary_ordinal": 102579,
+            "source_offset": 416496343,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b17014118a72380499",
+            "known_hex": "535ffe412f42fe412f42"
+          },
+          {
+            "record_ordinal": 403446,
+            "primary_ordinal": 102566,
+            "source_offset": 416496883,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b170140cf1723819e2",
+            "known_hex": "535ffe413239fe413239"
+          },
+          {
+            "record_ordinal": 403487,
+            "primary_ordinal": 102608,
+            "source_offset": 416497731,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b170147d9b72386888",
+            "known_hex": "535ffe414353fe414353"
+          },
+          {
+            "record_ordinal": 403490,
+            "primary_ordinal": 102611,
+            "source_offset": 416497793,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b170147d9d7238688e",
+            "known_hex": "535ffe414355fe414355"
+          },
+          {
+            "record_ordinal": 403493,
+            "primary_ordinal": 102614,
+            "source_offset": 416497851,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147a89cf30d59a5875ef59",
+            "known_hex": "535ffe4144414349fe4144"
+          },
+          {
+            "record_ordinal": 403494,
+            "primary_ordinal": 102613,
+            "source_offset": 416497875,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147a89cf876a9f5d77",
+            "known_hex": "535ffe41444143fe414441"
+          },
+          {
+            "record_ordinal": 403505,
+            "primary_ordinal": 102627,
+            "source_offset": 416498137,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147a87cf876a9f5377",
+            "known_hex": "535ffe41444f43fe41444f"
+          },
+          {
+            "record_ordinal": 403509,
+            "primary_ordinal": 102633,
+            "source_offset": 416498221,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147a9bc0876a9f4f78",
+            "known_hex": "535ffe4144534cfe414453"
+          },
+          {
+            "record_ordinal": 403532,
+            "primary_ordinal": 102664,
+            "source_offset": 416498733,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147989d8876a9c5d60",
+            "known_hex": "535ffe41474154fe414741"
+          },
+          {
+            "record_ordinal": 403551,
+            "primary_ordinal": 102686,
+            "source_offset": 416499157,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147789ce876a925d76",
+            "known_hex": "535ffe41494142fe414941"
+          },
+          {
+            "record_ordinal": 403555,
+            "primary_ordinal": 102685,
+            "source_offset": 416499245,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b1701477897238629a",
+            "known_hex": "535ffe414941fe414941"
+          },
+          {
+            "record_ordinal": 403563,
+            "primary_ordinal": 102699,
+            "source_offset": 416499419,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "e4b17014778cc838d59a5570e851",
+            "known_hex": "535ffe4149444441fe4149"
+          },
+          {
+            "record_ordinal": 403573,
+            "primary_ordinal": 102709,
+            "source_offset": 416499637,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147785cd876a925175",
+            "known_hex": "535ffe41494d41fe41494d"
+          },
+          {
+            "record_ordinal": 403582,
+            "primary_ordinal": 102717,
+            "source_offset": 416499829,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b17014779ac9876a924e71",
+            "known_hex": "535ffe41495245fe414952"
+          },
+          {
+            "record_ordinal": 403586,
+            "primary_ordinal": 102722,
+            "source_offset": 416499921,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b17014779bc5876a924f7d",
+            "known_hex": "535ffe41495349fe414953"
+          },
+          {
+            "record_ordinal": 403603,
+            "primary_ordinal": 102748,
+            "source_offset": 416500301,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e4b1701473897238669a",
+            "known_hex": "535ffe414d41fe414d41"
+          },
+          {
+            "record_ordinal": 403613,
+            "primary_ordinal": 102764,
+            "source_offset": 416500515,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147386d9876a965261",
+            "known_hex": "535ffe414d4e55fe414d4e"
+          },
+          {
+            "record_ordinal": 403622,
+            "primary_ordinal": 102776,
+            "source_offset": 416500703,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147089cd30d59a5275ed59",
+            "known_hex": "535ffe414e414149fe414e"
+          },
+          {
+            "record_ordinal": 403651,
+            "primary_ordinal": 102802,
+            "source_offset": 416501359,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "e4b170147081cf876a955577",
+            "known_hex": "535ffe414e4943fe414e49"
+          }
+        ]
+      }
+    },
+    "6855b7": {
+      "record_count": 8697,
+      "classifications": {
+        "partially_decoded_records": 8391,
+        "second_half_not_observable": 3563,
+        "payload_length_ge24": 4666,
+        "completely_decoded_records": 306,
+        "verified_envelope_boundary_two_halves": 303,
+        "second_initial_fe_observed": 2972,
+        "records_with_numeric_suffix_observation": 673,
+        "odd_payload_lengths": 949,
+        "two_complete_identical_halves": 129,
+        "records_containing_f4": 598,
+        "similar_nonidentical_halves": 2
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403398,
+            "primary_ordinal": 106180,
+            "source_offset": 416495853,
+            "payload_length": 28,
+            "known_payload_length": 12,
+            "payload_hex": "e19abda9b5437bf1832646b49e376265642bc6fa77bab4eafda0e244",
+            "known_hex": "535ffe285669766129205645"
+          },
+          {
+            "record_ordinal": 403409,
+            "primary_ordinal": 104700,
+            "source_offset": 416496079,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "e19abdbd84d431f7",
+            "known_hex": "535ffe3c67fe3c67"
+          },
+          {
+            "record_ordinal": 403438,
+            "primary_ordinal": 102558,
+            "source_offset": 416496709,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e19abdc0d119f3d19835",
+            "known_hex": "535ffe413233fe413233"
+          },
+          {
+            "record_ordinal": 403444,
+            "primary_ordinal": 102564,
+            "source_offset": 416496843,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e19abdc0d11df3d19831",
+            "known_hex": "535ffe413237fe413237"
+          },
+          {
+            "record_ordinal": 403463,
+            "primary_ordinal": 102574,
+            "source_offset": 416497217,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0a27a446eeb4740b8",
+            "known_hex": "535ffe41415049fe41415049"
+          },
+          {
+            "record_ordinal": 403468,
+            "primary_ordinal": 102584,
+            "source_offset": 416497319,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0a169496eeb4453b5",
+            "known_hex": "535ffe41424344fe41424344"
+          },
+          {
+            "record_ordinal": 403470,
+            "primary_ordinal": 102585,
+            "source_offset": 416497361,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e19abdc0a163f3d1e84f",
+            "known_hex": "535ffe414249fe414249"
+          },
+          {
+            "record_ordinal": 403472,
+            "primary_ordinal": 102588,
+            "source_offset": 416497401,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e19abdc0a179f3d1e855",
+            "known_hex": "535ffe414253fe414253"
+          },
+          {
+            "record_ordinal": 403492,
+            "primary_ordinal": 102589,
+            "source_offset": 416497833,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "e19abdc0a0d44cd3",
+            "known_hex": "535ffe4143fe4143"
+          },
+          {
+            "record_ordinal": 403503,
+            "primary_ordinal": 102625,
+            "source_offset": 416498095,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0a767426eeb425dbe",
+            "known_hex": "535ffe41444d4ffe41444d4f"
+          },
+          {
+            "record_ordinal": 403512,
+            "primary_ordinal": 102635,
+            "source_offset": 416498285,
+            "payload_length": 18,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0a77f5ed2ef40eeb0882678d9093b",
+            "known_hex": "535ffe41445553424546fe41"
+          },
+          {
+            "record_ordinal": 403543,
+            "primary_ordinal": 102677,
+            "source_offset": 416498985,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0a4635d6eeb4159a1",
+            "known_hex": "535ffe41474950fe41474950"
+          },
+          {
+            "record_ordinal": 403591,
+            "primary_ordinal": 102684,
+            "source_offset": 416500025,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "e19abdc0aad44cd9",
+            "known_hex": "535ffe4149fe4149"
+          },
+          {
+            "record_ordinal": 403593,
+            "primary_ordinal": 102732,
+            "source_offset": 416500061,
+            "payload_length": 26,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0af6c4cb8f8697d94a35ad5da003beea444fcf9d9d7db",
+            "known_hex": "535ffe414c464128526f6d65"
+          },
+          {
+            "record_ordinal": 403628,
+            "primary_ordinal": 102781,
+            "source_offset": 416500839,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0ad6b5b6eeb4851a7",
+            "known_hex": "535ffe414e4156fe414e4156"
+          },
+          {
+            "record_ordinal": 403634,
+            "primary_ordinal": 102787,
+            "source_offset": 416500967,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0ad69446eeb4853b8",
+            "known_hex": "535ffe414e4349fe414e4349"
+          },
+          {
+            "record_ordinal": 403653,
+            "primary_ordinal": 102805,
+            "source_offset": 416501405,
+            "payload_length": 16,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0ad6349d5e6f851bf85376ed7",
+            "known_hex": "535ffe414e4944454cfe414e"
+          },
+          {
+            "record_ordinal": 403656,
+            "primary_ordinal": 102809,
+            "source_offset": 416501477,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0ad63406eeb4859bc",
+            "known_hex": "535ffe414e494dfe414e494d"
+          },
+          {
+            "record_ordinal": 403675,
+            "primary_ordinal": 102829,
+            "source_offset": 416501919,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e19abdc0ad794c6eeb4843b0",
+            "known_hex": "535ffe414e5341fe414e5341"
+          },
+          {
+            "record_ordinal": 403685,
+            "primary_ordinal": 102772,
+            "source_offset": 416502139,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "e19abdc0add44cde",
+            "known_hex": "535ffe414efe414e"
+          }
+        ]
+      }
+    },
+    "0fffe8": {
+      "record_count": 8714,
+      "classifications": {
+        "completely_decoded_records": 349,
+        "verified_envelope_boundary_two_halves": 348,
+        "second_initial_fe_observed": 4072,
+        "records_with_numeric_suffix_observation": 921,
+        "partially_decoded_records": 8365,
+        "payload_length_ge24": 4635,
+        "second_half_not_observable": 2513,
+        "odd_payload_lengths": 891,
+        "records_containing_f4": 785,
+        "two_complete_identical_halves": 136
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403399,
+            "primary_ordinal": 104877,
+            "source_offset": 416495891,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64feb80f75237037b6c28",
+            "known_hex": "535ffe286e2e29fe286e2e29"
+          },
+          {
+            "record_ordinal": 403401,
+            "primary_ordinal": 104046,
+            "source_offset": 416495931,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64ff7b99d85fd7c51",
+            "known_hex": "535ffe345744fe345744"
+          },
+          {
+            "record_ordinal": 403408,
+            "primary_ordinal": 102533,
+            "source_offset": 416496061,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "e3e64fff8f2747a8",
+            "known_hex": "535ffe3c61fe3c61"
+          },
+          {
+            "record_ordinal": 403426,
+            "primary_ordinal": 102546,
+            "source_offset": 416496471,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82dfe885881a24",
+            "known_hex": "535ffe413131fe413131"
+          },
+          {
+            "record_ordinal": 403440,
+            "primary_ordinal": 102560,
+            "source_offset": 416496749,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82dcec85881920",
+            "known_hex": "535ffe413235fe413235"
+          },
+          {
+            "record_ordinal": 403475,
+            "primary_ordinal": 102595,
+            "source_offset": 416497459,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82ad9c3a376a560740",
+            "known_hex": "535ffe41434541fe41434541"
+          },
+          {
+            "record_ordinal": 403496,
+            "primary_ordinal": 102615,
+            "source_offset": 416497919,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82aa9a85886f56",
+            "known_hex": "535ffe414443fe414443"
+          },
+          {
+            "record_ordinal": 403522,
+            "primary_ordinal": 102649,
+            "source_offset": 416498511,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82a89e85886d52",
+            "known_hex": "535ffe414647fe414647"
+          },
+          {
+            "record_ordinal": 403549,
+            "primary_ordinal": 102683,
+            "source_offset": 416499119,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82a6968588635a",
+            "known_hex": "535ffe41484ffe41484f"
+          },
+          {
+            "record_ordinal": 403552,
+            "primary_ordinal": 102687,
+            "source_offset": 416499179,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a79838376a5c0342",
+            "known_hex": "535ffe41494143fe41494143"
+          },
+          {
+            "record_ordinal": 403587,
+            "primary_ordinal": 102723,
+            "source_offset": 416499943,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a78a36376a5c114c",
+            "known_hex": "535ffe4149534dfe4149534d"
+          },
+          {
+            "record_ordinal": 403597,
+            "primary_ordinal": 102738,
+            "source_offset": 416500171,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "e3e64f82a297328a64eb034d9f68f69d",
+            "known_hex": "535ffe414c4e49434ffe414c4e"
+          },
+          {
+            "record_ordinal": 403602,
+            "primary_ordinal": 102750,
+            "source_offset": 416500279,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a3982f376a580355",
+            "known_hex": "535ffe414d4154fe414d4154"
+          },
+          {
+            "record_ordinal": 403625,
+            "primary_ordinal": 102778,
+            "source_offset": 416500773,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a09838376a5b0342",
+            "known_hex": "535ffe414e4143fe414e4143"
+          },
+          {
+            "record_ordinal": 403631,
+            "primary_ordinal": 102784,
+            "source_offset": 416500901,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a09a3a376a5b0140",
+            "known_hex": "535ffe414e4341fe414e4341"
+          },
+          {
+            "record_ordinal": 403642,
+            "primary_ordinal": 102794,
+            "source_offset": 416501143,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "e3e64f82a09f3d8878eb034f9767f481",
+            "known_hex": "535ffe414e46464153fe414e46"
+          },
+          {
+            "record_ordinal": 403649,
+            "primary_ordinal": 102800,
+            "source_offset": 416501313,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a0903a376a5b0b40",
+            "known_hex": "535ffe414e4941fe414e4941"
+          },
+          {
+            "record_ordinal": 403670,
+            "primary_ordinal": 102824,
+            "source_offset": 416501807,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "e3e64f82a0893f80d5540c519568",
+            "known_hex": "535ffe414e504449fe414e5044"
+          },
+          {
+            "record_ordinal": 403678,
+            "primary_ordinal": 102832,
+            "source_offset": 416501983,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "e3e64f82a08d3e376a5b1644",
+            "known_hex": "535ffe414e5445fe414e5445"
+          },
+          {
+            "record_ordinal": 403691,
+            "primary_ordinal": 102845,
+            "source_offset": 416502257,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "e3e64f82be9885887b54",
+            "known_hex": "535ffe415041fe415041"
+          }
+        ]
+      }
+    },
+    "8ae10a": {
+      "record_count": 8703,
+      "classifications": {
+        "completely_decoded_records": 320,
+        "verified_envelope_boundary_two_halves": 315,
+        "second_initial_fe_observed": 4055,
+        "records_with_numeric_suffix_observation": 894,
+        "partially_decoded_records": 8383,
+        "second_half_not_observable": 2473,
+        "payload_length_ge24": 4628,
+        "odd_payload_lengths": 905,
+        "records_containing_f4": 775,
+        "two_complete_identical_halves": 140,
+        "similar_nonidentical_halves": 1
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403400,
+            "primary_ordinal": 104698,
+            "source_offset": 416495913,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "9ba441450ade2829",
+            "known_hex": "535ffe334dfe334d"
+          },
+          {
+            "record_ordinal": 403530,
+            "primary_ordinal": 102646,
+            "source_offset": 416498693,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "9ba4413701de5a22",
+            "known_hex": "535ffe4146fe4146"
+          },
+          {
+            "record_ordinal": 403544,
+            "primary_ordinal": 102678,
+            "source_offset": 416499007,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "9ba441370069489ac8f2acae",
+            "known_hex": "535ffe41474953fe41474953"
+          },
+          {
+            "record_ordinal": 403556,
+            "primary_ordinal": 102691,
+            "source_offset": 416499265,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "9ba441370e625a9ac8fca7bc",
+            "known_hex": "535ffe41494241fe41494241"
+          },
+          {
+            "record_ordinal": 403561,
+            "primary_ordinal": 102697,
+            "source_offset": 416499373,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "9ba441370e634921dd4ba4b40b07a257",
+            "known_hex": "535ffe414943524554fe414943"
+          },
+          {
+            "record_ordinal": 403579,
+            "primary_ordinal": 102715,
+            "source_offset": 416499765,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "9ba441370e70489ac8fcb5ae",
+            "known_hex": "535ffe41495053fe41495053"
+          },
+          {
+            "record_ordinal": 403584,
+            "primary_ordinal": 102720,
+            "source_offset": 416499873,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "9ba441370e735825dd4ba4b41b16a657",
+            "known_hex": "535ffe414953434154fe414953"
+          },
+          {
+            "record_ordinal": 403588,
+            "primary_ordinal": 102719,
+            "source_offset": 416499965,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "9ba441370e73e525c0e6",
+            "known_hex": "535ffe414953fe414953"
+          },
+          {
+            "record_ordinal": 403614,
+            "primary_ordinal": 102765,
+            "source_offset": 416500537,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "9ba441370a6f582b77f4a8b20b1a",
+            "known_hex": "535ffe414d4f434ffe414d4f43"
+          },
+          {
+            "record_ordinal": 403664,
+            "primary_ordinal": 102819,
+            "source_offset": 416501669,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "9ba44137096d522877f4abb00119",
+            "known_hex": "535ffe414e4d494cfe414e4d49"
+          },
+          {
+            "record_ordinal": 403679,
+            "primary_ordinal": 102831,
+            "source_offset": 416502005,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "9ba441370974e525c7e1",
+            "known_hex": "535ffe414e54fe414e54"
+          },
+          {
+            "record_ordinal": 403716,
+            "primary_ordinal": 102860,
+            "source_offset": 416502783,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "9ba4413715de5a36",
+            "known_hex": "535ffe4152fe4152"
+          },
+          {
+            "record_ordinal": 403741,
+            "primary_ordinal": 102915,
+            "source_offset": 416503339,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "9ba4413714735a3477f4b6ae0905",
+            "known_hex": "535ffe4153534150fe41535341"
+          },
+          {
+            "record_ordinal": 403747,
+            "primary_ordinal": 102921,
+            "source_offset": 416503515,
+            "payload_length": 18,
+            "known_payload_length": 13,
+            "payload_hex": "9ba4413714735230c6f91bbc1b06ae573634",
+            "known_hex": "535ffe41535349544f4cfe4153"
+          },
+          {
+            "record_ordinal": 403757,
+            "primary_ordinal": 102940,
+            "source_offset": 416503811,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "9ba4413713003d44dd4ba4a96873c757",
+            "known_hex": "535ffe415420262054fe415420"
+          },
+          {
+            "record_ordinal": 403760,
+            "primary_ordinal": 102937,
+            "source_offset": 416503881,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "9ba441371361559ac8e1a4b3",
+            "known_hex": "535ffe4154414efe4154414e"
+          },
+          {
+            "record_ordinal": 403768,
+            "primary_ordinal": 102946,
+            "source_offset": 416504045,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "9ba441371372e525dde7",
+            "known_hex": "535ffe415452fe415452"
+          },
+          {
+            "record_ordinal": 403779,
+            "primary_ordinal": 102959,
+            "source_offset": 416504293,
+            "payload_length": 28,
+            "known_payload_length": 13,
+            "payload_hex": "9ba4413712743529c0fbcbaf0116c9fd382daf7e7468322eefddf48b",
+            "known_hex": "535ffe4155542e4d494e2e5249"
+          },
+          {
+            "record_ordinal": 403794,
+            "primary_ordinal": 102590,
+            "source_offset": 416504623,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "9ba4413724de5a07",
+            "known_hex": "535ffe4163fe4163"
+          },
+          {
+            "record_ordinal": 403798,
+            "primary_ordinal": 102730,
+            "source_offset": 416504701,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "9ba441372b41359ac8d984d3",
+            "known_hex": "535ffe416c612efe416c612e"
+          }
+        ]
+      }
+    },
+    "e1b405": {
+      "record_count": 8644,
+      "classifications": {
+        "completely_decoded_records": 362,
+        "verified_envelope_boundary_two_halves": 360,
+        "second_initial_fe_observed": 4103,
+        "partially_decoded_records": 8282,
+        "records_with_numeric_suffix_observation": 926,
+        "second_half_not_observable": 2396,
+        "payload_length_ge24": 4474,
+        "records_containing_f4": 746,
+        "two_complete_identical_halves": 155,
+        "odd_payload_lengths": 888,
+        "similar_nonidentical_halves": 2
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403403,
+            "primary_ordinal": 105469,
+            "source_offset": 416495971,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "3e4ebf3b6ae368b2",
+            "known_hex": "535ffe3c44fe3c44"
+          },
+          {
+            "record_ordinal": 403415,
+            "primary_ordinal": 102639,
+            "source_offset": 416496187,
+            "payload_length": 18,
+            "known_payload_length": 13,
+            "payload_hex": "3e4ebf46003011d8e1a91ccfd96682f566b2",
+            "known_hex": "535ffe412e2d452e462efe412e"
+          },
+          {
+            "record_ordinal": 403422,
+            "primary_ordinal": 102861,
+            "source_offset": 416496387,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf46014faab788d5",
+            "known_hex": "535ffe412f52fe412f52"
+          },
+          {
+            "record_ordinal": 403428,
+            "primary_ordinal": 102549,
+            "source_offset": 416496511,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf461f2eaab796b4",
+            "known_hex": "535ffe413133fe413133"
+          },
+          {
+            "record_ordinal": 403439,
+            "primary_ordinal": 102559,
+            "source_offset": 416496729,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf461c29aab795b3",
+            "known_hex": "535ffe413234fe413234"
+          },
+          {
+            "record_ordinal": 403448,
+            "primary_ordinal": 102567,
+            "source_offset": 416496921,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf461d2daab794b7",
+            "known_hex": "535ffe413330fe413330"
+          },
+          {
+            "record_ordinal": 403451,
+            "primary_ordinal": 102537,
+            "source_offset": 416496981,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "3e4ebf461de315c5",
+            "known_hex": "535ffe4133fe4133"
+          },
+          {
+            "record_ordinal": 403458,
+            "primary_ordinal": 102544,
+            "source_offset": 416497111,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "3e4ebf4617e315cf",
+            "known_hex": "535ffe4139fe4139"
+          },
+          {
+            "record_ordinal": 403508,
+            "primary_ordinal": 102632,
+            "source_offset": 416498199,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "3e4ebf466a4e1d08e6c3b1c7",
+            "known_hex": "535ffe41445349fe41445349"
+          },
+          {
+            "record_ordinal": 403539,
+            "primary_ordinal": 102673,
+            "source_offset": 416498893,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "3e4ebf46695807b5ee79a3c9b2188492",
+            "known_hex": "535ffe414745534349fe414745"
+          },
+          {
+            "record_ordinal": 403546,
+            "primary_ordinal": 102675,
+            "source_offset": 416499061,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf466954aab7e0ce",
+            "known_hex": "535ffe414749fe414749"
+          },
+          {
+            "record_ordinal": 403568,
+            "primary_ordinal": 102704,
+            "source_offset": 416499531,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "3e4ebf4667581508e6cea7cf",
+            "known_hex": "535ffe41494541fe41494541"
+          },
+          {
+            "record_ordinal": 403574,
+            "primary_ordinal": 102708,
+            "source_offset": 416499659,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf466750aab7eeca",
+            "known_hex": "535ffe41494dfe41494d"
+          },
+          {
+            "record_ordinal": 403576,
+            "primary_ordinal": 102712,
+            "source_offset": 416499699,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "3e4ebf46674d1508e6ceb2cf",
+            "known_hex": "535ffe41495041fe41495041"
+          },
+          {
+            "record_ordinal": 403589,
+            "primary_ordinal": 102724,
+            "source_offset": 416499985,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf466749aab7eed3",
+            "known_hex": "535ffe414954fe414954"
+          },
+          {
+            "record_ordinal": 403612,
+            "primary_ordinal": 102761,
+            "source_offset": 416500493,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "3e4ebf4663501508e6caafcf",
+            "known_hex": "535ffe414d4d41fe414d4d41"
+          },
+          {
+            "record_ordinal": 403621,
+            "primary_ordinal": 102744,
+            "source_offset": 416500685,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "3e4ebf4663e315bb",
+            "known_hex": "535ffe414dfe414d"
+          },
+          {
+            "record_ordinal": 403627,
+            "primary_ordinal": 102780,
+            "source_offset": 416500817,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "3e4ebf46605c0708e6c9a3dd",
+            "known_hex": "535ffe414e4153fe414e4153"
+          },
+          {
+            "record_ordinal": 403658,
+            "primary_ordinal": 102811,
+            "source_offset": 416501523,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "3e4ebf46605400b759c6acc7a30a",
+            "known_hex": "535ffe414e495441fe414e4954"
+          },
+          {
+            "record_ordinal": 403696,
+            "primary_ordinal": 102850,
+            "source_offset": 416502365,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "3e4ebf467e54aab7f7ce",
+            "known_hex": "535ffe415049fe415049"
+          }
+        ]
+      }
+    },
+    "47ad81": {
+      "record_count": 8606,
+      "classifications": {
+        "completely_decoded_records": 542,
+        "verified_envelope_boundary_two_halves": 532,
+        "second_initial_fe_observed": 5460,
+        "records_with_numeric_suffix_observation": 1313,
+        "partially_decoded_records": 8064,
+        "payload_length_ge24": 4579,
+        "records_containing_f4": 1003,
+        "odd_payload_lengths": 919,
+        "two_complete_identical_halves": 333,
+        "second_half_not_observable": 1084,
+        "similar_nonidentical_halves": 2
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403404,
+            "primary_ordinal": 103635,
+            "source_offset": 416495989,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0da8b515d3310089",
+            "known_hex": "535ffe3c45fe3c45"
+          },
+          {
+            "record_ordinal": 403410,
+            "primary_ordinal": 104586,
+            "source_offset": 416496097,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0da8b515fc3100a6",
+            "known_hex": "535ffe3c6afe3c6a"
+          },
+          {
+            "record_ordinal": 403423,
+            "primary_ordinal": 102534,
+            "source_offset": 416496407,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0da8b568a6317dfc",
+            "known_hex": "535ffe4130fe4130"
+          },
+          {
+            "record_ordinal": 403454,
+            "primary_ordinal": 102540,
+            "source_offset": 416497039,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0da8b568a3317df9",
+            "known_hex": "535ffe4135fe4135"
+          },
+          {
+            "record_ordinal": 403462,
+            "primary_ordinal": 102572,
+            "source_offset": 416497197,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568d782c28d85b4",
+            "known_hex": "535ffe41414dfe41414d"
+          },
+          {
+            "record_ordinal": 403474,
+            "primary_ordinal": 102593,
+            "source_offset": 416497439,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568d58cc28d87ba",
+            "known_hex": "535ffe414343fe414343"
+          },
+          {
+            "record_ordinal": 403486,
+            "primary_ordinal": 102607,
+            "source_offset": 416497709,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568d59d753285baa1a8",
+            "known_hex": "535ffe41435249fe41435249"
+          },
+          {
+            "record_ordinal": 403533,
+            "primary_ordinal": 102662,
+            "source_offset": 416498755,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568d18ec28d83b8",
+            "known_hex": "535ffe414741fe414741"
+          },
+          {
+            "record_ordinal": 403536,
+            "primary_ordinal": 102666,
+            "source_offset": 416498819,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568d18cc28d83ba",
+            "known_hex": "535ffe414743fe414743"
+          },
+          {
+            "record_ordinal": 403565,
+            "primary_ordinal": 102701,
+            "source_offset": 416499465,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "0da8b568df8b6e833ab8baa563f6",
+            "known_hex": "535ffe414944524ffe414944524f"
+          },
+          {
+            "record_ordinal": 403566,
+            "primary_ordinal": 102702,
+            "source_offset": 416499489,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568df8b6f3285b0b7b2",
+            "known_hex": "535ffe41494453fe41494453"
+          },
+          {
+            "record_ordinal": 403590,
+            "primary_ordinal": 102725,
+            "source_offset": 416500005,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568df99c28d8daf",
+            "known_hex": "535ffe414956fe414956"
+          },
+          {
+            "record_ordinal": 403592,
+            "primary_ordinal": 102726,
+            "source_offset": 416500043,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0da8b568dd317d87",
+            "known_hex": "535ffe414bfe414b"
+          },
+          {
+            "record_ordinal": 403601,
+            "primary_ordinal": 102749,
+            "source_offset": 416500257,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568db8e7b3285b4b2a6",
+            "known_hex": "535ffe414d4147fe414d4147"
+          },
+          {
+            "record_ordinal": 403617,
+            "primary_ordinal": 102767,
+            "source_offset": 416500603,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568db9cc28d89aa",
+            "known_hex": "535ffe414d53fe414d53"
+          },
+          {
+            "record_ordinal": 403624,
+            "primary_ordinal": 102775,
+            "source_offset": 416500751,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568d88e7d3285b7b2a0",
+            "known_hex": "535ffe414e4141fe414e4141"
+          },
+          {
+            "record_ordinal": 403629,
+            "primary_ordinal": 102774,
+            "source_offset": 416500861,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568d88ec28d8ab8",
+            "known_hex": "535ffe414e41fe414e41"
+          },
+          {
+            "record_ordinal": 403644,
+            "primary_ordinal": 102795,
+            "source_offset": 416501193,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568d889753285b7b5a8",
+            "known_hex": "535ffe414e4649fe414e4649"
+          },
+          {
+            "record_ordinal": 403704,
+            "primary_ordinal": 102863,
+            "source_offset": 416502525,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "0da8b568c48ec28d96b8",
+            "known_hex": "535ffe415241fe415241"
+          },
+          {
+            "record_ordinal": 403707,
+            "primary_ordinal": 102872,
+            "source_offset": 416502589,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "0da8b568c48c733285abb0ae",
+            "known_hex": "535ffe4152434ffe4152434f"
+          }
+        ]
+      }
+    },
+    "2315ad": {
+      "record_count": 8766,
+      "classifications": {
+        "completely_decoded_records": 348,
+        "verified_envelope_boundary_two_halves": 344,
+        "second_initial_fe_observed": 4118,
+        "partially_decoded_records": 8418,
+        "records_with_numeric_suffix_observation": 900,
+        "payload_length_ge24": 4593,
+        "second_half_not_observable": 2536,
+        "records_containing_f4": 769,
+        "two_complete_identical_halves": 141,
+        "odd_payload_lengths": 908,
+        "similar_nonidentical_halves": 1
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403405,
+            "primary_ordinal": 104585,
+            "source_offset": 416496007,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "4f8a15642ccbbf1b",
+            "known_hex": "535ffe3c4cfe3c4c"
+          },
+          {
+            "record_ordinal": 403442,
+            "primary_ordinal": 102563,
+            "source_offset": 416496797,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a15195203ac16d6c754ed716f9f3d",
+            "known_hex": "535ffe4132362f4137fe413236"
+          },
+          {
+            "record_ordinal": 403456,
+            "primary_ordinal": 102542,
+            "source_offset": 416497075,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "4f8a151957cbc260",
+            "known_hex": "535ffe4137fe4137"
+          },
+          {
+            "record_ordinal": 403460,
+            "primary_ordinal": 102571,
+            "source_offset": 416497155,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a151921747d16a078",
+            "known_hex": "535ffe414141fe414141"
+          },
+          {
+            "record_ordinal": 403464,
+            "primary_ordinal": 102576,
+            "source_offset": 416497239,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "4f8a15192166d7a9a078468b",
+            "known_hex": "535ffe41415354fe41415354"
+          },
+          {
+            "record_ordinal": 403479,
+            "primary_ordinal": 102598,
+            "source_offset": 416497545,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a1519237c7d16a270",
+            "known_hex": "535ffe414349fe414349"
+          },
+          {
+            "record_ordinal": 403484,
+            "primary_ordinal": 102603,
+            "source_offset": 416497665,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a1519237b7d16a277",
+            "known_hex": "535ffe41434efe41434e"
+          },
+          {
+            "record_ordinal": 403491,
+            "primary_ordinal": 102597,
+            "source_offset": 416497813,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a1519235d7d16a251",
+            "known_hex": "535ffe414368fe414368"
+          },
+          {
+            "record_ordinal": 403501,
+            "primary_ordinal": 102623,
+            "source_offset": 416498049,
+            "payload_length": 16,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a1519247cd014aec7549b0e139d45",
+            "known_hex": "535ffe41444953434ffe414449"
+          },
+          {
+            "record_ordinal": 403518,
+            "primary_ordinal": 102641,
+            "source_offset": 416498415,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a1519257c7d16a470",
+            "known_hex": "535ffe414549fe414549"
+          },
+          {
+            "record_ordinal": 403526,
+            "primary_ordinal": 102654,
+            "source_offset": 416498599,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a1519267bcc051f7853910812",
+            "known_hex": "535ffe41464e4f52fe41464e4f"
+          },
+          {
+            "record_ordinal": 403537,
+            "primary_ordinal": 102671,
+            "source_offset": 416498839,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a15192770c7181f78529a030f",
+            "known_hex": "535ffe414745444ffe41474544"
+          },
+          {
+            "record_ordinal": 403560,
+            "primary_ordinal": 102696,
+            "source_offset": 416499351,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "4f8a15192976c0a9a070569c",
+            "known_hex": "535ffe41494343fe41494343"
+          },
+          {
+            "record_ordinal": 403571,
+            "primary_ordinal": 102706,
+            "source_offset": 416499595,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "4f8a15192972d1a9a070528d",
+            "known_hex": "535ffe41494752fe41494752"
+          },
+          {
+            "record_ordinal": 403598,
+            "primary_ordinal": 102739,
+            "source_offset": 416500197,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "4f8a15192c7ad0a9a0755a8c",
+            "known_hex": "535ffe414c4f53fe414c4f53"
+          },
+          {
+            "record_ordinal": 403607,
+            "primary_ordinal": 102753,
+            "source_offset": 416500387,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "4f8a15192d707d16ac7c",
+            "known_hex": "535ffe414d45fe414d45"
+          },
+          {
+            "record_ordinal": 403623,
+            "primary_ordinal": 102777,
+            "source_offset": 416500727,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a15192e74c2181f785b9e060f",
+            "known_hex": "535ffe414e41414ffe414e4141"
+          },
+          {
+            "record_ordinal": 403637,
+            "primary_ordinal": 102789,
+            "source_offset": 416501031,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "4f8a15192e71caa9a0775196",
+            "known_hex": "535ffe414e4449fe414e4449"
+          },
+          {
+            "record_ordinal": 403645,
+            "primary_ordinal": 102797,
+            "source_offset": 416501215,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a15192e72c2071f785b980610",
+            "known_hex": "535ffe414e474150fe414e4741"
+          },
+          {
+            "record_ordinal": 403671,
+            "primary_ordinal": 102826,
+            "source_offset": 416501831,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "4f8a15192e65ca141f785b8f0e03",
+            "known_hex": "535ffe414e504943fe414e5049"
+          }
+        ]
+      }
+    },
+    "57c451": {
+      "record_count": 8873,
+      "classifications": {
+        "completely_decoded_records": 304,
+        "verified_envelope_boundary_two_halves": 303,
+        "second_initial_fe_observed": 4100,
+        "records_with_numeric_suffix_observation": 1009,
+        "partially_decoded_records": 8569,
+        "second_half_not_observable": 2553,
+        "payload_length_ge24": 4752,
+        "records_containing_f4": 842,
+        "odd_payload_lengths": 908,
+        "two_complete_identical_halves": 138,
+        "similar_nonidentical_halves": 1
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403406,
+            "primary_ordinal": 105343,
+            "source_offset": 416496025,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "d6d9f13defae4d48",
+            "known_hex": "535ffe3c52fe3c52"
+          },
+          {
+            "record_ordinal": 403433,
+            "primary_ordinal": 102554,
+            "source_offset": 416496611,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "d6d9f1408c698f5b6874",
+            "known_hex": "535ffe413139fe413139"
+          },
+          {
+            "record_ordinal": 403461,
+            "primary_ordinal": 102573,
+            "source_offset": 416497175,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140fc1d22e4180c1e85",
+            "known_hex": "535ffe41414d53fe41414d53"
+          },
+          {
+            "record_ordinal": 403471,
+            "primary_ordinal": 102587,
+            "source_offset": 416497381,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "d6d9f140ff1d8f5b1b00",
+            "known_hex": "535ffe41424dfe41424d"
+          },
+          {
+            "record_ordinal": 403477,
+            "primary_ordinal": 102599,
+            "source_offset": 416497501,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140fe1937e4180e1a90",
+            "known_hex": "535ffe41434946fe41434946"
+          },
+          {
+            "record_ordinal": 403478,
+            "primary_ordinal": 102600,
+            "source_offset": 416497523,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140fe1922e4180e1a85",
+            "known_hex": "535ffe41434953fe41434953"
+          },
+          {
+            "record_ordinal": 403497,
+            "primary_ordinal": 102617,
+            "source_offset": 416497939,
+            "payload_length": 18,
+            "known_payload_length": 13,
+            "payload_hex": "d6d9f140f91522490904ad97f74165b4555b",
+            "known_hex": "535ffe41444553535049fe4144"
+          },
+          {
+            "record_ordinal": 403500,
+            "primary_ordinal": 102621,
+            "source_offset": 416498025,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "d6d9f140f9193d4ea70c179fff50",
+            "known_hex": "535ffe4144494c54fe4144494c"
+          },
+          {
+            "record_ordinal": 403531,
+            "primary_ordinal": 102663,
+            "source_offset": 416498711,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140fa1138e4180a129f",
+            "known_hex": "535ffe41474149fe41474149"
+          },
+          {
+            "record_ordinal": 403557,
+            "primary_ordinal": 102692,
+            "source_offset": 416499287,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140f41222e418041185",
+            "known_hex": "535ffe41494253fe41494253"
+          },
+          {
+            "record_ordinal": 403567,
+            "primary_ordinal": 102698,
+            "source_offset": 416499511,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "d6d9f140f4148f5b1009",
+            "known_hex": "535ffe414944fe414944"
+          },
+          {
+            "record_ordinal": 403594,
+            "primary_ordinal": 102733,
+            "source_offset": 416500097,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "d6d9f140f1173e56a70c1f91fc48",
+            "known_hex": "535ffe414c474f4cfe414c474f"
+          },
+          {
+            "record_ordinal": 403604,
+            "primary_ordinal": 102751,
+            "source_offset": 416500321,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140f01436e418001791",
+            "known_hex": "535ffe414d4447fe414d4447"
+          },
+          {
+            "record_ordinal": 403666,
+            "primary_ordinal": 102814,
+            "source_offset": 416501715,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "d6d9f140f31d8f5b1700",
+            "known_hex": "535ffe414e4dfe414e4d"
+          },
+          {
+            "record_ordinal": 403669,
+            "primary_ordinal": 102823,
+            "source_offset": 416501783,
+            "payload_length": 14,
+            "known_payload_length": 13,
+            "payload_hex": "d6d9f140f300304ca70c1d86f252",
+            "known_hex": "535ffe414e504156fe414e5041"
+          },
+          {
+            "record_ordinal": 403672,
+            "primary_ordinal": 102825,
+            "source_offset": 416501855,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140f30038e41803039f",
+            "known_hex": "535ffe414e5049fe414e5049"
+          },
+          {
+            "record_ordinal": 403680,
+            "primary_ordinal": 102833,
+            "source_offset": 416502025,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140f30530e418030697",
+            "known_hex": "535ffe414e5541fe414e5541"
+          },
+          {
+            "record_ordinal": 403762,
+            "primary_ordinal": 102938,
+            "source_offset": 416503923,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "d6d9f140e9128f5b0d0f",
+            "known_hex": "535ffe415442fe415442"
+          },
+          {
+            "record_ordinal": 403795,
+            "primary_ordinal": 102638,
+            "source_offset": 416504641,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f140d81338e41828109f",
+            "known_hex": "535ffe41654349fe41654349"
+          },
+          {
+            "record_ordinal": 403840,
+            "primary_ordinal": 102996,
+            "source_offset": 416505595,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "d6d9f143ff113fe41b0f1298",
+            "known_hex": "535ffe4242414efe4242414e"
+          }
+        ]
+      }
+    },
+    "16d8d7": {
+      "record_count": 8683,
+      "classifications": {
+        "completely_decoded_records": 189,
+        "verified_envelope_boundary_two_halves": 184,
+        "second_initial_fe_observed": 2053,
+        "partially_decoded_records": 8494,
+        "odd_payload_lengths": 900,
+        "records_with_numeric_suffix_observation": 455,
+        "second_half_not_observable": 4651,
+        "payload_length_ge24": 4651,
+        "records_containing_f4": 462,
+        "two_complete_identical_halves": 62
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403411,
+            "primary_ordinal": 104988,
+            "source_offset": 416496115,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "1d9a393d6a77f7c4",
+            "known_hex": "535ffe3c6ffe3c6f"
+          },
+          {
+            "record_ordinal": 403429,
+            "primary_ordinal": 102550,
+            "source_offset": 416496531,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394034bd35ea7a23",
+            "known_hex": "535ffe413134fe413134"
+          },
+          {
+            "record_ordinal": 403480,
+            "primary_ordinal": 102601,
+            "source_offset": 416497565,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394046c582550a546d72",
+            "known_hex": "535ffe41434c49fe41434c"
+          },
+          {
+            "record_ordinal": 403489,
+            "primary_ordinal": 102609,
+            "source_offset": 416497773,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394046dd35ea0843",
+            "known_hex": "535ffe414354fe414354"
+          },
+          {
+            "record_ordinal": 403542,
+            "primary_ordinal": 102676,
+            "source_offset": 416498961,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394042c085ffb55666721958",
+            "known_hex": "535ffe4147494e54fe4147"
+          },
+          {
+            "record_ordinal": 403547,
+            "primary_ordinal": 102680,
+            "source_offset": 416499081,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394042c535ea0c5b",
+            "known_hex": "535ffe41474cfe41474c"
+          },
+          {
+            "record_ordinal": 403548,
+            "primary_ordinal": 102659,
+            "source_offset": 416499101,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "1d9a394042778aec",
+            "known_hex": "535ffe4147fe4147"
+          },
+          {
+            "record_ordinal": 403630,
+            "primary_ordinal": 102782,
+            "source_offset": 416500881,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a39404bcb35ea0555",
+            "known_hex": "535ffe414e42fe414e42"
+          },
+          {
+            "record_ordinal": 403665,
+            "primary_ordinal": 102816,
+            "source_offset": 416501693,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a39404bc482550a596c72",
+            "known_hex": "535ffe414e4d49fe414e4d"
+          },
+          {
+            "record_ordinal": 403692,
+            "primary_ordinal": 102848,
+            "source_offset": 416502277,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394055cc88550a476478",
+            "known_hex": "535ffe41504543fe415045"
+          },
+          {
+            "record_ordinal": 403710,
+            "primary_ordinal": 102874,
+            "source_offset": 416502655,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394057c035ea195e",
+            "known_hex": "535ffe415249fe415249"
+          },
+          {
+            "record_ordinal": 403714,
+            "primary_ordinal": 102881,
+            "source_offset": 416502741,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394057da35ea1944",
+            "known_hex": "535ffe415253fe415253"
+          },
+          {
+            "record_ordinal": 403731,
+            "primary_ordinal": 102903,
+            "source_offset": 416503123,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394056c087f8b55672721b5f",
+            "known_hex": "535ffe4153494c53fe4153"
+          },
+          {
+            "record_ordinal": 403737,
+            "primary_ordinal": 102910,
+            "source_offset": 416503253,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394056d984550a447174",
+            "known_hex": "535ffe4153504ffe415350"
+          },
+          {
+            "record_ordinal": 403739,
+            "primary_ordinal": 102907,
+            "source_offset": 416503299,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394056d935ea1847",
+            "known_hex": "535ffe415350fe415350"
+          },
+          {
+            "record_ordinal": 403763,
+            "primary_ordinal": 102939,
+            "source_offset": 416503943,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "1d9a394051ca35ea1f54",
+            "known_hex": "535ffe415443fe415443"
+          },
+          {
+            "record_ordinal": 403776,
+            "primary_ordinal": 102956,
+            "source_offset": 416504211,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394050da87550a427277",
+            "known_hex": "535ffe4155534cfe415553"
+          },
+          {
+            "record_ordinal": 403778,
+            "primary_ordinal": 102958,
+            "source_offset": 416504253,
+            "payload_length": 30,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394050dde5e602590f78184221a311c33fcc3dc8c2149cc7f2821a92",
+            "known_hex": "535ffe4155542e4d494e2e"
+          },
+          {
+            "record_ordinal": 403789,
+            "primary_ordinal": 102971,
+            "source_offset": 416504523,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394052c888f8b556767a145f",
+            "known_hex": "535ffe4157414353fe4157"
+          },
+          {
+            "record_ordinal": 403814,
+            "primary_ordinal": 102876,
+            "source_offset": 416505065,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "1d9a394077e0b185b55653522d22",
+            "known_hex": "535ffe4172697a2efe4172"
+          }
+        ]
+      }
+    },
+    "b4d614": {
+      "record_count": 8842,
+      "classifications": {
+        "completely_decoded_records": 66,
+        "verified_envelope_boundary_two_halves": 65,
+        "second_initial_fe_observed": 904,
+        "partially_decoded_records": 8776,
+        "second_half_not_observable": 6457,
+        "payload_length_ge24": 4662,
+        "records_with_numeric_suffix_observation": 110,
+        "records_containing_f4": 136,
+        "odd_payload_lengths": 923,
+        "two_complete_identical_halves": 21
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403413,
+            "primary_ordinal": 104876,
+            "source_offset": 416496151,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0c132faa390a7d42",
+            "known_hex": "535ffe3c76fe3c76"
+          },
+          {
+            "record_ordinal": 403416,
+            "primary_ordinal": 102840,
+            "source_offset": 416496215,
+            "payload_length": 18,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd761d90e1ab9e0180ecc64a6eaf5d0",
+            "known_hex": "535ffe412e2d4f2e46"
+          },
+          {
+            "record_ordinal": 403417,
+            "primary_ordinal": 102594,
+            "source_offset": 416496243,
+            "payload_length": 24,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd761b76f149ba7c608ccb7a8eaf0d0343c0c4506cc",
+            "known_hex": "535ffe412e432e2064"
+          },
+          {
+            "record_ordinal": 403441,
+            "primary_ordinal": 102562,
+            "source_offset": 416496769,
+            "payload_length": 18,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd77dc26e75cdfa180ed07fc68581ca",
+            "known_hex": "535ffe4132362f4132"
+          },
+          {
+            "record_ordinal": 403447,
+            "primary_ordinal": 102536,
+            "source_offset": 416496903,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "0c132fd77d0a0006",
+            "known_hex": "535ffe4132fe4132"
+          },
+          {
+            "record_ordinal": 403449,
+            "primary_ordinal": 102568,
+            "source_offset": 416496941,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd77cc5bf75ccff",
+            "known_hex": "535ffe413331fe4133"
+          },
+          {
+            "record_ordinal": 403488,
+            "primary_ordinal": 102610,
+            "source_offset": 416497751,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd70ca009cabe8db207",
+            "known_hex": "535ffe41435448fe41"
+          },
+          {
+            "record_ordinal": 403511,
+            "primary_ordinal": 102634,
+            "source_offset": 416498263,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd70ba102cabe8ab30c",
+            "known_hex": "535ffe41445543fe41"
+          },
+          {
+            "record_ordinal": 403525,
+            "primary_ordinal": 102652,
+            "source_offset": 416498579,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd709b9bf75b983",
+            "known_hex": "535ffe41464dfe4146"
+          },
+          {
+            "record_ordinal": 403541,
+            "primary_ordinal": 102674,
+            "source_offset": 416498939,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd708b200cabe89a00e",
+            "known_hex": "535ffe41474641fe41"
+          },
+          {
+            "record_ordinal": 403577,
+            "primary_ordinal": 102713,
+            "source_offset": 416499721,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd706a405cabe87b60b",
+            "known_hex": "535ffe41495044fe41"
+          },
+          {
+            "record_ordinal": 403578,
+            "primary_ordinal": 102714,
+            "source_offset": 416499743,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd706a408cabe87b606",
+            "known_hex": "535ffe41495049fe41"
+          },
+          {
+            "record_ordinal": 403583,
+            "primary_ordinal": 102718,
+            "source_offset": 416499851,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd706a607cabe87b409",
+            "known_hex": "535ffe41495246fe41"
+          },
+          {
+            "record_ordinal": 403606,
+            "primary_ordinal": 102755,
+            "source_offset": 416500365,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd702b119cabe83a317",
+            "known_hex": "535ffe414d4558fe41"
+          },
+          {
+            "record_ordinal": 403635,
+            "primary_ordinal": 102788,
+            "source_offset": 416500989,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd701b713cabe80a51d",
+            "known_hex": "535ffe414e4352fe41"
+          },
+          {
+            "record_ordinal": 403638,
+            "primary_ordinal": 102790,
+            "source_offset": 416501053,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd701b102cabe80a30c",
+            "known_hex": "535ffe414e4543fe41"
+          },
+          {
+            "record_ordinal": 403657,
+            "primary_ordinal": 102810,
+            "source_offset": 416501499,
+            "payload_length": 14,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd701bd127a018fa806b107",
+            "known_hex": "535ffe414e49534efe"
+          },
+          {
+            "record_ordinal": 403660,
+            "primary_ordinal": 102812,
+            "source_offset": 416501575,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd701b800cabe80aa0e",
+            "known_hex": "535ffe414e4c41fe41"
+          },
+          {
+            "record_ordinal": 403668,
+            "primary_ordinal": 102822,
+            "source_offset": 416501759,
+            "payload_length": 14,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd701a40067018fa81fa31a",
+            "known_hex": "535ffe414e504153fe"
+          },
+          {
+            "record_ordinal": 403744,
+            "primary_ordinal": 102918,
+            "source_offset": 416503427,
+            "payload_length": 20,
+            "known_payload_length": 9,
+            "payload_hex": "0c132fd71ca70866ba98afb1a31aba8de1bb4211",
+            "known_hex": "535ffe415353495245"
+          }
+        ]
+      }
+    },
+    "e85ba4": {
+      "record_count": 8830,
+      "classifications": {
+        "completely_decoded_records": 516,
+        "verified_envelope_boundary_two_halves": 512,
+        "second_initial_fe_observed": 5634,
+        "records_with_numeric_suffix_observation": 1307,
+        "partially_decoded_records": 8314,
+        "payload_length_ge24": 4669,
+        "second_half_not_observable": 1071,
+        "odd_payload_lengths": 933,
+        "records_containing_f4": 1025,
+        "two_complete_identical_halves": 317
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403414,
+            "primary_ordinal": 104989,
+            "source_offset": 416496169,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "183b9d85374f35ce",
+            "known_hex": "535ffe3c77fe3c77"
+          },
+          {
+            "record_ordinal": 403424,
+            "primary_ordinal": 102545,
+            "source_offset": 416496425,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "183b9df87181f7f8b5d4",
+            "known_hex": "535ffe413130fe413130"
+          },
+          {
+            "record_ordinal": 403434,
+            "primary_ordinal": 102535,
+            "source_offset": 416496631,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "183b9df8714f4888",
+            "known_hex": "535ffe4131fe4131"
+          },
+          {
+            "record_ordinal": 403473,
+            "primary_ordinal": 102578,
+            "source_offset": 416497421,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "183b9df8024f48fb",
+            "known_hex": "535ffe4142fe4142"
+          },
+          {
+            "record_ordinal": 403506,
+            "primary_ordinal": 102628,
+            "source_offset": 416498159,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "183b9df804e1f7f8c0b4",
+            "known_hex": "535ffe414450fe414450"
+          },
+          {
+            "record_ordinal": 403520,
+            "primary_ordinal": 102645,
+            "source_offset": 416498455,
+            "payload_length": 20,
+            "known_payload_length": 15,
+            "payload_hex": "183b9df805e346ffc8ab2c0a33101ca1a0ee0e3d",
+            "known_hex": "535ffe4145524f464c4f54fe414552"
+          },
+          {
+            "record_ordinal": 403524,
+            "primary_ordinal": 102651,
+            "source_offset": 416498551,
+            "payload_length": 18,
+            "known_payload_length": 15,
+            "payload_hex": "183b9df806fd24facdab86b5341963adafed",
+            "known_hex": "535ffe41464c2d43494ffe41464c2d"
+          },
+          {
+            "record_ordinal": 403529,
+            "primary_ordinal": 102658,
+            "source_offset": 416498673,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "183b9df806e7f7f8c2b2",
+            "known_hex": "535ffe414656fe414656"
+          },
+          {
+            "record_ordinal": 403608,
+            "primary_ordinal": 102758,
+            "source_offset": 416500407,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "183b9df80df64847c5a93fb5",
+            "known_hex": "535ffe414d4741fe414d4741"
+          },
+          {
+            "record_ordinal": 403636,
+            "primary_ordinal": 102783,
+            "source_offset": 416501011,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "183b9df80ef2f7f8caa7",
+            "known_hex": "535ffe414e43fe414e43"
+          },
+          {
+            "record_ordinal": 403639,
+            "primary_ordinal": 102791,
+            "source_offset": 416501075,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "183b9df80ef44d47c5aa3db0",
+            "known_hex": "535ffe414e4544fe414e4544"
+          },
+          {
+            "record_ordinal": 403646,
+            "primary_ordinal": 102798,
+            "source_offset": 416501239,
+            "payload_length": 16,
+            "known_payload_length": 15,
+            "payload_hex": "183b9df80ef64cf8d01a39ba35100fba",
+            "known_hex": "535ffe414e47454154fe414e474541"
+          },
+          {
+            "record_ordinal": 403647,
+            "primary_ordinal": 102799,
+            "source_offset": 416501265,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "183b9df80ef64ced7aa536b33701",
+            "known_hex": "535ffe414e474554fe414e474554"
+          },
+          {
+            "record_ordinal": 403663,
+            "primary_ordinal": 102818,
+            "source_offset": 416501645,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "183b9df80efc40fe7aa536b93b12",
+            "known_hex": "535ffe414e4d4947fe414e4d4947"
+          },
+          {
+            "record_ordinal": 403683,
+            "primary_ordinal": 102836,
+            "source_offset": 416502093,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "183b9df80ee74cfa7aa536a23716",
+            "known_hex": "535ffe414e564543fe414e564543"
+          },
+          {
+            "record_ordinal": 403748,
+            "primary_ordinal": 102922,
+            "source_offset": 416503543,
+            "payload_length": 28,
+            "known_payload_length": 15,
+            "payload_hex": "183b9df813e246fbc5aa3bb5201c0f10a7f11226e99d4150b1e93978",
+            "known_hex": "535ffe4153534f42414e4341524941"
+          },
+          {
+            "record_ordinal": 403780,
+            "primary_ordinal": 102950,
+            "source_offset": 416504331,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "183b9df8154f48ec",
+            "known_hex": "535ffe4155fe4155"
+          },
+          {
+            "record_ordinal": 403784,
+            "primary_ordinal": 102966,
+            "source_offset": 416504421,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "183b9df816fc4547c5b235b8",
+            "known_hex": "535ffe41564d4cfe41564d4c"
+          },
+          {
+            "record_ordinal": 403786,
+            "primary_ordinal": 102969,
+            "source_offset": 416504463,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "183b9df816e24047c5b22bbd",
+            "known_hex": "535ffe41565349fe41565349"
+          },
+          {
+            "record_ordinal": 403804,
+            "primary_ordinal": 102756,
+            "source_offset": 416504837,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "183b9df82df47147c5893d8c",
+            "known_hex": "535ffe416d4578fe416d4578"
+          }
+        ]
+      }
+    },
+    "7e3ebf": {
+      "record_count": 8712,
+      "classifications": {
+        "partially_decoded_records": 8519,
+        "second_half_not_observable": 4564,
+        "payload_length_ge24": 4564,
+        "completely_decoded_records": 193,
+        "verified_envelope_boundary_two_halves": 191,
+        "second_initial_fe_observed": 2263,
+        "records_with_numeric_suffix_observation": 442,
+        "odd_payload_lengths": 883,
+        "records_containing_f4": 410,
+        "two_complete_identical_halves": 59
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403418,
+            "primary_ordinal": 102668,
+            "source_offset": 416496277,
+            "payload_length": 32,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246c9b1d945d9024fa8b7db900f0487cecf3a7d00454f8aa9995de381ea",
+            "known_hex": "535ffe412e472e442e472e"
+          },
+          {
+            "record_ordinal": 403427,
+            "primary_ordinal": 102548,
+            "source_offset": 416496491,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246d6c40940c677",
+            "known_hex": "535ffe413132fe413132"
+          },
+          {
+            "record_ordinal": 403436,
+            "primary_ordinal": 102556,
+            "source_offset": 416496669,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246d5c70940c574",
+            "known_hex": "535ffe413231fe413231"
+          },
+          {
+            "record_ordinal": 403443,
+            "primary_ordinal": 102561,
+            "source_offset": 416496823,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246d5c00940c573",
+            "known_hex": "535ffe413236fe413236"
+          },
+          {
+            "record_ordinal": 403452,
+            "primary_ordinal": 102539,
+            "source_offset": 416496999,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246d3d9c2ffb6714edc",
+            "known_hex": "535ffe41342f35fe41342f"
+          },
+          {
+            "record_ordinal": 403465,
+            "primary_ordinal": 102575,
+            "source_offset": 416497261,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246a6a50940b616",
+            "known_hex": "535ffe414153fe414153"
+          },
+          {
+            "record_ordinal": 403467,
+            "primary_ordinal": 102580,
+            "source_offset": 416497299,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246a5b70940b504",
+            "known_hex": "535ffe414241fe414241"
+          },
+          {
+            "record_ordinal": 403485,
+            "primary_ordinal": 102606,
+            "source_offset": 416497685,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a4a6b84d090422b9d6d3",
+            "known_hex": "535ffe4143504f4cfe4143"
+          },
+          {
+            "record_ordinal": 403495,
+            "primary_ordinal": 102616,
+            "source_offset": 416497897,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a3b5beffb60122a0",
+            "known_hex": "535ffe41444349fe414443"
+          },
+          {
+            "record_ordinal": 403498,
+            "primary_ordinal": 102619,
+            "source_offset": 416497967,
+            "payload_length": 22,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a3bfb44eb91634a467defa136936c1b2281e",
+            "known_hex": "535ffe414449434f4e5355"
+          },
+          {
+            "record_ordinal": 403513,
+            "primary_ordinal": 102612,
+            "source_offset": 416498313,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "020bc246a308b645",
+            "known_hex": "535ffe4144fe4144"
+          },
+          {
+            "record_ordinal": 403523,
+            "primary_ordinal": 102650,
+            "source_offset": 416498531,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246a1bf0940b10c",
+            "known_hex": "535ffe414649fe414649"
+          },
+          {
+            "record_ordinal": 403540,
+            "primary_ordinal": 102669,
+            "source_offset": 416498919,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "020bc246a0b30940b000",
+            "known_hex": "535ffe414745fe414745"
+          },
+          {
+            "record_ordinal": 403545,
+            "primary_ordinal": 102679,
+            "source_offset": 416499029,
+            "payload_length": 22,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a0bfa32ca7172eb967def9137e54dfb33203",
+            "known_hex": "535ffe414749542d50524f"
+          },
+          {
+            "record_ordinal": 403554,
+            "primary_ordinal": 102689,
+            "source_offset": 416499223,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246aeb7a4ffb60c20ba",
+            "known_hex": "535ffe41494153fe414941"
+          },
+          {
+            "record_ordinal": 403559,
+            "primary_ordinal": 102695,
+            "source_offset": 416499329,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246aeb5b6ffb60c22a8",
+            "known_hex": "535ffe41494341fe414943"
+          },
+          {
+            "record_ordinal": 403569,
+            "primary_ordinal": 102705,
+            "source_offset": 416499553,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246aeb3b3ffb60c24ad",
+            "known_hex": "535ffe41494544fe414945"
+          },
+          {
+            "record_ordinal": 403626,
+            "primary_ordinal": 102779,
+            "source_offset": 416500795,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a9b7beffb60b20a0",
+            "known_hex": "535ffe414e4149fe414e41"
+          },
+          {
+            "record_ordinal": 403640,
+            "primary_ordinal": 102792,
+            "source_offset": 416501097,
+            "payload_length": 12,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a9b3beffb60b24a0",
+            "known_hex": "535ffe414e4549fe414e45"
+          },
+          {
+            "record_ordinal": 403641,
+            "primary_ordinal": 102793,
+            "source_offset": 416501119,
+            "payload_length": 14,
+            "known_payload_length": 11,
+            "payload_hex": "020bc246a9b0b64009042fafd8de",
+            "known_hex": "535ffe414e464141fe414e"
+          }
+        ]
+      }
+    },
+    "5074e6": {
+      "record_count": 8877,
+      "classifications": {
+        "completely_decoded_records": 883,
+        "verified_envelope_boundary_two_halves": 871,
+        "second_initial_fe_observed": 6393,
+        "records_with_numeric_suffix_observation": 1538,
+        "partially_decoded_records": 7994,
+        "payload_length_ge24": 4700,
+        "odd_payload_lengths": 899,
+        "second_half_not_observable": 379,
+        "records_containing_f4": 1209,
+        "two_complete_identical_halves": 637,
+        "similar_nonidentical_halves": 7
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403419,
+            "primary_ordinal": 102670,
+            "source_offset": 416496319,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "dd2dae380165871b20ec94e9eba5",
+            "known_hex": "535ffe412e47652efe412e47652e"
+          },
+          {
+            "record_ordinal": 403425,
+            "primary_ordinal": 102547,
+            "source_offset": 416496445,
+            "payload_length": 16,
+            "known_payload_length": 16,
+            "payload_hex": "dd2dae381e13cd04ec53fb9fbfa4848c",
+            "known_hex": "535ffe4131312f3132fe4131312f3132"
+          },
+          {
+            "record_ordinal": 403445,
+            "primary_ordinal": 102565,
+            "source_offset": 416496863,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae381d1a1c74ec95",
+            "known_hex": "535ffe413238fe413238"
+          },
+          {
+            "record_ordinal": 403450,
+            "primary_ordinal": 102569,
+            "source_offset": 416496961,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae381c101c74ed9f",
+            "known_hex": "535ffe413332fe413332"
+          },
+          {
+            "record_ordinal": 403481,
+            "primary_ordinal": 102602,
+            "source_offset": 416497587,
+            "payload_length": 22,
+            "known_payload_length": 17,
+            "payload_hex": "dd2dae386c6fad7b97f9fbe270caf6f312f164d5c1c0",
+            "known_hex": "535ffe41434d4f4e4954414cfe41434d4f"
+          },
+          {
+            "record_ordinal": 403482,
+            "primary_ordinal": 102604,
+            "source_offset": 416497619,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "dd2dae386c6cadcb9feef4e1",
+            "known_hex": "535ffe41434e4ffe41434e4f"
+          },
+          {
+            "record_ordinal": 403514,
+            "primary_ordinal": 102636,
+            "source_offset": 416498331,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae386a631c749bec",
+            "known_hex": "535ffe414541fe414541"
+          },
+          {
+            "record_ordinal": 403516,
+            "primary_ordinal": 102640,
+            "source_offset": 416498371,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae386a651c749bea",
+            "known_hex": "535ffe414547fe414547"
+          },
+          {
+            "record_ordinal": 403519,
+            "primary_ordinal": 102643,
+            "source_offset": 416498435,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae386a6f1c749be0",
+            "known_hex": "535ffe41454dfe41454d"
+          },
+          {
+            "record_ordinal": 403521,
+            "primary_ordinal": 102647,
+            "source_offset": 416498485,
+            "payload_length": 16,
+            "known_payload_length": 16,
+            "payload_hex": "dd2dae386961a77b8a53fbe8cdcefbea",
+            "known_hex": "535ffe414643454e54fe414643454e54"
+          },
+          {
+            "record_ordinal": 403538,
+            "primary_ordinal": 102672,
+            "source_offset": 416498863,
+            "payload_length": 20,
+            "known_payload_length": 17,
+            "payload_hex": "dd2dae386867b0658ce8e950cfccf0ec0ded68d2",
+            "known_hex": "535ffe4147455250524553fe4147455250"
+          },
+          {
+            "record_ordinal": 403553,
+            "primary_ordinal": 102688,
+            "source_offset": 416499201,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "dd2dae386663a4cb9fe4fbe8",
+            "known_hex": "535ffe41494146fe41494146"
+          },
+          {
+            "record_ordinal": 403575,
+            "primary_ordinal": 102710,
+            "source_offset": 416499679,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae38666d1c7497e2",
+            "known_hex": "535ffe41494ffe41494f"
+          },
+          {
+            "record_ordinal": 403599,
+            "primary_ordinal": 102740,
+            "source_offset": 416500219,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae3863721c7492fd",
+            "known_hex": "535ffe414c50fe414c50"
+          },
+          {
+            "record_ordinal": 403609,
+            "primary_ordinal": 102757,
+            "source_offset": 416500429,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae3862651c7493ea",
+            "known_hex": "535ffe414d47fe414d47"
+          },
+          {
+            "record_ordinal": 403610,
+            "primary_ordinal": 102759,
+            "source_offset": 416500449,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "dd2dae38626ba3cb9fe0f3ef",
+            "known_hex": "535ffe414d4941fe414d4941"
+          },
+          {
+            "record_ordinal": 403618,
+            "primary_ordinal": 102770,
+            "source_offset": 416500623,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "dd2dae386276b7cb9fe0eefb",
+            "known_hex": "535ffe414d5455fe414d5455"
+          },
+          {
+            "record_ordinal": 403620,
+            "primary_ordinal": 102771,
+            "source_offset": 416500665,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "dd2dae3862781c7493f7",
+            "known_hex": "535ffe414d5afe414d5a"
+          },
+          {
+            "record_ordinal": 403632,
+            "primary_ordinal": 102785,
+            "source_offset": 416500923,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "dd2dae386161a1cb9fe3f9ed",
+            "known_hex": "535ffe414e4343fe414e4343"
+          },
+          {
+            "record_ordinal": 403654,
+            "primary_ordinal": 102807,
+            "source_offset": 416501431,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "dd2dae38616ba76520ecf4e7cbdb",
+            "known_hex": "535ffe414e494550fe414e494550"
+          }
+        ]
+      }
+    },
+    "abc0fa": {
+      "record_count": 8654,
+      "classifications": {
+        "partially_decoded_records": 8588,
+        "second_initial_fe_observed": 834,
+        "records_with_numeric_suffix_observation": 105,
+        "completely_decoded_records": 66,
+        "verified_envelope_boundary_two_halves": 65,
+        "second_half_not_observable": 6405,
+        "payload_length_ge24": 4572,
+        "odd_payload_lengths": 873,
+        "records_containing_f4": 149,
+        "two_complete_identical_halves": 24
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403431,
+            "primary_ordinal": 102552,
+            "source_offset": 416496571,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0e639f3c69d72",
+            "known_hex": "535ffe413136fe4131"
+          },
+          {
+            "record_ordinal": 403435,
+            "primary_ordinal": 102555,
+            "source_offset": 416496649,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0e53ff3c69e74",
+            "known_hex": "535ffe413230fe4132"
+          },
+          {
+            "record_ordinal": 403466,
+            "primary_ordinal": 102570,
+            "source_offset": 416497281,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "ef36e0d096f14cc6",
+            "known_hex": "535ffe4141fe4141"
+          },
+          {
+            "record_ordinal": 403469,
+            "primary_ordinal": 102583,
+            "source_offset": 416497341,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0954cf3c6ee07",
+            "known_hex": "535ffe414243fe4142"
+          },
+          {
+            "record_ordinal": 403499,
+            "primary_ordinal": 102620,
+            "source_offset": 416497999,
+            "payload_length": 16,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d093464ec8febab3485ee0ccb0",
+            "known_hex": "535ffe414449434f52"
+          },
+          {
+            "record_ordinal": 403504,
+            "primary_ordinal": 102626,
+            "source_offset": 416498117,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d09341f3c6e80a",
+            "known_hex": "535ffe41444efe4144"
+          },
+          {
+            "record_ordinal": 403507,
+            "primary_ordinal": 102629,
+            "source_offset": 416498179,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0935df3c6e816",
+            "known_hex": "535ffe414452fe4144"
+          },
+          {
+            "record_ordinal": 403527,
+            "primary_ordinal": 102655,
+            "source_offset": 416498623,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0915ff3c6ea14",
+            "known_hex": "535ffe414650fe4146"
+          },
+          {
+            "record_ordinal": 403528,
+            "primary_ordinal": 102657,
+            "source_offset": 416498643,
+            "payload_length": 20,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0915d42c3e510b7f256e5d1ada709d4f2",
+            "known_hex": "535ffe4146524f4449"
+          },
+          {
+            "record_ordinal": 403550,
+            "primary_ordinal": 102682,
+            "source_offset": 416499139,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "ef36e0d09ff14ccf",
+            "known_hex": "535ffe4148fe4148"
+          },
+          {
+            "record_ordinal": 403572,
+            "primary_ordinal": 102707,
+            "source_offset": 416499617,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d09e43f3c6e508",
+            "known_hex": "535ffe41494cfe4149"
+          },
+          {
+            "record_ordinal": 403581,
+            "primary_ordinal": 102716,
+            "source_offset": 416499807,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d09e5d4e79ed0da04f",
+            "known_hex": "535ffe41495243fe41"
+          },
+          {
+            "record_ordinal": 403585,
+            "primary_ordinal": 102721,
+            "source_offset": 416499899,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d09e5c4879ed0da149",
+            "known_hex": "535ffe41495345fe41"
+          },
+          {
+            "record_ordinal": 403611,
+            "primary_ordinal": 102760,
+            "source_offset": 416500471,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d09a465879ed09bb59",
+            "known_hex": "535ffe414d4955fe41"
+          },
+          {
+            "record_ordinal": 403633,
+            "primary_ordinal": 102786,
+            "source_offset": 416500945,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0994c4879ed0ab149",
+            "known_hex": "535ffe414e4345fe41"
+          },
+          {
+            "record_ordinal": 403650,
+            "primary_ordinal": 102803,
+            "source_offset": 416501335,
+            "payload_length": 14,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d099464ec65205bc4554e2",
+            "known_hex": "535ffe414e494341fe"
+          },
+          {
+            "record_ordinal": 403655,
+            "primary_ordinal": 102806,
+            "source_offset": 416501455,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d099464879ed0abb49",
+            "known_hex": "535ffe414e4945fe41"
+          },
+          {
+            "record_ordinal": 403676,
+            "primary_ordinal": 102830,
+            "source_offset": 416501941,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0995c4479ed0aa145",
+            "known_hex": "535ffe414e5349fe41"
+          },
+          {
+            "record_ordinal": 403700,
+            "primary_ordinal": 102858,
+            "source_offset": 416502447,
+            "payload_length": 10,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0875bf3c6fc10",
+            "known_hex": "535ffe415054fe4150"
+          },
+          {
+            "record_ordinal": 403720,
+            "primary_ordinal": 102892,
+            "source_offset": 416502867,
+            "payload_length": 12,
+            "known_payload_length": 9,
+            "payload_hex": "ef36e0d0844c4c79ed17b14d",
+            "known_hex": "535ffe41534341fe41"
+          }
+        ]
+      }
+    },
+    "96ccd0": {
+      "record_count": 8790,
+      "classifications": {
+        "completely_decoded_records": 520,
+        "verified_envelope_boundary_two_halves": 519,
+        "second_initial_fe_observed": 4895,
+        "records_with_numeric_suffix_observation": 1207,
+        "partially_decoded_records": 8270,
+        "odd_payload_lengths": 889,
+        "second_half_not_observable": 1693,
+        "payload_length_ge24": 4675,
+        "records_containing_f4": 944,
+        "two_complete_identical_halves": 330,
+        "similar_nonidentical_halves": 2
+      },
+      "examples": {
+        "representative": [
+          {
+            "record_ordinal": 403437,
+            "primary_ordinal": 102557,
+            "source_offset": 416496689,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c4137701b91af",
+            "known_hex": "535ffe413232fe413232"
+          },
+          {
+            "record_ordinal": 403453,
+            "primary_ordinal": 102538,
+            "source_offset": 416497021,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "85d0202c47fbcf6e",
+            "known_hex": "535ffe4134fe4134"
+          },
+          {
+            "record_ordinal": 403455,
+            "primary_ordinal": 102541,
+            "source_offset": 416497057,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "85d0202c45fbcf6c",
+            "known_hex": "535ffe4136fe4136"
+          },
+          {
+            "record_ordinal": 403457,
+            "primary_ordinal": 102543,
+            "source_offset": 416497093,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "85d0202c4bfbcf62",
+            "known_hex": "535ffe4138fe4138"
+          },
+          {
+            "record_ordinal": 403502,
+            "primary_ordinal": 102618,
+            "source_offset": 416498075,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c374c701be7d4",
+            "known_hex": "535ffe414449fe414449"
+          },
+          {
+            "record_ordinal": 403510,
+            "primary_ordinal": 102631,
+            "source_offset": 416498243,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c3756701be7ce",
+            "known_hex": "535ffe414453fe414453"
+          },
+          {
+            "record_ordinal": 403517,
+            "primary_ordinal": 102642,
+            "source_offset": 416498391,
+            "payload_length": 14,
+            "known_payload_length": 14,
+            "payload_hex": "85d0202c364cc10f5ddc2a65cf08",
+            "known_hex": "535ffe4145494f55fe4145494f55"
+          },
+          {
+            "record_ordinal": 403535,
+            "primary_ordinal": 102667,
+            "source_offset": 416498797,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "85d0202c3446c7a4e2da2c65",
+            "known_hex": "535ffe41474349fe41474349"
+          },
+          {
+            "record_ordinal": 403558,
+            "primary_ordinal": 102690,
+            "source_offset": 416499309,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c3a47701beadf",
+            "known_hex": "535ffe414942fe414942"
+          },
+          {
+            "record_ordinal": 403580,
+            "primary_ordinal": 102711,
+            "source_offset": 416499787,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c3a55701beacd",
+            "known_hex": "535ffe414950fe414950"
+          },
+          {
+            "record_ordinal": 403600,
+            "primary_ordinal": 102727,
+            "source_offset": 416500239,
+            "payload_length": 8,
+            "known_payload_length": 8,
+            "payload_hex": "85d0202c3ffbcf16",
+            "known_hex": "535ffe414cfe414c"
+          },
+          {
+            "record_ordinal": 403605,
+            "primary_ordinal": 102752,
+            "source_offset": 416500343,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "85d0202c3e41c7a4e2d02b65",
+            "known_hex": "535ffe414d4449fe414d4449"
+          },
+          {
+            "record_ordinal": 403616,
+            "primary_ordinal": 102768,
+            "source_offset": 416500581,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "85d0202c3e56cfa4e2d03c6d",
+            "known_hex": "535ffe414d5341fe414d5341"
+          },
+          {
+            "record_ordinal": 403674,
+            "primary_ordinal": 102820,
+            "source_offset": 416501899,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c3d55701bedcd",
+            "known_hex": "535ffe414e50fe414e50"
+          },
+          {
+            "record_ordinal": 403688,
+            "primary_ordinal": 102842,
+            "source_offset": 416502197,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "85d0202c3c4bc7a4e2d22165",
+            "known_hex": "535ffe414f4e49fe414f4e49"
+          },
+          {
+            "record_ordinal": 403697,
+            "primary_ordinal": 102852,
+            "source_offset": 416502385,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c2349701bf3d1",
+            "known_hex": "535ffe41504cfe41504c"
+          },
+          {
+            "record_ordinal": 403719,
+            "primary_ordinal": 102888,
+            "source_offset": 416502847,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c2044701bf0dc",
+            "known_hex": "535ffe415341fe415341"
+          },
+          {
+            "record_ordinal": 403746,
+            "primary_ordinal": 102920,
+            "source_offset": 416503483,
+            "payload_length": 22,
+            "known_payload_length": 14,
+            "payload_hex": "85d0202c2056c70ee2d1266d7e1c8d510bd166226e04",
+            "known_hex": "535ffe4153534954414c4941fe41"
+          },
+          {
+            "record_ordinal": 403758,
+            "primary_ordinal": 102935,
+            "source_offset": 416503837,
+            "payload_length": 12,
+            "known_payload_length": 12,
+            "payload_hex": "85d0202c2744cda4e2c92e6f",
+            "known_hex": "535ffe41544143fe41544143"
+          },
+          {
+            "record_ordinal": 403761,
+            "primary_ordinal": 102934,
+            "source_offset": 416503903,
+            "payload_length": 10,
+            "known_payload_length": 10,
+            "payload_hex": "85d0202c2744701bf7dc",
+            "known_hex": "535ffe415441fe415441"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Step 39 recovery
+
+The report, four JSON files and regression log are byte-for-byte copies from the project. The preliminary JSON files had the same contents as the final files. The archive excludes the DAT, executables and temporary folders.
+
+If your six originals are present, leave them in place. To add missing Step 39 links and notes to FINDINGS.md, HYPOTHESES.md and README.md, place only Step39-docs.patch in the zing2008_analysis directory. From that directory run these commands in order.
+
+git -c core.autocrlf=false apply --check Step39-docs.patch
+git -c core.autocrlf=false apply Step39-docs.patch
+
+Run the second command only if the first succeeds. This patch was tested on copies of the three documents. It leaves PROGRESS.md, the original report, all data files and Python code unchanged.
+
+Review notes
+
+The saved regression log records 23 passing tests. The comparison count is provisional. In scripts/step39_primary_lexical_format.py, lines 98, 208 and 670 currently skip four bytes for the three-byte marker 53 5F FE. The main comparison also counts rows with no eligible supplemental spelling as mismatches, while the shifted controls skip absent targets. The JSON contains 100 mismatch examples out of 10,642 reported mismatches. No corrected counts are claimed in this archive.

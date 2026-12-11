@@ -1,0 +1,25 @@
+dense_records 728892
+unique_raw_dense_bodies 728892
+adjacent_ordinal_comparisons {'increasing': 498883, 'decreasing': 106426, 'equal': 123582}
+adjacent_raw_body_increases 356621
+sparse_anchors 201
+anchor_body_matches 9
+anchor_length_matches 201
+anchor_steps_in_records {3644: 200}
+first_last_anchor_ordinals [0, 728800]
+last_group_records 92
+distinct_content_targets 393561
+content_records_by_target_class Counter({'referenced primary frame': 431352, 'other nonnegative frame': 174973, 'supplemental frame': 122567})
+distinct_targets_by_class Counter({'other nonnegative frame': 164846, 'supplemental frame': 122567, 'referenced primary frame': 106148})
+unreferenced_by_class Counter({'other nonnegative frame': 631507, 'zero word': 252197, 'supplemental frame': 143975})
+records_per_referenced_ordinal {'min': 1, 'p10': 1, 'median': 1, 'p90': 4, 'max': 56}
+15690 slot7 31 positive lexical postings {64: 161, 65: 13, 68: 2, 70: 133, 73: 14, 75: 46, 78: 1, 79: 156}
+15691 slot7 3 positive lexical postings {64: 235, 65: 1, 74: 348, 79: 229}
+50662 slot7 26 positive lexical postings {64: 128, 65: 16, 66: 1, 68: 8, 70: 90, 75: 45, 79: 116, 83: 57}
+50663 slot7 3 positive lexical postings {64: 160, 65: 1, 74: 253, 79: 152}
+50664 slot7 3 positive lexical postings {64: 10, 65: 2, 68: 4, 70: 7, 79: 10}
+90934 slot7 8 positive lexical postings {64: 37, 65: 2, 66: 1, 68: 5, 70: 26, 71: 3, 75: 5, 79: 39}
+101992 slot7 5 positive lexical postings {64: 11, 65: 1, 70: 10, 71: 7, 79: 11}
+Bucket A coverage: {'positive_posting_target_count': 106310, 'targets_also_in_slot7': 105154, 'opaque_lexical_records': 332}
+Bucket J coverage: {'positive_posting_target_count': 118, 'targets_also_in_slot7': 118, 'opaque_lexical_records': 32, 'positive_posting_targets': [480, 1016, 1947, 3496, 3731, 4641, 6426, 7584, 8247, 8355, 9348, 9783, 10609, 10661, 11622, 12031, 12078, 13726, 13801, 14004, 14497, 14926, 15691, 17443, 17500, 17847, 17917, 18140, 19620, 20280, 22789, 25686, 29279, 30789, 31622, 32227, 35810, 36142, 36822, 37474, 37813, 39380, 39567, 39737, 39780, 41633, 45478, 46828, 49183, 50663, 52507, 53447, 53727, 55523, 55613, 57211, 57521, 57921, 58431, 58737, 58849, 59073, 59522, 60325, 60431, 60476, 60657, 60820, 61056, 61962, 63386, 63646, 64752, 64794, 64999, 67212, 68694, 68882, 69071, 69200, 70994, 71829, 74724, 79234, 79289, 80265, 81099, 81811, 82041, 83252, 86929, 87843, 89474, 90042, 90191, 90957, 91644, 92085, 92155, 93481, 93580, 93756, 93872, 94075, 94270, 94429, 94755, 96000, 96610, 96869, 98089, 99169, 99599, 99854, 99985, 100846, 101068, 101283]}
+Lemma anchors represented: 253 / 254
